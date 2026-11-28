@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-27T06:00:00Z</updated>
+<updated>2026-11-28T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ltd-2027/</id>
+<title>LTD 2027 — 22nd International Conference on Low Temperature Detectors (LTD2027)</title>
+<link href="https://conferences.clicvia.com/conference/ltd-2027/"/>
+<updated>2026-11-28T06:00:00Z</updated>
+<summary>27 Jun – 2 Jul 2027 · Genova, Italy · Deadline: see official website · Official: https://agenda.infn.it/e/ltd22</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/exploring-new-physics-with-cosmic-2027/</id>
 <title>Exploring New Physics with Cosmic Messengers</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/sm-ft-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>16–18 Dec 2026 · Bari, Italy · Deadline: see official website · Official: https://agenda.infn.it/event/49926</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/dsu-2026/</id>
-<title>DSU 2026 — Dark Side of the Universe 2026</title>
-<link href="https://conferences.clicvia.com/conference/dsu-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>14–18 Dec 2026 · Bangkok, Thailand · Deadline: see official website · Official: https://indico.global/event/16194/</summary>
 </entry>
 </feed>
