@@ -8,7 +8,7 @@
    - crée le code de commande (crypto.getRandomValues) dans l'alphabet et la longueur DU site (format des codes vendus inchangé) ;
    - l'envoie à Formspree (mwlpakqj) avec la ligne `pour_activer … ; code: <CODE>` ;
    - demande l'e-mail automatique (api-email.clicvia.com) UNE fois par commande, sans attendre (jamais bloquant) ;
-   - affiche la page « Dernière étape » ([data-code], [data-formule], liens WhatsApp avec code + nom + formule, liens Telegram) ;
+   - affiche la page « Dernière étape » ([data-code], [data-formule], liens WhatsApp « J'ai payé … » avec prix + code + formule + nom, liens Telegram) ;
    - garde la commande dans le téléphone (localStorage « pass-commande » : code, formule, date [+ lien Telegram] ; JAMAIS nom,
      téléphone ni e-mail ; 60 jours) ; au retour : bandeau « commande en attente » ; sites à code tapé : le code est essayé tout seul
      (crochet `essayerCode` du site) ; bouton « Nouvelle commande ».
@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-11-25e";
+  var VERSION = "2026-11-29a";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -56,7 +56,10 @@
     attenteImpossible: { fr: "En attente de votre paiement (vérification impossible pour le moment : revenez plus tard).",
                          ar: "في انتظار دفعتك (التثبت غير ممكن الآن: عد لاحقًا).",
                          en: "Waiting for your payment (cannot check for now: come back later)." },
-    waDebut: { fr: "Voici ma preuve de paiement", ar: "هذا وصل الدفع", en: "Here is my payment proof" },
+    // message WhatsApp de la preuve (décision d'Ahmed du 29/11/2026) : {prix} = prix de la formule, {dinars} = mot arabe accordé, {site}
+    waPaye: { fr: "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", ar: "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
+              en: "I paid {prix} DT, here is the payment screenshot for {site}" },
+    waSansPrix: { fr: "Je joins la capture du paiement pour {site}", ar: "أرفق صورة الوصل لـ{site}", en: "Here is the payment screenshot for {site}" },
     waCode: { fr: "code", ar: "الرمز", en: "code" }
   };
 
@@ -96,12 +99,14 @@
     for (k = 0; k < longueur; k++) c += alphabet[t[k] % alphabet.length];
     return c;
   }
+  // « 7 دنانير », « 15 دينارًا », « 100 دينار » (accord du mot avec le nombre ; même calcul que dinars() du service d'e-mail)
+  function dinars(n) { var r = Number(n) % 100; return r >= 3 && r <= 10 ? "دنانير" : r >= 11 ? "دينارًا" : "دينار"; }
   function aujourdhui() { return new Date().toISOString().slice(0, 10); }
   function echapperRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
   var PC = window.PassCommun = {
     version: VERSION, textes: TEXTES, cle: CLE, jours: JOURS, formspree: FORMSPREE, emailApi: EMAIL_API, whatsapp: WHATSAPP,
-    coches: coches, telephoneTn: telephoneTn, telephoneInternational: telephoneInternational, encoder: encoder, nouveauCode: nouveauCode,
+    coches: coches, dinars: dinars, telephoneTn: telephoneTn, telephoneInternational: telephoneInternational, encoder: encoder, nouveauCode: nouveauCode,
     brancher: brancher
   };
   window.ESSAI_ALERTES = { encoder: encoder };   // nom gardé : les tests des sites l'utilisent
@@ -129,13 +134,19 @@
     function formuleLue(f) { var x = R.formules && R.formules[f]; return x && x[langue()] != null ? x[langue()] : (f || ""); }
     function nomSite() { return choisir(R.nomSite) || ""; }
 
-    // message WhatsApp de la preuve : « Voici ma preuve de paiement — <site> — code <CODE> — <nom> — <formule> » (nom : jamais gardé)
+    // message WhatsApp de la preuve (29/11/2026) : « J'ai payé <prix> DT, je joins la capture du paiement pour <site> — code <CODE>
+    // — <formule> — <nom>. » ; prix = `prix` de la formule dans le réglage (sinon « Je joins la capture… ») ; formule courte = `wa`
+    // de la formule (sinon la formule lue) ; nom : seulement à l'envoi du formulaire, jamais gardé
+    function formuleWa(f) { var x = R.formules && R.formules[f]; return x && x.wa ? choisir(x.wa) : formuleLue(f); }
     function lienWa(code, formule, nom) {
-      var p = [texte("waDebut"), nomSite(), texte("waCode") + " " + code];
+      var x = R.formules && R.formules[formule], prix = x && x.prix;
+      var debut = (prix ? texte("waPaye") : texte("waSansPrix")).replace("{prix}", prix).replace("{dinars}", dinars(prix)).replace("{site}", nomSite());
+      var p = [debut, texte("waCode") + " " + code];
+      if (formule) p.push(formuleWa(formule));
       if (nom) p.push(nom);
-      if (formule) p.push(formuleLue(formule));
-      return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(p.join(" — "));
+      return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(p.join(" — ") + ".");
     }
+    PC.lienWa = lienWa;                           // pour les sites qui écrivent eux-mêmes un lien (Immobilier, liens sans commande)
     function emailAuto() {
       var x = document.querySelectorAll("[data-email-auto]");
       for (var i = 0; i < x.length; i++) x[i].hidden = !emailAutoOn;
