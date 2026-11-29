@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-28T06:00:00Z</updated>
+<updated>2026-11-29T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/</id>
+<title>KITP conference "Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics"</title>
+<link href="https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/"/>
+<updated>2026-11-29T06:00:00Z</updated>
+<summary>30 May – 2 Jun 2028 · Santa Barbara, United States · Deadline: see official website · Official: https://www.kitp.ucsb.edu/activities/PERFECTWAVE-C28</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/phystat-2027/</id>
 <title>PHYSTAT 2027 — PHYSTAT-νDM: High-Dimensional Physics with Small Samples in the Era of AI (PHYSTAT 2027)</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/pm2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>23–29 May 2027 · La Biodola, Isola d'Elba, Italy · Deadline: see official website · Official: https://www.pi.infn.it/pm/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/charm-2027/</id>
-<title>CHARM 2027 — 13th International Workshop on Charm Physics</title>
-<link href="https://conferences.clicvia.com/conference/charm-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>10–14 May 2027 · Rio de Janeiro, Brazil · Deadline: see official website · Official: https://indico.cern.ch/event/1720270/</summary>
 </entry>
 </feed>

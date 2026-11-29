@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-11-28 14:07",
- "derniere_lecture_reussie": "2026-11-28 14:07",
+ "mis_a_jour": "2026-11-29 14:28",
+ "derniere_lecture_reussie": "2026-11-29 14:28",
  "dernier_passage": {
-  "date": "2026-11-28 14:07",
+  "date": "2026-11-29 14:28",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 259,
    "brutes": 2375,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:27",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 14,
    "brutes": 156,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 1,
    "brutes": 24,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
@@ -57,70 +57,29 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 148,
+   "nombre": 149,
    "brutes": 174,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 45,
+   "nombre": 44,
    "brutes": 64,
-   "derniere_reussite": "2026-11-28 14:07",
+   "derniere_reussite": "2026-11-29 14:28",
    "raison": "",
    "depuis": ""
   }
  },
  "nombre": 477,
  "conferences": [
-  {
-   "id": "foura-2026",
-   "acronyme": "FourA 2026",
-   "titre": "23rd Asian Academic Accounting Association (FourA) Annual Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-11-27",
-   "fin": "2026-11-28",
-   "ville": "Hong Kong",
-   "pays": "HK",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "comptabilite"
-   ],
-   "specialites": [
-    "compta-generale"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-15",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.foura.org",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://www.foura.org",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "icife-2026",
    "acronyme": "ICIFE 2026",
@@ -15933,12 +15892,20 @@
    "specialites": [
     "theorie"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://computationalcomplexity.org/",
+   "date_limite": "2027-02-05",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-05",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://computationalcomplexity.org/Archive/2027/cfp.html",
    "rang": "CCF B",
    "sources": [
     "ccfddl"
@@ -20384,6 +20351,40 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-27"
+  },
+  {
+   "id": "kitp-conference-nonlinearities-in-strong-gravity-2028",
+   "acronyme": "",
+   "titre": "KITP conference \"Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics\"",
+   "annee": 2028,
+   "type": "conference",
+   "debut": "2028-05-30",
+   "fin": "2028-06-02",
+   "ville": "Santa Barbara",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.kitp.ucsb.edu/activities/PERFECTWAVE-C28",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3180293",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-11-29"
   }
  ]
 }

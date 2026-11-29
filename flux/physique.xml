@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-28T06:00:00Z</updated>
+<updated>2026-11-29T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/</id>
+<title>KITP conference "Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics"</title>
+<link href="https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/"/>
+<updated>2026-11-29T06:00:00Z</updated>
+<summary>30 May – 2 Jun 2028 · Santa Barbara, United States · Deadline: see official website · Official: https://www.kitp.ucsb.edu/activities/PERFECTWAVE-C28</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ltd-2027/</id>
 <title>LTD 2027 — 22nd International Conference on Low Temperature Detectors (LTD2027)</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/sim2science-ml-with-imperfect-scientific-models-2026/"/>
 <updated>2026-10-21T06:00:00Z</updated>
 <summary>12 Dec 2026 · Paris, France · Deadline: see official website · Official: https://www.sim2science.com/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-scientific-program-phase-transitions-from-2027/</id>
-<title>MITP Scientific Program: "Phase Transitions from Microscopic to Cosmological Scales"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-scientific-program-phase-transitions-from-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>27 Sep – 15 Oct 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/498/</summary>
 </entry>
 </feed>
