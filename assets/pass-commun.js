@@ -295,7 +295,8 @@
     })(blocs[i]);
   }
   // prix d'une formule dans la langue : « 19 DT », « 19 دينارًا »
-  function prixLu(prix, langue) { return langue === "ar" ? prix + " " + dinars(prix) : prix + " DT"; }
+  // espace insécable : le nombre et son unité ne se séparent jamais (règle des sites)
+  function prixLu(prix, langue) { return prix + "\u00A0" + (langue === "ar" ? dinars(prix) : "DT"); }
 
   function aujourdhui() { return new Date().toISOString().slice(0, 10); }
   function echapperRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
