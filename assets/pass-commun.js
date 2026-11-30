@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-11-30a";
+  var VERSION = "2026-11-30b";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -80,20 +80,117 @@
                "ar": "نسيت الرمز في سبب الدفع؟ لا بأس: أرسل الوصل على واتساب وسنجد طلبك.",
                "en": "Forgot the code in the payment reference? No problem: send the proof on WhatsApp anyway, we will find your order." },
     "nouvelleCommande": { "fr": "Nouvelle commande", "ar": "طلب جديد", "en": "New order" },
-    "paieAppli": { "fr": "Ouvrez l'application :", "ar": "افتح التطبيق:" },
-    "paieIphone": { "fr": "Sur iPhone :", "ar": "على آيفون:" },
-    "paieNumero": { "fr": "Dans D17 : « Transfert d’argent » puis « Transfert rapide ». Dans IZI : « Transfert ». Tapez le numéro",
-                    "ar": "في D17: « تحويل الأموال » ثم « التحويل السريع ». في IZI: « تحويل ». أدخل الرقم" },
-    "paieMontant": { "fr": "Montant :", "ar": "المبلغ:" },
-    "paieMotif": { "fr": "Motif :", "ar": "سبب الدفع:" },
-    "paieCapture": { "fr": "Puis envoyez la capture du paiement par WhatsApp (bouton vert).", "ar": "ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر)." },
-    "paieConfiance": { "fr": "Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.",
-                       "ar": "تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك." },
+    "paieAppli": { "fr": "Ouvrez l'application :", "ar": "افتح التطبيق:", "en": "Open the app:" },
+    "paieOuvrir": { "fr": "Ouvrir ›", "ar": "افتح ›", "en": "Open ›" },
+    "paieTransfert": { "fr": "Faites un transfert :", "ar": "قم بتحويل:", "en": "Make a transfer:" },
+    "paieNumero": { "fr": "Numéro :", "ar": "الرقم:", "en": "Number:" },
+    "paieMontant": { "fr": "Montant :", "ar": "المبلغ:", "en": "Amount:" },
+    "paieMotif": { "fr": "Motif :", "ar": "سبب الدفع:", "en": "Reference:" },
+    "paieNumCommande": { "fr": "(n° de commande)", "ar": "(رقم الطلب)", "en": "(order number)" },
+    "paieCapture": { "fr": "Puis envoyez la capture du paiement par WhatsApp (bouton vert).", "ar": "ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر).",
+                     "en": "Then send the payment screenshot on WhatsApp (green button)." },
+    "paieConfiance": { "fr": "Vous payez directement dans l'application officielle (D17, izi, Flouci ou Wafacash) : nous ne voyons jamais vos codes.",
+                       "ar": "تدفع مباشرة في التطبيق الرسمي (D17 أو izi أو Flouci أو Wafacash): لا نطّلع أبدًا على رموزك.",
+                       "en": "You pay directly in the official app (D17, izi, Flouci or Wafacash): we never see your codes." },
     "waPaye": { "fr": "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", "ar": "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
                 "en": "I paid {prix} DT, here is the payment screenshot for {site}" },
     "waSansPrix": { "fr": "Je joins la capture du paiement pour {site}", "ar": "أرفق صورة الوصل لـ{site}", "en": "Here is the payment screenshot for {site}" },
     "waCode": { "fr": "code", "ar": "الرمز", "en": "code" }
   }/*PARCOURS-FIN*/;
+  // ===== ÉTAPE DE PAIEMENT COMMUNE (30/11/2026, règle § 74 : un seul modèle, amélioré à UN endroit) =====
+  // JSON STRICT entre PAIEMENT-DEBUT / PAIEMENT-FIN : balisage (modele, appli, aide, motifCode), style (css, recopié dans assets/style.css de
+  // chaque site par synchroniser.py), applications (liens Google Play / App Store), empreintes des images (assets/paiement/). La page est
+  // écrite à la construction de chaque site (pass_commun_textes.py / .mjs : etape_paiement) ; ce module la rend vivante (brancherPaiement :
+  // App Store sur iPhone, « ? » qui montre l'écran de transfert de l'application, montant de la formule choisie après la commande).
+  var PAIEMENT = /*PAIEMENT-DEBUT*/{
+ "_lisez": "ÉTAPE DE PAIEMENT COMMUNE (règle § 74, CONSIGNES.md § 2 bis, 30/11/2026). Source UNIQUE du balisage, du style et des logos de l'étape de paiement des 8 sites. Lu par tools/pass_commun_textes.py / .mjs (construction des sites), par synchroniser.py (CSS recopiée dans assets/style.css, images dans assets/paiement/) et par l'e-mail. {T:clé} = texte commun du bloc PARCOURS ; {R} = chemin vers la racine du site.",
+ "applis": [
+  {
+   "id": "d17",
+   "nom": "D17",
+   "android": "https://play.google.com/store/apps/details?id=tn.mobipost",
+   "ios": "https://apps.apple.com/tn/app/digipostbank-d17/id1475640303",
+   "aide": true
+  },
+  {
+   "id": "izi",
+   "nom": "izi",
+   "android": "https://play.google.com/store/apps/details?id=tn.izi.consumer",
+   "ios": "https://apps.apple.com/tn/app/izi/id1603653941",
+   "aide": true
+  },
+  {
+   "id": "flouci",
+   "nom": "Flouci",
+   "android": "https://play.google.com/store/apps/details?id=com.kaoun.flouci",
+   "ios": "https://apps.apple.com/tn/app/flouci/id1486786024",
+   "aide": false
+  },
+  {
+   "id": "wafacash",
+   "nom": "Wafacash",
+   "android": "https://play.google.com/store/apps/details?id=com.b3g.wafacash.jibi",
+   "ios": "https://apps.apple.com/tn/app/wafacash/id1200782472",
+   "aide": false
+  }
+ ],
+ "numero": {
+  "fr": "24 321 390",
+  "ar": "24321390",
+  "en": "+216 24 321 390"
+ },
+ "modele": [
+  "<div class=\"paie\" data-paie=\"{MODE}\"><ol class=\"paie-etapes\">",
+  "<li>{T:paieAppli}<div class=\"paie-applis\">{APPLIS}</div><div class=\"paie-aide-zone\"></div></li>",
+  "<li>{T:paieTransfert}<div class=\"a-taper-lignes\"><div>{T:paieNumero} <span class=\"a-taper\">{NUMERO}</span></div>",
+  "<div>{T:paieMontant} <span class=\"a-taper\" data-paie-slot=\"montant\">{MONTANT}</span></div></div></li>",
+  "<li><span class=\"motif-ligne{MOTIF_CLASSE}\">{T:paieMotif} <span data-paie-slot=\"motif\">{MOTIF}</span></span><br>{T:paieCapture}</li>",
+  "</ol><p class=\"paie-confiance\">{T:paieConfiance}</p></div>"
+ ],
+ "appli": "<span class=\"appli-groupe\"><a class=\"btn-appli\" data-app=\"{ID}\" data-ios=\"{IOS}\" href=\"{ANDROID}\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"{R}assets/paiement/{ID}.webp\" alt=\"{NOM}\" width=\"44\" height=\"44\"><span class=\"appli-ouvrir\">{T:paieOuvrir}</span></a>{AIDE}</span>",
+ "aide": "<details class=\"aide-une\" data-aide=\"{ID}\"><summary title=\"{NOM} ?\" aria-label=\"{NOM} ?\">?</summary></details>",
+ "motifCode": "<span class=\"a-taper\"><bdi dir=\"ltr\" class=\"paie-code\" data-code>{CODE}</bdi></span> <small>{T:paieNumCommande}</small>",
+ "css": [
+  "/*PAIEMENT-COMMUN-DEBUT*/",
+  "/* ÉTAPE DE PAIEMENT COMMUNE (règle § 74) : recopiée depuis le module commun du Pass (pass-commun.js, bloc PAIEMENT) par synchroniser.py. NE PAS MODIFIER ICI. */",
+  ".paie-applis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px;max-width:300px}",
+  ".appli-groupe{position:relative;display:block;min-width:0}",
+  ".btn-appli{display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 3px 4px;border-radius:14px;background:#fff;border:2px solid var(--p,#1F5FA8);box-shadow:0 3px 0 var(--p,#1F5FA8),0 4px 10px rgba(0,0,0,.18);text-decoration:none;transition:transform .08s,box-shadow .08s}",
+  ".btn-appli img{width:100%;max-width:52px;height:auto;aspect-ratio:1;border-radius:10px;display:block}",
+  ".btn-appli .appli-ouvrir{font-size:11.5px;white-space:nowrap;font-weight:800;color:#1A4F8C;line-height:1}",
+  ".btn-appli:active{transform:translateY(3px);box-shadow:0 0 0 var(--p,#1F5FA8),0 1px 4px rgba(0,0,0,.18)}",
+  ".aide-une{position:absolute;top:-9px;right:-7px;z-index:2;margin:0;padding:0;border:0;background:none}",
+  "html[dir=\"rtl\"] .aide-une{right:auto;left:-7px}",
+  ".aide-une>summary{list-style:none;cursor:pointer;box-sizing:border-box;width:24px;height:24px;min-height:0;padding:0;margin:0;gap:0;border:0;border-radius:50%;background:#F2B33D;color:#14202E;font-weight:800;font-size:14px;box-shadow:0 0 0 2px #fff;line-height:1;display:flex;align-items:center;justify-content:center;text-align:center;animation:paie-attire 1.6s ease-out .8s 3}",
+  ".aide-une>summary::-webkit-details-marker{display:none}",
+  ".aide-une>summary::after,.aide-une>summary::before{content:none!important}",
+  ".aide-une[open]>summary{animation:none}",
+  "@keyframes paie-attire{0%{box-shadow:0 0 0 0 rgba(242,179,61,.75);transform:scale(1)}35%{transform:scale(1.15)}70%{box-shadow:0 0 0 12px rgba(242,179,61,0);transform:scale(1)}100%{box-shadow:0 0 0 0 rgba(242,179,61,0)}}",
+  "@media (prefers-reduced-motion:reduce){.aide-une>summary{animation:none}}",
+  ".paie-aide-zone:empty{display:none}",
+  ".paie-aide-image{margin:8px 0 0}",
+  ".paie-aide-image img{width:100%;max-width:260px;height:auto;border-radius:12px;border:1px solid #E1E7EE;display:block}",
+  ".paie-aide-image figcaption{font-weight:800;font-size:13px}",
+  ".a-taper{display:inline-block;max-width:100%;background:#FFE08A;color:#14202E;border-radius:8px;padding:3px 10px;font-weight:800;line-height:1.3;letter-spacing:.3px}",
+  ".a-taper-lignes{display:grid;gap:8px;margin-top:6px}",
+  ".a-taper-lignes>div{line-height:1.3}",
+  ".motif-ligne small{font-size:11px;font-weight:600;opacity:.85;letter-spacing:-.1px}",
+  ".motif-avec-code .a-taper{padding:1px 6px;white-space:nowrap}",
+  "/*PAIEMENT-COMMUN-FIN*/"
+ ],
+ "fichiers": {
+  "d17.webp": "09892253f3ed637662d3f84ba03bd1148b077a669b4cdbd9dc40401c37d847ba",
+  "email-d17.png": "4a88b70c2fd041e865a51ab66041fb1ef4c6bf1266909246ac5870308cb568b2",
+  "email-flouci.png": "9692f4985e5a1228648e97ac7b61ada393f94684a992595292a6e2e9125bea17",
+  "email-izi.png": "dd4280a890d3b8048b7334031fe3a1cf3a32ce6540291f1ea122242c5734158e",
+  "email-wafacash.png": "a0022e858c2819450cb42e74236a3cfc5f8a1a18118996cc7fcf1d2da8ed8fd8",
+  "flouci.webp": "ebe018c46c5c9d55eb3b418d42e707c7bc4dca72985d4a7021e2901a1c9cd879",
+  "izi.webp": "95600e20335d28f34a8f3aafa92507c9901d2b7fda2fb8a2041aaef06d060402",
+  "transfert2-d17.svg": "ab9dbaf0dde7069a5a75cae23c287952c7134ce1bb4821643f5da26ce4f48642",
+  "transfert2-izi.svg": "b8000825e5053ceecaf25cc3ada777a85f03e1b824f0ded397c240691cd4a2cc",
+  "wafacash.webp": "46a82dea994c81402eea660ae5d6e144aef9aec4fef71c2e66386c30dd13ea4d"
+ }
+}/*PAIEMENT-FIN*/;
   for (var kp in PARCOURS) if (Object.prototype.hasOwnProperty.call(PARCOURS, kp)) TEXTES[kp] = PARCOURS[kp];
 
   // ---- petits outils (aussi utilisés par les réglages des sites) ----
@@ -164,6 +261,42 @@
       x[i].textContent = m[1] + o[l] + m[2];
     }
   }
+  // ---- étape de paiement commune (règle § 74) : la page l'écrit à la construction ; ici on la rend vivante ----
+  // App Store au lieu de Google Play sur iPhone / iPad ; le « ? » jaune d'une application montre SEULEMENT l'écran de transfert de cette
+  // application (image transfert2-<id>.svg à côté de son logo : écrans vérifiés sur les captures d'Ahmed du 30/11/2026), un seul ouvert à la fois. Bloc déjà branché = ignoré (data-paie-vivant).
+  function surIphone() {
+    try { return /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); } catch (e) { return false; }
+  }
+  function echapperAttr(t) { return echapperHtml(t).replace(/"/g, "&quot;"); }
+  function brancherPaiement(racine) {
+    var blocs = (racine || document).querySelectorAll(".paie[data-paie]"), ios = surIphone();
+    for (var i = 0; i < blocs.length; i++) (function (b) {
+      if (b.getAttribute("data-paie-vivant")) return;
+      b.setAttribute("data-paie-vivant", "1");
+      var k, a = b.querySelectorAll("a[data-ios]");
+      if (ios) for (k = 0; k < a.length; k++) a[k].setAttribute("href", a[k].getAttribute("data-ios"));
+      var zone = b.querySelector(".paie-aide-zone"), aides = b.querySelectorAll("details.aide-une");
+      function montrer(d) {
+        if (!zone) return;
+        if (d.open) {
+          for (var j = 0; j < aides.length; j++) if (aides[j] !== d && aides[j].open) aides[j].open = false;
+          var id = d.getAttribute("data-aide"), img = d.parentNode && d.parentNode.querySelector("img");
+          if (!img || !/^[a-z0-9]+$/.test(id || "")) return;
+          var src = String(img.getAttribute("src") || "").replace(/[^\/]*\.webp(\?.*)?$/, "transfert2-" + id + ".svg"), nom = img.getAttribute("alt") || id;
+          zone.innerHTML = '<figure class="paie-aide-image"><img src="' + echapperAttr(src) + '" alt="' + echapperAttr(nom) + '" width="240" height="300"><figcaption>' +
+            echapperHtml(nom) + "</figcaption></figure>";
+        } else {
+          var ouvert = false;
+          for (var m = 0; m < aides.length; m++) if (aides[m].open) ouvert = true;
+          if (!ouvert) zone.innerHTML = "";
+        }
+      }
+      for (k = 0; k < aides.length; k++) aides[k].addEventListener("toggle", function (ev) { montrer(ev.currentTarget || this); });
+    })(blocs[i]);
+  }
+  // prix d'une formule dans la langue : « 19 DT », « 19 دينارًا »
+  function prixLu(prix, langue) { return langue === "ar" ? prix + " " + dinars(prix) : prix + " DT"; }
+
   function aujourdhui() { return new Date().toISOString().slice(0, 10); }
   function echapperRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
@@ -171,9 +304,11 @@
     version: VERSION, textes: TEXTES, parcours: PARCOURS, cle: CLE, jours: JOURS, formspree: FORMSPREE, emailApi: EMAIL_API, whatsapp: WHATSAPP,
     coches: coches, dinars: dinars, telephoneTn: telephoneTn, telephoneInternational: telephoneInternational, encoder: encoder, nouveauCode: nouveauCode,
     texteCommun: texteCommun, messageWa: messageWa, lienWaMessage: lienWaMessage, remplirTextes: remplirTextes, echapperHtml: echapperHtml,
-    brancher: brancher
+    brancher: brancher, paiement: PAIEMENT, brancherPaiement: brancherPaiement, prixLu: prixLu
   };
   window.ESSAI_ALERTES = { encoder: encoder };   // nom gardé : les tests des sites l'utilisent
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { brancherPaiement(document); });
+  else brancherPaiement(document);
 
   function brancher(R) {
     R = R || {};
@@ -228,6 +363,13 @@
       for (i = 0; i < x.length; i++) x[i].textContent = code;
       x = document.querySelectorAll("[data-formule]");
       for (i = 0; i < x.length; i++) x[i].textContent = formuleLue(cmd.formule);
+      // étape de paiement d'une commande (data-paie="code") : le montant devient celui de la formule choisie (« 19 DT »)
+      var fx = R.formules && R.formules[cmd.formule];
+      if (fx && fx.prix) {
+        x = document.querySelectorAll('.paie[data-paie="code"] [data-paie-slot="montant"]');
+        for (i = 0; i < x.length; i++) x[i].textContent = prixLu(fx.prix, langue());
+      }
+      brancherPaiement(document);
       x = document.querySelectorAll(R.selecteurWa || "a.btn-wa");
       for (i = 0; i < x.length; i++) x[i].setAttribute("href", lienWa(code, cmd.formule, nom));
       emailAuto();

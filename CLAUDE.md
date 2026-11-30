@@ -255,3 +255,17 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   texte est écrit à la construction (`tools/pass_commun_textes.py|.mjs`, COPIES du module : ne pas les modifier ici) et réécrit par le module ; bouton de
   preuve `href="https://wa.me/21624321390"` sans message (le module l'écrit). **Modifier un de ces textes = le module, puis `synchroniser.py`,
   reconstruire, tests, envoyer** (robot `pass-commun.yml`). Le test du site (`verifierSite`) refuse un texte commun écrit à la main ou différent du module.
+
+## 30/11/2026 — Étape de paiement : nouveau modèle (module commun, règle § 74)
+- L'étape de paiement des Pass / Alertes est maintenant ÉCRITE PAR LE MODULE COMMUN (bloc `PAIEMENT` de `assets/pass-commun.js`, copie du module de
+  projets-ahmed) : 4 applications sur une ligne (D17, izi, Flouci, Wafacash, logo complet + « Ouvrir › », Google Play ; App Store sur iPhone),
+  « ? » jaune animé sur D17 et izi (écran de transfert de CETTE application : `assets/paiement/transfert2-d17.svg` / `transfert2-izi.svg`,
+  vérifiés sur les captures d'Ahmed du 30/11), « Faites un transfert : » puis « Numéro : [24 321 390] » et « Montant : [prix] » en cases jaunes
+  sur deux lignes, « Motif : [CODE] (n° de commande) », nouvelle phrase de confiance (4 applications). Après une commande, le montant devient
+  celui de la formule choisie. Plus de « ? » sous le montant, ni « Sur iPhone : … », ni « Dans D17 : Transfert d'argent… ».
+- Balisage : `etape_paiement` / `etapePaiement` de `tools/pass_commun_textes.py|.mjs` (COPIES du module) ; ici seulement le MONTANT et le MOTIF
+  « avant commande » propres au site. Style : bloc `/*PAIEMENT-COMMUN-DEBUT*/ … /*PAIEMENT-COMMUN-FIN*/` à la fin de `assets/style.css` ; images :
+  `assets/paiement/` (logos WebP, PNG de l'e-mail `email-*.png`, écrans) — tous recopiés par `synchroniser.py` : NE JAMAIS LES MODIFIER ICI.
+- Garde-fou : le test du site (`verifierSite`) refuse une étape écrite à la main ou différente du module, un style ou un logo différent du module.
+  Améliorer l'étape = le module (projets-ahmed), puis `synchroniser.py`, reconstruire, tests, envoyer (robot `pass-commun.yml`).
+- Conférences : Alertes Pro GRATUITES, l'étape n'est PAS montrée ; `liste_paiements()` utilise déjà le module si `ABO["gratuit"]` repasse à False.

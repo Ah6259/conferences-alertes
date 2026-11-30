@@ -451,3 +451,29 @@ html[dir="rtl"] .paie-etapes>li::before{left:auto;right:12px}
 .abo-attente .attente-titre{font-size:16.5px}
 .abo-attente .btn-tg-essai{margin:10px 0}
 .abo-attente .abo-nouvelle{width:100%;max-width:340px;margin-top:10px;cursor:pointer;font-family:inherit}
+/*PAIEMENT-COMMUN-DEBUT*/
+/* ÉTAPE DE PAIEMENT COMMUNE (règle § 74) : recopiée depuis le module commun du Pass (pass-commun.js, bloc PAIEMENT) par synchroniser.py. NE PAS MODIFIER ICI. */
+.paie-applis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px;max-width:300px}
+.appli-groupe{position:relative;display:block;min-width:0}
+.btn-appli{display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 3px 4px;border-radius:14px;background:#fff;border:2px solid var(--p,#1F5FA8);box-shadow:0 3px 0 var(--p,#1F5FA8),0 4px 10px rgba(0,0,0,.18);text-decoration:none;transition:transform .08s,box-shadow .08s}
+.btn-appli img{width:100%;max-width:52px;height:auto;aspect-ratio:1;border-radius:10px;display:block}
+.btn-appli .appli-ouvrir{font-size:11.5px;white-space:nowrap;font-weight:800;color:#1A4F8C;line-height:1}
+.btn-appli:active{transform:translateY(3px);box-shadow:0 0 0 var(--p,#1F5FA8),0 1px 4px rgba(0,0,0,.18)}
+.aide-une{position:absolute;top:-9px;right:-7px;z-index:2;margin:0;padding:0;border:0;background:none}
+html[dir="rtl"] .aide-une{right:auto;left:-7px}
+.aide-une>summary{list-style:none;cursor:pointer;box-sizing:border-box;width:24px;height:24px;min-height:0;padding:0;margin:0;gap:0;border:0;border-radius:50%;background:#F2B33D;color:#14202E;font-weight:800;font-size:14px;box-shadow:0 0 0 2px #fff;line-height:1;display:flex;align-items:center;justify-content:center;text-align:center;animation:paie-attire 1.6s ease-out .8s 3}
+.aide-une>summary::-webkit-details-marker{display:none}
+.aide-une>summary::after,.aide-une>summary::before{content:none!important}
+.aide-une[open]>summary{animation:none}
+@keyframes paie-attire{0%{box-shadow:0 0 0 0 rgba(242,179,61,.75);transform:scale(1)}35%{transform:scale(1.15)}70%{box-shadow:0 0 0 12px rgba(242,179,61,0);transform:scale(1)}100%{box-shadow:0 0 0 0 rgba(242,179,61,0)}}
+@media (prefers-reduced-motion:reduce){.aide-une>summary{animation:none}}
+.paie-aide-zone:empty{display:none}
+.paie-aide-image{margin:8px 0 0}
+.paie-aide-image img{width:100%;max-width:260px;height:auto;border-radius:12px;border:1px solid #E1E7EE;display:block}
+.paie-aide-image figcaption{font-weight:800;font-size:13px}
+.a-taper{display:inline-block;max-width:100%;background:#FFE08A;color:#14202E;border-radius:8px;padding:3px 10px;font-weight:800;line-height:1.3;letter-spacing:.3px}
+.a-taper-lignes{display:grid;gap:8px;margin-top:6px}
+.a-taper-lignes>div{line-height:1.3}
+.motif-ligne small{font-size:11px;font-weight:600;opacity:.85;letter-spacing:-.1px}
+.motif-avec-code .a-taper{padding:1px 6px;white-space:nowrap}
+/*PAIEMENT-COMMUN-FIN*/

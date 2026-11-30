@@ -21,7 +21,7 @@ https://conferences.clicvia.com/ (anglais par défaut ; menu « FR / EN / ع » 
 Voir le README du dépôt **privé** `conferences-abonnes` : créer le robot Telegram, mettre son jeton dans les Secrets du
 dépôt privé, écrire son nom dans `robot/reglages.py` (`TELEGRAM_ROBOT_ALERTES`), puis activer chaque inscription avec le
 bouton `activer-abonne` depuis l'application GitHub du téléphone.
-**Paiement international** : aujourd'hui D17 / IZI (Tunisie) ; pour l'étranger le site dit « carte bancaire :
+**Paiement international** : aujourd'hui D17, izi, Flouci, Wafacash (Tunisie) ; pour l'étranger le site dit « carte bancaire :
 bientôt, écrivez-nous sur WhatsApp ». Choix à faire : Konnect (carte) ou un autre service (voir l'étude privée).
 
 **Voir si les visiteurs vont vers les Alertes Pro (28/11/2026)** : GoatCounter (lien « Statistiques » du portail) → chercher

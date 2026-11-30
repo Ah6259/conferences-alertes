@@ -181,9 +181,9 @@ CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self
 # ------------------------------------------------------------ Alertes Pro (abonnement payant, comme le site Appels d'offres)
 ABO = {
     "prix_mois": 9, "prix_an": 79, "rappel_jours": 3,     # plus d'essai gratuit depuis le 20/10/2026 (décision d'Ahmed)
-    "numero": "24 321 390", "whatsapp": "21624321390", "paiements": ["D17", "IZI"],
+    "numero": "24 321 390", "whatsapp": "21624321390", "paiements": ["D17", "izi", "Flouci", "Wafacash"],
     "formspree": "https://formspree.io/f/mwlpakqj",
-    # 21/10/2026, décision d'Ahmed : site international -> Alertes Pro GRATUITES pour commencer. Le code du paiement (D17/IZI)
+    # 21/10/2026, décision d'Ahmed : site international -> Alertes Pro GRATUITES pour commencer. Le code du paiement (D17, izi, Flouci, Wafacash)
     # est gardé : remettre False pour revenir au payant (même interrupteur dans le robot privé : GRATUIT de tools/alertes.py).
     "gratuit": True,
 }
@@ -913,40 +913,16 @@ def lien_preuve(ident="abo-preuve"):
             f'<p class="petit sans-capture">{PC("sansCaptureAlertes")}</p>')
 
 
-APPLIS = {  # liens officiels (Google Play, App Store), demande d'Ahmed du 08/10/2026 ; Wafacash retiré (pas de compte)
-    "D17": ("https://play.google.com/store/apps/details?id=tn.mobipost", "https://apps.apple.com/tn/app/digipostbank-d17/id1475640303"),
-    "IZI": ("https://play.google.com/store/apps/details?id=tn.izi.consumer", "https://apps.apple.com/tn/app/izi/id1603653941"),
-}
-
-
-def lien_appli(m, t):
-    return f'<a class="appli" href="{APPLIS[m][t == "iPhone"]}" target="_blank" rel="noopener noreferrer">{t}</a>'
-
-
-# logos D17 / IZI et bouton « ? » avec les écrans d'exemple dessinés par nous (demande d'Ahmed, 08/10/2026)
-def logo_appli(m):
-    return f'<img src="../assets/paiement/{m.lower()}.png" alt="{m}" width="44" height="44">'
-
-
-AIDE_TRANSFERT = '<details class="aide-transfert"><summary title="Voir comment faire" aria-label="Voir comment faire">?</summary><div class="aide-images"><figure><img src="../assets/paiement/transfert-d17.svg" alt="Exemple D17 : Transfert rapide, numéro 24 321 390, montant, Envoyer" width="240" height="300" loading="lazy"><figcaption>D17</figcaption></figure><figure><img src="../assets/paiement/transfert-izi.svg" alt="Exemple IZI : Transfert, montant, numéro 24 321 390, Suivant" width="240" height="300" loading="lazy"><figcaption>IZI</figcaption></figure></div></details>'
+# Étape de paiement COMMUNE (30/11/2026, règle § 74) : écrite par etape_paiement du module commun (assets/pass-commun.js, bloc PAIEMENT),
+# jamais ici (montrée seulement si les Alertes Pro redeviennent payantes : ABO["gratuit"] = False).
+PAIEMENT = PCT.lire_paiement(os.path.join(RACINE_SITE, "assets", "pass-commun.js"))
 
 
 def liste_paiements(ident="abo-etranger", avec_code=False):
     """avec_code : le motif affiche le code de la commande (rempli par le module commun assets/pass-commun.js, attribut data-code)."""
     # paiement en 3 étapes numérotées + phrase de confiance (demande d'Ahmed, 08/10/2026 : simple, rassurant)
-    applis = "".join(f'<a class="appli-btn" href="{APPLIS[m][0]}" target="_blank" rel="noopener noreferrer">{logo_appli(m)}</a>' for m in ABO["paiements"])
-    ios = " · ".join(f'<a class="appli" href="{APPLIS[m][1]}" target="_blank" rel="noopener noreferrer">{m}</a>' for m in ABO["paiements"])
-    e1, e1b = L("Ouvrez l'application :", 'Open the app:', 'افتح التطبيق:'), L('Sur iPhone :', 'On iPhone:', 'على آيفون:')
-    e2 = L('Dans D17 : « Transfert d’argent » puis « Transfert rapide ». Dans IZI : « Transfert ». Tapez le numéro', 'In D17: “Transfert d’argent” then “Transfert rapide”. In IZI: “Transfert”. Enter the number', 'في D17: « تحويل الأموال » ثم « التحويل السريع ». في IZI: « تحويل ». أدخل الرقم')
-    e2b, e3 = L('Montant :', 'Amount:', 'المبلغ:'), L('Motif :', 'Reference:', 'سبب الدفع:')
-    e3b = L('Puis envoyez la capture du paiement par WhatsApp (bouton vert).', 'Then send the payment screenshot on WhatsApp (green button).', 'ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر).')
-    conf = L("Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.", 'You pay directly in the official app of La Poste Tunisienne (D17) or Zitouna Paiement (IZI): we never see your codes.', 'تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك.')
-    motif = L('votre code personnel (donné à l’inscription)', 'your personal code (given at sign-up)', 'رمزك الشخصي (يُعطى عند التسجيل)')
-    if avec_code:
-        motif = L('votre numéro de commande', 'your order number', 'رقم طلبك') + ' <bdi class="code-motif" data-code dir="ltr"></bdi>'
-    paie = (f'<div class="paie"><ol class="paie-etapes"><li>{e1} <span class="applis">{applis}</span><br><span class="petit">{e1b} {ios}</span></li>'
-            f'<li>{e2} <strong><bdi dir="ltr">{ABO["numero"]}</bdi></strong>.<br>{e2b} <strong>{prix_abo()}</strong>{AIDE_TRANSFERT}</li>'
-            f'<li>{e3} <strong>{motif}</strong>. {e3b}</li></ol><p class="paie-confiance">{conf}</p></div>')
+    motif = None if avec_code else L('votre code personnel (donné à l’inscription)', 'your personal code (given at sign-up)', 'رمزك الشخصي (يُعطى عند التسجيل)')
+    paie = PCT.etape_paiement(PARCOURS, PAIEMENT, ("fr", "en", "ar"), "../", prix_abo(), motif)
     etranger = (f'<p class="carte-etranger">{L("Paiement par carte pour l\'étranger : bientôt ; écrivez-nous sur WhatsApp.", "Card payment from abroad: coming soon; write to us on WhatsApp.", "الدفع بالبطاقة من الخارج: قريبًا؛ راسلنا عبر واتساب.")}</p>'
                 + lien_wa(TEXTE_ETRANGER, ident, L("Je suis à l'étranger : écrire sur WhatsApp", "I am abroad: write on WhatsApp", "أنا خارج تونس: راسلنا عبر واتساب")))
     return paie + etranger
@@ -955,9 +931,9 @@ def liste_paiements(ident="abo-etranger", avec_code=False):
 # « Comment ça marche ? » : inscription immédiate si le robot Telegram est réglé (règle commune § 15), sinon l'ancien parcours.
 # Plus d'essai gratuit depuis le 20/10/2026 (décision d'Ahmed) : les alertes commencent dès réception du paiement.
 ETAPES_ESSAI = {
-    ('fr', True): "    <li>La page vous donne votre <b>code personnel</b> et un bouton « Ouvrir Telegram » : touchez <b>DÉMARRER</b> (vos choix sont dans le lien).</li>\n    <li>Vous payez par D17 ou IZI, avec pour motif votre code, et envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement.</li>",
+    ('fr', True): "    <li>La page vous donne votre <b>code personnel</b> et un bouton « Ouvrir Telegram » : touchez <b>DÉMARRER</b> (vos choix sont dans le lien).</li>\n    <li>Vous payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code, et envoyez la preuve par WhatsApp : vos alertes commencent dès réception du paiement.</li>",
     ('fr', False): '    <li>Nous activons votre abonnement (en général sous 24 heures) et vous envoyons votre <b>code personnel</b>.</li>\n    <li>Dans Telegram, vous ouvrez notre robot et envoyez <b>/start</b> suivi de votre code.</li>',
-    ('en', True): "    <li>The page gives you your <b>personal code</b> and an “Open Telegram” button: tap <b>START</b> (your choices are in the link).</li>\n    <li>You pay by D17 or IZI, with your code as reference, and send the proof on WhatsApp: your alerts start as soon as we receive the payment.</li>",
+    ('en', True): "    <li>The page gives you your <b>personal code</b> and an “Open Telegram” button: tap <b>START</b> (your choices are in the link).</li>\n    <li>You pay by D17, izi, Flouci or Wafacash, with your code as reference, and send the proof on WhatsApp: your alerts start as soon as we receive the payment.</li>",
     ('en', False): '    <li>We activate your subscription (usually within 24 hours) and send you your <b>personal code</b>.</li>\n    <li>In Telegram, open our bot and send <b>/start</b> followed by your code.</li>',
     ('ar', True): '    <li>تعطيك الصفحة <b>رمزك الشخصي</b> وزر « افتح تيليغرام »: المس <b>ابدأ</b> (اختياراتك موجودة في الرابط).</li>\n    <li>تدفع عبر \u2068D17\u2069 أو \u2068IZI\u2069 مع ذكر رمزك، وترسل الإثبات عبر واتساب: تبدأ تنبيهاتك فور استلام الدفع.</li>',
     ('ar', False): '    <li>نفعّل اشتراكك (عادة في غضون \u206624\u2069 ساعة) ونرسل إليك <b>رمزك الشخصي</b>.</li>\n    <li>في تيليغرام، تفتح برنامجنا وترسل <b><bdi dir="ltr">/start</bdi></b> متبوعًا برمزك.</li>',
@@ -1067,9 +1043,9 @@ def pages_abonnement(confs, adr, v, etat):
         ruban = L("Pas de renouvellement automatique", "No automatic renewal", "لا تجديد آلي")
         avantages_fin = f"""    <li>{L(f"Pas de renouvellement automatique : rappel {rj} jours avant la fin, puis l'alerte s'arrête simplement", f"No automatic renewal: reminder {rj} days before the end, then alerts simply stop", f"لا تجديد آلي: تذكير قبل النهاية بـ{ISO(rj)} أيام، ثم يتوقف التنبيه ببساطة")}</li>
     <li><strong>{L("Sans engagement au-delà d'un an", "No commitment beyond one year", "دون التزام بعد السنة")}</strong></li>"""
-        bloc_paiement = f"""  <p class="petit masque-si-paiement">{L("Paiement par D17 ou IZI (bouton « Paiement »), avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
-                      "Payment by D17 or IZI (“Payment” button), with your personal code as reference: your alerts start as soon as we receive the payment. An invoice is sent to you.",
-                      "الدفع عبر ⁨D17⁩ أو ⁨IZI⁩ (زر «الدفع») مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
+        bloc_paiement = f"""  <p class="petit masque-si-paiement">{L("Paiement par D17, izi, Flouci ou Wafacash (bouton « Paiement »), avec pour motif votre code personnel : vos alertes commencent dès réception du paiement. Une facture vous est adressée.",
+                      "Payment by D17, izi, Flouci or Wafacash (“Payment” button), with your personal code as reference: your alerts start as soon as we receive the payment. An invoice is sent to you.",
+                      "الدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ (زر «الدفع») مع ذكر رمزك الشخصي: تبدأ تنبيهاتك فور استلام الدفع. تُرسل إليك فاتورة.")}</p>
   <details class="paiement" id="paiement"><summary class="btn-clair">{L("Paiement", "Payment", "الدفع")}</summary>
     {liste_paiements()}
     {lien_preuve()}
@@ -1085,7 +1061,7 @@ def pages_abonnement(confs, adr, v, etat):
     </fieldset>
 """
         apres_paiement = f"""    <h3>{L("Paiement", "Payment", "الدفع")}</h3>
-    <p>{L("Payez par D17 ou IZI, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement.", "Pay by D17 or IZI, with your personal code as reference: your alerts start as soon as we receive the payment.", "ادفع عبر ⁨D17⁩ أو ⁨IZI⁩ مع ذكر رمزك الشخصي كسبب للدفع: تبدأ تنبيهاتك فور استلام الدفع.")}</p>
+    <p>{L("Payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement.", "Pay by D17, izi, Flouci or Wafacash, with your personal code as reference: your alerts start as soon as we receive the payment.", "ادفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي كسبب للدفع: تبدأ تنبيهاتك فور استلام الدفع.")}</p>
     {liste_paiements("abo-etranger-apres", avec_code=True)}
     {lien_preuve("abo-preuve-apres")}
     <p class="petit filet">{FILET}</p>
@@ -1194,9 +1170,9 @@ def pages_abonnement(confs, adr, v, etat):
           f"{pm} TND per month or {pa} TND per year (Tunisian dinars). The price shown at sign-up applies to the whole paid period.",
           f"{ISO(pm)} دينار في الشهر أو {ISO(pa)} دينار في السنة. السعر المعروض عند التسجيل يُطبَّق على كامل المدة المدفوعة.")),
         (("3. Paiement et facture", "3. Payment and invoice", "3. الدفع والفاتورة"),
-         (f"Paiement par D17 ou IZI au {num}, avec pour motif le code personnel de l'abonné (donné à l'inscription), puis preuve envoyée par WhatsApp au même numéro. Paiement par carte depuis l'étranger : bientôt (nous écrire sur WhatsApp). La période payée commence le jour de l'activation, ou après la période déjà payée. Une facture est adressée à l'abonné.",
-          f"Payment by D17 or IZI to {num}, with the subscriber's personal code (given at sign-up) as reference, then proof sent on WhatsApp to the same number. Card payment from abroad: coming soon (write to us on WhatsApp). The paid period starts on the day of activation, or after the period already paid. An invoice is sent to the subscriber.",
-          f"الدفع عبر ⁨D17⁩ أو ⁨IZI⁩ على الرقم {ISO(num)} مع ذكر الرمز الشخصي للمشترك (يُعطى عند التسجيل)، ثم إرسال الإثبات عبر واتساب على نفس الرقم. الدفع بالبطاقة من الخارج: قريبًا (راسلنا عبر واتساب). تبدأ المدة المدفوعة يوم التفعيل، أو بعد المدة المدفوعة سابقًا. تُرسل فاتورة إلى المشترك.")),
+         (f"Paiement par D17, izi, Flouci ou Wafacash au {num}, avec pour motif le code personnel de l'abonné (donné à l'inscription), puis preuve envoyée par WhatsApp au même numéro. Paiement par carte depuis l'étranger : bientôt (nous écrire sur WhatsApp). La période payée commence le jour de l'activation, ou après la période déjà payée. Une facture est adressée à l'abonné.",
+          f"Payment by D17, izi, Flouci or Wafacash to {num}, with the subscriber's personal code (given at sign-up) as reference, then proof sent on WhatsApp to the same number. Card payment from abroad: coming soon (write to us on WhatsApp). The paid period starts on the day of activation, or after the period already paid. An invoice is sent to the subscriber.",
+          f"الدفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ على الرقم {ISO(num)} مع ذكر الرمز الشخصي للمشترك (يُعطى عند التسجيل)، ثم إرسال الإثبات عبر واتساب على نفس الرقم. الدفع بالبطاقة من الخارج: قريبًا (راسلنا عبر واتساب). تبدأ المدة المدفوعة يوم التفعيل، أو بعد المدة المدفوعة سابقًا. تُرسل فاتورة إلى المشترك.")),
         (("4. Pas de renouvellement automatique", "4. No automatic renewal", "4. لا تجديد آلي"),
          (f"Sans engagement au-delà d'un an. Il n'y a aucun renouvellement automatique : un rappel est envoyé {rj} jours avant la fin ; sans nouveau paiement, l'alerte s'arrête simplement à la date de fin.",
           f"No commitment beyond one year. There is no automatic renewal: a reminder is sent {rj} days before the end; without a new payment, alerts simply stop on the end date.",
@@ -1241,7 +1217,7 @@ def pages_abonnement(confs, adr, v, etat):
   <p><a class="btn-pro" href="../#inscription">{L("Retour à l'inscription", "Back to sign-up", "العودة إلى التسجيل")}</a></p>
 </section>"""
     titre = "Pro Alerts terms (Telegram reminders for conferences) · Conditions de l'abonnement | Conference Radar"
-    desc = (("Pro Alerts terms: free for now, " if gratuit else f"Pro Alerts terms: {pm} TND / month or {pa} TND / year, no automatic renewal, payment D17 or IZI, ")
+    desc = (("Pro Alerts terms: free for now, " if gratuit else f"Pro Alerts terms: {pm} TND / month or {pa} TND / year, no automatic renewal, payment D17, izi, Flouci or Wafacash, ")
             + "personal data and cancellation. Conditions de l'abonnement Alertes Pro.")
     res.append(("abonnement/conditions/", page("abonnement/conditions/", "../../", titre, desc, hero, contenu, v, etat)))
     return res
