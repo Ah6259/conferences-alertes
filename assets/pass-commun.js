@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-11-29a";
+  var VERSION = "2026-11-30a";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -55,13 +55,46 @@
                        en: "Waiting for your payment: once it is checked, your Pass will open here by itself." },
     attenteImpossible: { fr: "En attente de votre paiement (vérification impossible pour le moment : revenez plus tard).",
                          ar: "في انتظار دفعتك (التثبت غير ممكن الآن: عد لاحقًا).",
-                         en: "Waiting for your payment (cannot check for now: come back later)." },
-    // message WhatsApp de la preuve (décision d'Ahmed du 29/11/2026) : {prix} = prix de la formule, {dinars} = mot arabe accordé, {site}
-    waPaye: { fr: "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", ar: "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
-              en: "I paid {prix} DT, here is the payment screenshot for {site}" },
-    waSansPrix: { fr: "Je joins la capture du paiement pour {site}", ar: "أرفق صورة الوصل لـ{site}", en: "Here is the payment screenshot for {site}" },
-    waCode: { fr: "code", ar: "الرمز", en: "code" }
+                         en: "Waiting for your payment (cannot check for now: come back later)." }
   };
+
+  // ===== TEXTES COMMUNS DU PARCOURS D'ACHAT (30/11/2026, Ahmed : « tous les sites ont la même chose ; on modifie à UN endroit ») =====
+  // Source UNIQUE de ces textes pour les 8 sites ET pour l'e-mail automatique. JSON STRICT entre les repères PARCOURS-DEBUT / PARCOURS-FIN :
+  // il est lu aussi par tools/pass_commun_textes.py / .mjs (repli HTML écrit à la construction de chaque site) et par
+  // email-clients/deployer.py + test_worker.mjs (e-mail). Dans une page, un élément `data-pc="<clé>"` (avec `data-l="fr|ar|en"` ou la langue
+  // de la page) reçoit ce texte ; un site ne peut PAS le remplacer par son réglage. Changer un texte = ICI, puis synchroniser.py, reconstruire
+  // chaque site, tests, envoyer (le robot pass-commun.yml le fait). Garde-fous : synchroniser.py --verifier, test_worker.mjs, test du site.
+  // waPaye / waSansPrix / waCode : message WhatsApp de la preuve (décision d'Ahmed du 29/11/2026) : {prix}, {dinars} (mot arabe accordé), {site}.
+  var PARCOURS = /*PARCOURS-DEBUT*/{
+    "boutonPreuve": { "fr": "J'ai payé : envoyer la capture du reçu", "ar": "دفعت: أرسل صورة الوصل", "en": "I paid: send the receipt screenshot" },
+    "sansCaptureAlertes": { "fr": "Sans capture et sans paiement reçu, les alertes ne sont pas activées.", "ar": "بدون صورة الوصل وبدون وصول الدفع، لا تُفعَّل التنبيهات.",
+                            "en": "Without a screenshot and without the payment received, the alerts are not activated." },
+    "sansCapturePass": { "fr": "Sans capture et sans paiement reçu, votre Pass n'est pas ouvert.", "ar": "بدون صورة الوصل وبدون وصول الدفع، لا تُفتح باقتك.",
+                         "en": "Without a screenshot and without the payment received, your Pass is not opened." },
+    "phraseCode": { "fr": "C'est votre numéro de commande : écrivez-le dans le motif du paiement, il nous sert à reconnaître votre paiement.",
+                    "ar": "هذا رقم طلبك: اكتبه في خانة سبب الدفع، يساعدنا على التعرّف على دفعتك.",
+                    "en": "This is your order number: write it in the payment reference, it helps us recognise your payment." },
+    "phraseEmail": { "fr": "Vous le recevez aussi par e-mail.", "ar": "يصلك أيضًا عبر البريد الإلكتروني.", "en": "You also receive it by e-mail." },
+    "promesseEmail": { "fr": "(vous y recevez votre code et les étapes du paiement)", "ar": "(يصلك عليه رمزك وخطوات الدفع)" },
+    "filet": { "fr": "Vous avez oublié le code dans le motif ? Ce n'est pas grave : envoyez quand même la preuve sur WhatsApp, nous retrouvons votre demande.",
+               "ar": "نسيت الرمز في سبب الدفع؟ لا بأس: أرسل الوصل على واتساب وسنجد طلبك.",
+               "en": "Forgot the code in the payment reference? No problem: send the proof on WhatsApp anyway, we will find your order." },
+    "nouvelleCommande": { "fr": "Nouvelle commande", "ar": "طلب جديد", "en": "New order" },
+    "paieAppli": { "fr": "Ouvrez l'application :", "ar": "افتح التطبيق:" },
+    "paieIphone": { "fr": "Sur iPhone :", "ar": "على آيفون:" },
+    "paieNumero": { "fr": "Dans D17 : « Transfert d’argent » puis « Transfert rapide ». Dans IZI : « Transfert ». Tapez le numéro",
+                    "ar": "في D17: « تحويل الأموال » ثم « التحويل السريع ». في IZI: « تحويل ». أدخل الرقم" },
+    "paieMontant": { "fr": "Montant :", "ar": "المبلغ:" },
+    "paieMotif": { "fr": "Motif :", "ar": "سبب الدفع:" },
+    "paieCapture": { "fr": "Puis envoyez la capture du paiement par WhatsApp (bouton vert).", "ar": "ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر)." },
+    "paieConfiance": { "fr": "Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.",
+                       "ar": "تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك." },
+    "waPaye": { "fr": "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", "ar": "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
+                "en": "I paid {prix} DT, here is the payment screenshot for {site}" },
+    "waSansPrix": { "fr": "Je joins la capture du paiement pour {site}", "ar": "أرفق صورة الوصل لـ{site}", "en": "Here is the payment screenshot for {site}" },
+    "waCode": { "fr": "code", "ar": "الرمز", "en": "code" }
+  }/*PARCOURS-FIN*/;
+  for (var kp in PARCOURS) if (Object.prototype.hasOwnProperty.call(PARCOURS, kp)) TEXTES[kp] = PARCOURS[kp];
 
   // ---- petits outils (aussi utilisés par les réglages des sites) ----
   function coches(form, nom) {
@@ -101,12 +134,43 @@
   }
   // « 7 دنانير », « 15 دينارًا », « 100 دينار » (accord du mot avec le nombre ; même calcul que dinars() du service d'e-mail)
   function dinars(n) { var r = Number(n) % 100; return r >= 3 && r <= 10 ? "دنانير" : r >= 11 ? "دينارًا" : "دينار"; }
+  function echapperHtml(t) { return String(t).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+  // texte commun du parcours dans une langue (fr si la langue manque ; jamais remplacé par un site)
+  function texteCommun(cle, langue) { var o = PARCOURS[cle]; return o ? (o[langue] != null ? o[langue] : o.fr) : ""; }
+  // message WhatsApp de la preuve, SANS réglage de site (pour un site qui écrit lui-même un lien, ex. Immobilier) :
+  // o = { langue, site, prix, formule (déjà dans la langue), code, nom } ; « J'ai payé <prix> DT, je joins la capture du paiement pour <site>
+  // — code <CODE> — <formule> — <nom>. » ; sans prix : « Je joins la capture… » ; sans code : pas de « code … »
+  function messageWa(o) {
+    var L = o.langue || "fr", prix = o.prix;
+    var p = [(prix ? texteCommun("waPaye", L) : texteCommun("waSansPrix", L)).replace("{prix}", prix).replace("{dinars}", dinars(prix)).replace("{site}", o.site || "")];
+    if (o.code) p.push(texteCommun("waCode", L) + " " + o.code);
+    if (o.formule) p.push(o.formule);
+    if (o.nom) p.push(o.nom);
+    return p.join(" — ") + ".";
+  }
+  function lienWaMessage(o) { return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(messageWa(o)); }
+  // remplit chaque élément [data-pc="<clé>"] avec le texte commun, dans SA langue (data-l de l'élément, sinon lang le plus proche) ;
+  // les espaces autour du texte sont gardés ; une langue absente du texte commun = élément laissé tel quel
+  function remplirTextes(racine, langueDefaut) {
+    var x = (racine || document).querySelectorAll("[data-pc]");
+    for (var i = 0; i < x.length; i++) {
+      var o = PARCOURS[x[i].getAttribute("data-pc")];
+      if (!o) continue;
+      var l = x[i].getAttribute("data-l"), p = x[i];
+      while (!l && p && p.getAttribute) { l = p.getAttribute("lang"); p = p.parentNode; }
+      l = l || langueDefaut || "fr";
+      if (o[l] == null) continue;
+      var m = /^(\s*)[\s\S]*?(\s*)$/.exec(x[i].textContent);
+      x[i].textContent = m[1] + o[l] + m[2];
+    }
+  }
   function aujourdhui() { return new Date().toISOString().slice(0, 10); }
   function echapperRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 
   var PC = window.PassCommun = {
-    version: VERSION, textes: TEXTES, cle: CLE, jours: JOURS, formspree: FORMSPREE, emailApi: EMAIL_API, whatsapp: WHATSAPP,
+    version: VERSION, textes: TEXTES, parcours: PARCOURS, cle: CLE, jours: JOURS, formspree: FORMSPREE, emailApi: EMAIL_API, whatsapp: WHATSAPP,
     coches: coches, dinars: dinars, telephoneTn: telephoneTn, telephoneInternational: telephoneInternational, encoder: encoder, nouveauCode: nouveauCode,
+    texteCommun: texteCommun, messageWa: messageWa, lienWaMessage: lienWaMessage, remplirTextes: remplirTextes, echapperHtml: echapperHtml,
     brancher: brancher
   };
   window.ESSAI_ALERTES = { encoder: encoder };   // nom gardé : les tests des sites l'utilisent
@@ -129,7 +193,7 @@
 
     function langue() { var l = document.documentElement.lang; return langues.indexOf(l) >= 0 ? l : langues[0]; }
     function choisir(o) { if (!o) return ""; var l = langue(); return o[l] != null ? o[l] : (o.fr != null ? o.fr : o.en); }
-    function texte(cle) { return choisir((R.textes && R.textes[cle]) || TEXTES[cle]); }
+    function texte(cle) { return choisir((!PARCOURS[cle] && R.textes && R.textes[cle]) || TEXTES[cle]); }   // textes communs : jamais remplacés
     function affiche(brut, formule) { return R.code && R.code.affiche ? R.code.affiche(brut, formule) : brut; }
     function formuleLue(f) { var x = R.formules && R.formules[f]; return x && x[langue()] != null ? x[langue()] : (f || ""); }
     function nomSite() { return choisir(R.nomSite) || ""; }
@@ -139,14 +203,21 @@
     // de la formule (sinon la formule lue) ; nom : seulement à l'envoi du formulaire, jamais gardé
     function formuleWa(f) { var x = R.formules && R.formules[f]; return x && x.wa ? choisir(x.wa) : formuleLue(f); }
     function lienWa(code, formule, nom) {
-      var x = R.formules && R.formules[formule], prix = x && x.prix;
-      var debut = (prix ? texte("waPaye") : texte("waSansPrix")).replace("{prix}", prix).replace("{dinars}", dinars(prix)).replace("{site}", nomSite());
-      var p = [debut, texte("waCode") + " " + code];
-      if (formule) p.push(formuleWa(formule));
-      if (nom) p.push(nom);
-      return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(p.join(" — ") + ".");
+      var x = R.formules && R.formules[formule];
+      return lienWaMessage({ langue: langue(), site: nomSite(), prix: x && x.prix, code: code, formule: formule ? formuleWa(formule) : "", nom: nom });
     }
-    PC.lienWa = lienWa;                           // pour les sites qui écrivent eux-mêmes un lien (Immobilier, liens sans commande)
+    // lien WhatsApp AVANT toute commande (bouton de l'offre, page revenue à son état de départ) : sans code ; prix et formule seulement
+    // si le site n'a qu'UNE formule (sinon on ne sait pas encore laquelle)
+    function lienWaSansCommande() {
+      var cles = R.formules ? Object.keys(R.formules) : [], f = cles.length === 1 ? cles[0] : "";
+      return lienWa("", f, "");
+    }
+    function liensSansCommande() {
+      var x = document.querySelectorAll(R.selecteurWa || "a.btn-wa");
+      for (var i = 0; i < x.length; i++) x[i].setAttribute("href", lienWaSansCommande());
+    }
+    PC.lienWa = lienWa;
+    PC.lienWaSansCommande = lienWaSansCommande;                           // pour les sites qui écrivent eux-mêmes un lien (Immobilier, liens sans commande)
     function emailAuto() {
       var x = document.querySelectorAll("[data-email-auto]");
       for (var i = 0; i < x.length; i++) x[i].hidden = !emailAutoOn;
@@ -194,6 +265,8 @@
       var form = document.getElementById(idForm);
       if (!form || form.getAttribute("data-branche")) return;
       form.setAttribute("data-branche", "1");
+      remplirTextes(document, langue());         // textes communs du parcours (repli HTML déjà écrit à la construction du site)
+      liensSansCommande();                       // boutons WhatsApp avant toute commande (message commun, sans code)
       emailAuto();
       var statut = document.getElementById(idStatut);
       var bouton = form.querySelector("button[type=submit]");
@@ -213,7 +286,7 @@
         var x = document.querySelectorAll("[data-etat-commande]");
         for (var i = 0; i < x.length; i++) { x[i].textContent = t ? texte(t) : ""; if (R.classesEtat) x[i].className = (t && R.classesEtat[t]) || ""; }
       }
-      function fermerAttente() { if (attente) attente.hidden = true; if (apres) apres.hidden = true; form.hidden = false; etatCommande(""); }
+      function fermerAttente() { if (attente) attente.hidden = true; if (apres) apres.hidden = true; form.hidden = false; etatCommande(""); liensSansCommande(); }
       if (R.brancher) R.brancher({ form: form, champ: champ, val: val });
 
       // retour sur la page : la commande en attente est montrée à la place du formulaire

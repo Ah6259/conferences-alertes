@@ -63,6 +63,18 @@ def L(fr, en, ar):
     return f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span><span data-l="ar">{ar}</span>'
 
 
+# Textes COMMUNS du parcours d'achat (30/11/2026, Ahmed : « tous les sites ont la même chose ») : « Vous le recevez aussi par e-mail »,
+# « Nouvelle commande », bouton de preuve, phrase « Sans capture… »… Ils ne s'écrivent JAMAIS ici : ils viennent du module commun
+# (assets/pass-commun.js, bloc PARCOURS) et sont marqués data-pc (le module les réécrit aussi dans la page). Changer un texte = le module.
+sys.path.insert(0, os.path.join(RACINE_SITE, "tools"))
+import pass_commun_textes as PCT  # noqa: E402
+PARCOURS = PCT.lire(os.path.join(RACINE_SITE, "assets", "pass-commun.js"))
+
+
+def PC(cle):
+    return PCT.marque(cle, ("fr", "en", "ar"), PARCOURS)
+
+
 def d3(d):
     """Une date -> (fr, en, ar) : « 16 févr. 2027 », « 16 Feb 2027 », « 16 فبراير 2027 »."""
     a, m, j = int(d[:4]), int(d[5:7]), int(d[8:10])
@@ -175,8 +187,8 @@ ABO = {
     # est gardé : remettre False pour revenir au payant (même interrupteur dans le robot privé : GRATUIT de tools/alertes.py).
     "gratuit": True,
 }
-# 25/11/2026 (parcours commun des Pass, règle commune § 70) : après l'inscription, le module commun assets/pass-commun.js (réglé par assets/pass-reglages.js) refait ces messages avec le code
-TEXTE_PREUVE = "Voici ma preuve de paiement — Radar des conférences — code "
+# 25/11/2026 (parcours commun des Pass, règle commune § 70) : après l'inscription, le module commun assets/pass-commun.js (réglé par assets/pass-reglages.js) refait ce message avec le code
+# (le message de la preuve de paiement n'est plus écrit ici : il vient du module commun, 30/11/2026)
 TEXTE_ETRANGER = "Bonjour, je souhaite m'abonner aux Alertes Pro (Radar des conférences) depuis l'étranger. Ma commande : "
 
 
@@ -896,7 +908,9 @@ def lien_wa(texte, ident, libelle):
 
 
 def lien_preuve(ident="abo-preuve"):
-    return lien_wa(TEXTE_PREUVE, ident, L("Envoyer la preuve de paiement par WhatsApp", "Send the payment proof on WhatsApp", "أرسل إثبات الدفع عبر واتساب"))
+    # bouton commun « J'ai payé : envoyer la capture du reçu » : son message (prix, code, formule, nom) est écrit par le module commun
+    return (f'<a class="btn-wa" id="{ident}" href="https://wa.me/{ABO["whatsapp"]}" target="_blank" rel="noopener">{ICONE_WA}{PC("boutonPreuve")}</a>'
+            f'<p class="petit sans-capture">{PC("sansCaptureAlertes")}</p>')
 
 
 APPLIS = {  # liens officiels (Google Play, App Store), demande d'Ahmed du 08/10/2026 ; Wafacash retiré (pas de compte)
@@ -967,7 +981,7 @@ def etapes(langue, robot):
 PHRASE_CODE = L("C'est votre numéro de commande : écrivez-le dans le motif du paiement, il nous sert à reconnaître votre paiement.",
                 "This is your order number: write it in the payment reference, it helps us recognise your payment.",
                 "هذا رقم طلبك: اكتبه في خانة سبب الدفع، يساعدنا على التعرّف على دفعتك.")
-PHRASE_EMAIL = L("Vous le recevez aussi par e-mail.", "You also receive it by e-mail.", "يصلك أيضًا عبر البريد الإلكتروني.")
+PHRASE_EMAIL = PC("phraseEmail")
 FILET = L("Vous avez oublié le code dans le motif ? Ce n'est pas grave : envoyez quand même la preuve sur WhatsApp, nous retrouvons votre demande.",
           "Forgot the code in the payment reference? No problem: send the proof on WhatsApp anyway, we will find your request.",
           "نسيت الرمز في سبب الدفع؟ لا بأس: أرسل الوصل على واتساب وسنجد طلبك.")
@@ -999,7 +1013,7 @@ def bandeau_attente(robot):
     <p class="petit" data-email-auto hidden>{PHRASE_EMAIL}</p>
 {paiement}    <p>{L("Pas encore touché <b>DÉMARRER</b> dans Telegram ? Le bouton ci-dessous ouvre notre robot avec vos choix.", "Not tapped <b>START</b> in Telegram yet? The button below opens our bot with your choices.", "لم تلمس <b>ابدأ</b> في تيليغرام بعد؟ الزر أسفله يفتح برنامجنا باختياراتك.")}</p>
     <a class="btn-tg-essai" id="abo-attente-tg" data-tg href="https://t.me/{E(robot)}" target="_blank" rel="noopener">{L("Ouvrir Telegram", "Open Telegram", "افتح تيليغرام")}</a>
-    <button type="button" class="btn-clair abo-nouvelle" id="abo-nouvelle">{L("Nouvelle commande", "New order", "طلب جديد")}</button>
+    <button type="button" class="btn-clair abo-nouvelle" id="abo-nouvelle">{PC("nouvelleCommande")}</button>
   </div>
 """
 
