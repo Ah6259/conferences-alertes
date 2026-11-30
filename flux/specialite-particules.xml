@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-29T06:00:00Z</updated>
+<updated>2026-11-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/taup-2027/</id>
+<title>TAUP 2027 — 20th International Conference on Topics in Astroparticle and Underground Physics</title>
+<link href="https://conferences.clicvia.com/conference/taup-2027/"/>
+<updated>2026-11-30T06:00:00Z</updated>
+<summary>30 Aug – 3 Sep 2027 · Munich, Germany · Deadline: see official website · Official: https://taup2027.ph.tum.de</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/</id>
 <title>KITP conference "Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics"</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/susy-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>31 May – 4 Jun 2027 · Daejeon, South Korea · Deadline: see official website · Official: https://indico.ibs.re.kr/event/1301</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/pm2027/</id>
-<title>PM2027 — 17th Pisa Meeting on Advanced Detectors: Frontier Detectors for Frontier Physics</title>
-<link href="https://conferences.clicvia.com/conference/pm2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>23–29 May 2027 · La Biodola, Isola d'Elba, Italy · Deadline: see official website · Official: https://www.pi.infn.it/pm/</summary>
 </entry>
 </feed>

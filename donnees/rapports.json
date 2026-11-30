@@ -2379,14 +2379,14 @@
 "2026-11": {
 "chiffres": {
 "afrique": 0,
-"evenements": 58,
+"evenements": 57,
 "limites": 64,
 "limites_conferences": 52,
 "par_continent": {
 "amerique-nord": 14,
 "amerique-sud": 3,
 "asie": 25,
-"europe": 14,
+"europe": 13,
 "oceanie": 2
 },
 "par_domaine": {
@@ -2395,12 +2395,12 @@
 "finance-islamique": 5,
 "informatique": 43,
 "ingenierie": 1,
-"physique": 5,
+"physique": 4,
 "vie-sante": 1
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 57
+"presentiel": 56
 },
 "par_pays": {
 "AU": 2,
@@ -2414,7 +2414,7 @@
 "HK": 1,
 "HU": 1,
 "IN": 1,
-"IT": 6,
+"IT": 5,
 "JP": 3,
 "KW": 1,
 "LK": 1,
@@ -2427,7 +2427,7 @@
 "US": 14
 },
 "par_specialite": {
-"astro": 3,
+"astro": 2,
 "banque-islamique": 3,
 "bioinformatique": 1,
 "calcul-physique": 1,
@@ -2457,7 +2457,7 @@
 "par_type": {
 "atelier": 1,
 "conference": 54,
-"ecole": 3
+"ecole": 2
 },
 "pays": 22,
 "themes_site": 9,
@@ -3592,27 +3592,6 @@
 "titre": "9th International Conference on Islamic Finance and Economy (HBKU, College of Islamic Studies)",
 "type": "conference",
 "ville": "Doha"
-},
-{
-"acronyme": "",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-11-29",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-05",
-"id": "xix-tonale-winter-school-on-2026",
-"lien": "https://indico.physi.uni-heidelberg.de/e/tonale26",
-"limites": [],
-"mode": "presentiel",
-"pays": "IT",
-"specialites": [
-"astro"
-],
-"titre": "XIX Tonale Winter School on Cosmology",
-"type": "ecole",
-"ville": "Tonale"
 },
 {
 "acronyme": "DAI",
@@ -5091,7 +5070,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-11-29",
+"derniere_date": "2026-11-30",
 "fini": false,
 "premier_jour": "2026-11-01"
 }

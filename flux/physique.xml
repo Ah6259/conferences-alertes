@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-29T06:00:00Z</updated>
+<updated>2026-11-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/taup-2027/</id>
+<title>TAUP 2027 — 20th International Conference on Topics in Astroparticle and Underground Physics</title>
+<link href="https://conferences.clicvia.com/conference/taup-2027/"/>
+<updated>2026-11-30T06:00:00Z</updated>
+<summary>30 Aug – 3 Sep 2027 · Munich, Germany · Deadline: see official website · Official: https://taup2027.ph.tum.de</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/</id>
 <title>KITP conference "Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics"</title>
@@ -394,7 +401,7 @@
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/icwip-2027/</id>
-<title>ICWIP 2027 — International Conference on Women in Physics</title>
+<title>ICWIP 2027 — 9th International Conference on Women in Physics</title>
 <link href="https://conferences.clicvia.com/conference/icwip-2027/"/>
 <updated>2026-10-22T06:00:00Z</updated>
 <summary>7–11 Jun 2027 · Singapore, Singapore · Deadline: see official website · Official: https://events.cqt.sg/icwip2027/</summary>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/international-school-on-synergies-in-non-2027/"/>
 <updated>2026-10-21T06:00:00Z</updated>
 <summary>20–25 Jun 2027 · Lausanne, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1728745/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sim2science-ml-with-imperfect-scientific-models-2026/</id>
-<title>Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators</title>
-<link href="https://conferences.clicvia.com/conference/sim2science-ml-with-imperfect-scientific-models-2026/"/>
-<updated>2026-10-21T06:00:00Z</updated>
-<summary>12 Dec 2026 · Paris, France · Deadline: see official website · Official: https://www.sim2science.com/</summary>
 </entry>
 </feed>

@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-11-29 14:28",
- "derniere_lecture_reussie": "2026-11-29 14:28",
+ "mis_a_jour": "2026-11-30 16:35",
+ "derniere_lecture_reussie": "2026-11-30 16:35",
  "dernier_passage": {
-  "date": "2026-11-29 14:28",
+  "date": "2026-11-30 16:35",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 259,
-   "brutes": 2375,
-   "derniere_reussite": "2026-11-29 14:27",
+   "nombre": 260,
+   "brutes": 2376,
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 14,
    "brutes": 156,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 1,
    "brutes": 24,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -57,7 +57,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -65,7 +65,7 @@
    "etat": "ok",
    "nombre": 149,
    "brutes": 174,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   },
@@ -73,12 +73,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 64,
-   "derniere_reussite": "2026-11-29 14:28",
+   "derniere_reussite": "2026-11-30 16:35",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 477,
+ "nombre": 478,
  "conferences": [
   {
    "id": "icife-2026",
@@ -119,39 +119,6 @@
    "identifiant_source": "",
    "verifie_le": "2026-10-06",
    "page_verifiee": "https://www.hbku.edu.qa/en/CIS-ICIFE2026",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "xix-tonale-winter-school-on-2026",
-   "acronyme": "",
-   "titre": "XIX Tonale Winter School on Cosmology",
-   "annee": 2026,
-   "type": "ecole",
-   "debut": "2026-11-29",
-   "fin": "2026-12-05",
-   "ville": "Tonale",
-   "pays": "IT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "astro"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.physi.uni-heidelberg.de/e/tonale26",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3177953",
-   "verifie_le": "",
-   "page_verifiee": "",
    "ajoute_le": "2026-10-06"
   },
   {
@@ -12436,7 +12403,7 @@
   {
    "id": "icwip-2027",
    "acronyme": "ICWIP",
-   "titre": "International Conference on Women in Physics",
+   "titre": "9th International Conference on Women in Physics",
    "annee": 2027,
    "type": "conference",
    "debut": "2027-06-07",
@@ -15005,6 +14972,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "sat-2027",
+   "acronyme": "SAT",
+   "titre": "International Conference on Theory and Applications of Satisfiability Testing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-05",
+   "fin": "2027-07-09",
+   "ville": "Barcelona",
+   "pays": "ES",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "theorie"
+   ],
+   "date_limite": "2027-02-15",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-15",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-02-22",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://satisfiability.org/SAT27/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-11-30"
   },
   {
    "id": "rss-2027",
@@ -17976,6 +17991,40 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "taup-2027",
+   "acronyme": "TAUP 2027",
+   "titre": "20th International Conference on Topics in Astroparticle and Underground Physics",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-30",
+   "fin": "2027-09-03",
+   "ville": "Munich",
+   "pays": "DE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://taup2027.ph.tum.de",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3234745",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-11-30"
   },
   {
    "id": "intellisys-2027",

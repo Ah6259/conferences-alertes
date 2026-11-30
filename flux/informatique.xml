@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-11-29T06:00:00Z</updated>
+<updated>2026-11-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sat-2027/</id>
+<title>SAT 2027 — International Conference on Theory and Applications of Satisfiability Testing</title>
+<link href="https://conferences.clicvia.com/conference/sat-2027/"/>
+<updated>2026-11-30T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Barcelona, Spain · Deadline: 15 Feb 2027, 22 Feb 2027 · Official: https://satisfiability.org/SAT27/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/icassp-2028/</id>
 <title>ICASSP 2028 — IEEE International Conference on Acoustics, Speech, and Signal Processing</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ecai-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>4–7 Oct 2027 · Athens, Greece · Deadline: 14 Apr 2027 · Official: https://ecai2027.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/imwut-resubmission-only-ubicomp-iswc-2027/</id>
-<title>IMWUT - resubmission only (Ubicomp/ISWC) 2027</title>
-<link href="https://conferences.clicvia.com/conference/imwut-resubmission-only-ubicomp-iswc-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>3–7 Oct 2027 · Seoul Dragon City, South Korea · Deadline: 1 Aug 2027 · Official: https://dl.acm.org/journal/imwut/how-to-submit</summary>
 </entry>
 </feed>
