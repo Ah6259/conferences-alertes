@@ -738,7 +738,9 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
         return avecPage.includes(prec) ? main.includes("Évolution") && !!D.querySelector(`a[href="../${prec}/"]`) : main.includes("pas encore de comparaison"); })());
     if (k === cleJ) {
       const duMois = avenir.filter(c => c.debut.slice(0, 7) === k);
-      const cartesMois = existsSync(join(root, `mois/${k}/index.html`)) ? (lire(`mois/${k}/index.html`).match(/<article class="cf/g) || []).length : 0;
+      // accueil léger (19/11/2026) : page + reste de la liste (mois/k/liste.json), comme le contrôle des pages de liste
+      const cartesMois = existsSync(join(root, `mois/${k}/index.html`)) ? ((lire(`mois/${k}/index.html`) +
+        (existsSync(join(root, `mois/${k}/liste.json`)) ? JSON.parse(lire(`mois/${k}/liste.json`)).html : "")).match(/<article class="cf/g) || []).length : 0;
       check(`rapport ${k} : « pas encore terminés » = ${duMois.length} = cartes de la page mois/${k}/ (${cartesMois})`,
         new RegExp(`${duMois.length} pas encore terminé`).test(main) && cartesMois === duMois.length);
       check(`rapport ${k} : chaque conférence encore à venir du mois est dans le calendrier, avec sa fiche`,
