@@ -146,7 +146,10 @@ check("accueil : « Gratuit, sans inscription » dit dès le premier écran (FR,
   /Gratuit, sans inscription/.test(texte(d.querySelector('.intro [data-l="fr"]'))) && /Free, no sign-up/.test(texte(d.querySelector('.intro [data-l="en"]'))) && /مجاني/.test(texte(d.querySelector('.intro [data-l="ar"]'))));
 check("accueil : alertes gratuites RSS (bouton) sans données personnelles", !!d.querySelector('.btn-rss[href^="flux/"]'));
 check("pastille « Mis à jour le … »", /\d\d\/\d\d\/\d{4}/.test(texte(d.querySelector(".maj"))));
-check("pas d'avertissement quand les données sont du jour", !d.getElementById("alerte-panne").classList.contains("on"));
+// 02/12/2026 (leçon d'Appels d'offres) : données de 2 jours ou plus après une lecture ratée (bandeau_visible) = avertissement daté attendu
+check(etat.bandeau_visible ? "avertissement daté quand les données ont 2 jours ou plus (bandeau_visible)" : "pas d'avertissement quand les données sont du jour",
+  etat.bandeau_visible ? d.getElementById("alerte-panne").classList.contains("on") && /\d\d\/\d\d\/\d{4}/.test(texte(d.getElementById("alerte-panne")))
+    : !d.getElementById("alerte-panne").classList.contains("on"));
 const domsPresents = [...new Set(avenir.flatMap(c => c.domaines))];
 check(`tuiles des domaines : ${domsPresents.length} domaines, image couleur, nombre, lien vers la page`,
   d.querySelectorAll("#grille-domaines a").length === domsPresents.length && [...d.querySelectorAll("#grille-domaines a")].every(a =>
