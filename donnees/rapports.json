@@ -5077,15 +5077,15 @@
 "2026-12": {
 "chiffres": {
 "afrique": 2,
-"evenements": 64,
-"limites": 54,
-"limites_conferences": 43,
+"evenements": 63,
+"limites": 55,
+"limites_conferences": 44,
 "par_continent": {
 "afrique": 2,
 "amerique-nord": 9,
 "amerique-sud": 2,
 "asie": 32,
-"europe": 15,
+"europe": 14,
 "oceanie": 4
 },
 "par_domaine": {
@@ -5094,12 +5094,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 24,
+"physique": 23,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 63
+"presentiel": 62
 },
 "par_pays": {
 "AU": 4,
@@ -5107,7 +5107,7 @@
 "CA": 1,
 "CL": 1,
 "CN": 10,
-"DE": 3,
+"DE": 2,
 "EG": 1,
 "ES": 1,
 "FR": 4,
@@ -5147,11 +5147,11 @@
 "ia-apprentissage": 3,
 "ihm": 1,
 "info-interdisciplinaire": 4,
-"instrumentation": 3,
+"instrumentation": 2,
 "matiere-condensee": 3,
 "medecine": 1,
 "nucleaire": 3,
-"particules": 13,
+"particules": 12,
 "physique-theorique": 2,
 "quantique": 6,
 "reseaux": 4,
@@ -5162,7 +5162,7 @@
 "vision": 1
 },
 "par_type": {
-"atelier": 8,
+"atelier": 7,
 "conference": 55,
 "ecole": 1
 },
@@ -5341,28 +5341,6 @@
 "titre": "Conference on Web and Internet Economics",
 "type": "conference",
 "ville": "Hong Kong"
-},
-{
-"acronyme": "",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-12-02",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-04",
-"id": "german-fcc-ee-workshop-2026",
-"lien": "https://indico.desy.de/event/54602/",
-"limites": [],
-"mode": "presentiel",
-"pays": "DE",
-"specialites": [
-"instrumentation",
-"particules"
-],
-"titre": "German FCC-ee Workshop 2026",
-"type": "atelier",
-"ville": "Hamburg"
 },
 {
 "acronyme": "SETTA",
@@ -6665,7 +6643,7 @@
 "lien": "https://saiconference.com/CVC",
 "limites": [
 {
-"date": "2026-12-01",
+"date": "2026-12-15",
 "type": "article"
 }
 ],
@@ -7518,7 +7496,7 @@
 "lien": "https://saiconference.com/Computing",
 "limites": [
 {
-"date": "2026-12-01",
+"date": "2026-12-15",
 "type": "article"
 }
 ],
@@ -7626,7 +7604,7 @@
 "lien": "https://saiconference.com/IntelliSys",
 "limites": [
 {
-"date": "2026-12-01",
+"date": "2026-12-15",
 "type": "article"
 }
 ],
@@ -7665,6 +7643,32 @@
 "titre": "Research Seminar on Economic Cosmologies and Ethics in Islamic Scholarship (CILE, Hamad Bin Khalifa University)",
 "type": "conference",
 "ville": "Doha"
+},
+{
+"acronyme": "FTC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-10-14",
+"domaines": [
+"informatique"
+],
+"fin": "2027-10-15",
+"id": "ftc-2027",
+"lien": "https://saiconference.com/FTC",
+"limites": [
+{
+"date": "2026-12-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"info-interdisciplinaire"
+],
+"titre": "Future Technologies Conference",
+"type": "conference",
+"ville": "Nice"
 },
 {
 "acronyme": "CoNEXT",
@@ -7719,7 +7723,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-02",
+"derniere_date": "2026-12-03",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

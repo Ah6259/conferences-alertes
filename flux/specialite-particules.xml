@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/</id>
+<title>Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,</title>
+<link href="https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>11–12 Aug 2027 · Roma, Italy · Deadline: see official website · Official: https://www.vaticanobservatory.va/en/iau-2027-fm6</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/</id>
+<title>LLP2027: 17th workshop of the Long-Lived Particle Community</title>
+<link href="https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>19–23 Jul 2027 · Vienna, Austria · Deadline: see official website · Official: https://indico.cern.ch/e/LLP_2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ai4fcc-2027/</id>
 <title>AI4FCC 2027 — AI for FCC — AI for the Future Circular Colider</title>
@@ -253,13 +267,6 @@
 <summary>11–15 Jan 2027 · Kraków, Poland · Deadline: see official website · Official: https://epiphany.ifj.edu.pl</summary>
 </entry>
 <entry>
-<id>https://conferences.clicvia.com/conference/german-fcc-ee-workshop-2026/</id>
-<title>German FCC-ee Workshop 2026</title>
-<link href="https://conferences.clicvia.com/conference/german-fcc-ee-workshop-2026/"/>
-<updated>2026-10-27T06:00:00Z</updated>
-<summary>2–4 Dec 2026 · Hamburg, Germany · Deadline: see official website · Official: https://indico.desy.de/event/54602/</summary>
-</entry>
-<entry>
 <id>https://conferences.clicvia.com/conference/mathematical-and-statistical-physics-in-the-age-2027/</id>
 <title>Mathematical and Statistical Physics in the age of Artificial Intelligence</title>
 <link href="https://conferences.clicvia.com/conference/mathematical-and-statistical-physics-in-the-age-2027/"/>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/15th-large-hadron-collider-physics-conference-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>31 May – 4 Jun 2027 · Vancouver, Canada · Deadline: see official website · Official: https://indico.cern.ch/event/1689315/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/dm2027/</id>
-<title>DM2027 — Dark Matter 2027: From the Smallest to the Largest Scales</title>
-<link href="https://conferences.clicvia.com/conference/dm2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>31 May – 4 Jun 2027 · Santander, Spain · Deadline: see official website · Official: https://indico.ifca.es/e/DM2027</summary>
 </entry>
 </feed>

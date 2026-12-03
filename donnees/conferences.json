@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-02 07:00",
- "derniere_lecture_reussie": "2026-12-02 07:00",
+ "mis_a_jour": "2026-12-03 04:54",
+ "derniere_lecture_reussie": "2026-12-03 04:54",
  "dernier_passage": {
-  "date": "2026-12-02 07:00",
+  "date": "2026-12-03 04:54",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 260,
-   "brutes": 2376,
-   "derniere_reussite": "2026-12-02 07:00",
+   "nombre": 262,
+   "brutes": 2378,
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 15,
    "brutes": 157,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 1,
    "brutes": 24,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -57,15 +57,15 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 147,
-   "brutes": 171,
-   "derniere_reussite": "2026-12-02 07:00",
+   "nombre": 148,
+   "brutes": 173,
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   },
@@ -73,12 +73,12 @@
    "etat": "ok",
    "nombre": 43,
    "brutes": 64,
-   "derniere_reussite": "2026-12-02 07:00",
+   "derniere_reussite": "2026-12-03 04:54",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 476,
+ "nombre": 479,
  "conferences": [
   {
    "id": "acm-siggraph-asia-2026",
@@ -446,40 +446,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "german-fcc-ee-workshop-2026",
-   "acronyme": "",
-   "titre": "German FCC-ee Workshop 2026",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-02",
-   "fin": "2026-12-04",
-   "ville": "Hamburg",
-   "pays": "DE",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "instrumentation",
-    "particules"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.desy.de/event/54602/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3218698",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-27"
   },
   {
    "id": "setta-2026",
@@ -5340,8 +5306,8 @@
    "specialites": [
     "compta-gestion"
    ],
-   "date_limite": "2026-12-02",
-   "type_limite": "article",
+   "date_limite": "",
+   "type_limite": "",
    "heure_limite": "",
    "fuseau_limite": "",
    "dates_limites": [
@@ -8174,10 +8140,10 @@
     "vision",
     "ia-apprentissage"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
+   "date_limite": "2026-12-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
    "dates_limites": [
     {
      "date": "2026-09-01",
@@ -8187,7 +8153,7 @@
      "fuseau": "AoE"
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-15",
      "type": "article",
      "libelle": "Round 2",
      "heure": "23:59",
@@ -11423,10 +11389,10 @@
    "specialites": [
     "graphisme"
    ],
-   "date_limite": "2026-12-02",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-23",
@@ -13501,10 +13467,10 @@
    "specialites": [
     "theorie"
    ],
-   "date_limite": "2026-12-02",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-02",
@@ -13684,10 +13650,10 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "2026-12-02",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-25",
@@ -14703,10 +14669,10 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "2026-12-02",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC-12",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-25",
@@ -15028,10 +14994,10 @@
    "specialites": [
     "info-interdisciplinaire"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
+   "date_limite": "2026-12-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
    "dates_limites": [
     {
      "date": "2026-11-01",
@@ -15041,7 +15007,7 @@
      "fuseau": "AoE"
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-15",
      "type": "article",
      "libelle": "Round 2",
      "heure": "23:59",
@@ -15778,6 +15744,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "llp2027-17th-workshop-of-the-long-lived-particle",
+   "acronyme": "",
+   "titre": "LLP2027: 17th workshop of the Long-Lived Particle Community",
+   "annee": 2027,
+   "type": "atelier",
+   "debut": "2027-07-19",
+   "fin": "2027-07-23",
+   "ville": "Vienna",
+   "pays": "AT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/e/LLP_2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3236541",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-03"
   },
   {
    "id": "mitp-scientific-program-non-equilibrium-systems-2027",
@@ -16887,6 +16886,40 @@
    "ajoute_le": "2026-11-26"
   },
   {
+   "id": "cosmology-100-years-after-lemaitre-s-expanding-2027",
+   "acronyme": "",
+   "titre": "Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-11",
+   "fin": "2027-08-12",
+   "ville": "Roma",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.vaticanobservatory.va/en/iau-2027-fm6",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3236644",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-03"
+  },
+  {
    "id": "usenix-security-2027",
    "acronyme": "USENIX Security",
    "titre": "USENIX Security Symposium",
@@ -17934,20 +17967,20 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
+   "date_limite": "2026-12-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2026-11-15",
+     "date": "2026-11-01",
      "type": "article",
      "libelle": "Round 1",
      "heure": "23:59",
      "fuseau": "AoE"
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-15",
      "type": "article",
      "libelle": "Round 2",
      "heure": "23:59",
@@ -18706,42 +18739,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "miccai-2027",
-   "acronyme": "MICCAI",
-   "titre": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-09-26",
-   "fin": "2027-10-01",
-   "ville": "Auckland",
-   "pays": "NZ",
-   "mode": "presentiel",
-   "continent": "oceanie",
-   "domaines": [
-    "informatique",
-    "vie-sante"
-   ],
-   "specialites": [
-    "vision",
-    "medecine",
-    "info-interdisciplinaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://conferences.miccai.org/2027/en/",
-   "rang": "CORE A · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "fb24-2027",
    "acronyme": "FB24",
    "titre": "24th International Conference on Few-Body Problems in Physics",
@@ -18853,6 +18850,57 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-20"
+  },
+  {
+   "id": "miccai-2027",
+   "acronyme": "MICCAI",
+   "titre": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-28",
+   "fin": "2027-09-30",
+   "ville": "Auckland",
+   "pays": "NZ",
+   "mode": "presentiel",
+   "continent": "oceanie",
+   "domaines": [
+    "informatique",
+    "vie-sante"
+   ],
+   "specialites": [
+    "vision",
+    "medecine",
+    "info-interdisciplinaire"
+   ],
+   "date_limite": "2027-02-11",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "PT",
+   "dates_limites": [
+    {
+     "date": "2027-02-11",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "PT"
+    },
+    {
+     "date": "2027-02-25",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "PT"
+    }
+   ],
+   "lien": "https://conferences.miccai.org/2027/en/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-10-06"
   },
   {
    "id": "imwut-resubmission-only-ubicomp-iswc-2027",
@@ -19175,6 +19223,39 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "pg-2027",
+   "acronyme": "PG",
+   "titre": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-10",
+   "fin": "2027-10-13",
+   "ville": "Hong Kong",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "graphisme"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://pacificgraphics2027.github.io/",
+   "rang": "CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-03"
+  },
+  {
    "id": "ccs-2027",
    "acronyme": "CCS",
    "titre": "ACM Conference on Computer and Communications Security",
@@ -19320,6 +19401,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "ftc-2027",
+   "acronyme": "FTC",
+   "titre": "Future Technologies Conference",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-14",
+   "fin": "2027-10-15",
+   "ville": "Nice",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "info-interdisciplinaire"
+   ],
+   "date_limite": "2026-12-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2026-12-15",
+     "type": "article",
+     "libelle": "Round 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-15",
+     "type": "article",
+     "libelle": "Round 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://saiconference.com/FTC",
+   "rang": "",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-03"
   },
   {
    "id": "jae-2027",

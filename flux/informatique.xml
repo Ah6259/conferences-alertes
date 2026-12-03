@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ftc-2027/</id>
+<title>FTC 2027 — Future Technologies Conference</title>
+<link href="https://conferences.clicvia.com/conference/ftc-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>14–15 Oct 2027 · Nice, France · Deadline: 15 Dec 2026, 15 Jan 2027 · Official: https://saiconference.com/FTC</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/pg-2027/</id>
+<title>PG 2027 — Pacific Graphics, The Pacific Conference on Computer Graphics and Applications</title>
+<link href="https://conferences.clicvia.com/conference/pg-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>10–13 Oct 2027 · Hong Kong, China · Deadline: see official website · Official: https://pacificgraphics2027.github.io/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ismar-2027/</id>
 <title>ISMAR 2027 — International Symposium on Mixed and Augmented Reality</title>
@@ -131,7 +145,7 @@
 <title>IntelliSys 2027 — Intelligent Systems Conference</title>
 <link href="https://conferences.clicvia.com/conference/intellisys-2027/"/>
 <updated>2026-11-12T06:00:00Z</updated>
-<summary>2–3 Sep 2027 · Amsterdam, Netherlands · Deadline: 15 Nov 2026, 1 Dec 2026 · Official: https://saiconference.com/IntelliSys</summary>
+<summary>2–3 Sep 2027 · Amsterdam, Netherlands · Deadline: 1 Nov 2026, 15 Dec 2026 · Official: https://saiconference.com/IntelliSys</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ics-2027/</id>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/securecomm-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>15–18 Oct 2027 · Hefei, China · Deadline: 1 Feb 2027, 15 Apr 2027 · Official: https://securecomm.eai-conferences.org/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/oopsla-2027/</id>
-<title>OOPSLA 2027 — Conference on Object-Oriented Programming Systems, Languages, and Applications</title>
-<link href="https://conferences.clicvia.com/conference/oopsla-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>13–15 Oct 2027 · Prague, Czech Republic · Deadline: 14 Oct 2026, 7 Apr 2027 · Official: https://2027.splashcon.org/track/splashoopsla2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ccs-2027/</id>
-<title>CCS 2027 — ACM Conference on Computer and Communications Security</title>
-<link href="https://conferences.clicvia.com/conference/ccs-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>11–15 Oct 2027 · Atlanta, United States · Deadline: see official website · Official: https://www.sigsac.org/ccs/CCS2027/</summary>
 </entry>
 </feed>

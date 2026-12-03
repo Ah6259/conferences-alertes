@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ftc-2027/</id>
+<title>FTC 2027 — Future Technologies Conference</title>
+<link href="https://conferences.clicvia.com/conference/ftc-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>14–15 Oct 2027 · Nice, France · Deadline: 15 Dec 2026, 15 Jan 2027 · Official: https://saiconference.com/FTC</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/cogsci-2027/</id>
 <title>CogSci 2027 — Annual Meeting of the Cognitive Science Society</title>
@@ -26,7 +33,7 @@
 <title>MICCAI 2027 — International Conference on Medical Image Computing and Computer Assisted Intervention</title>
 <link href="https://conferences.clicvia.com/conference/miccai-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>26 Sep – 1 Oct 2027 · Auckland, New Zealand · Deadline: see official website · Official: https://conferences.miccai.org/2027/en/</summary>
+<summary>28–30 Sep 2027 · Auckland, New Zealand · Deadline: 11 Feb 2027, 25 Feb 2027 · Official: https://conferences.miccai.org/2027/en/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ismb-2027/</id>
@@ -40,7 +47,7 @@
 <title>SAI 2027 — Computing Conference (SAI)</title>
 <link href="https://conferences.clicvia.com/conference/sai-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>8–9 Jul 2027 · London, United Kingdom · Deadline: 1 Nov 2026, 1 Dec 2026 · Official: https://saiconference.com/Computing</summary>
+<summary>8–9 Jul 2027 · London, United Kingdom · Deadline: 1 Nov 2026, 15 Dec 2026 · Official: https://saiconference.com/Computing</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/bis-2027/</id>

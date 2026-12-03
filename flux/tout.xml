@@ -4,9 +4,37 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ftc-2027/</id>
+<title>FTC 2027 — Future Technologies Conference</title>
+<link href="https://conferences.clicvia.com/conference/ftc-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>14–15 Oct 2027 · Nice, France · Deadline: 15 Dec 2026, 15 Jan 2027 · Official: https://saiconference.com/FTC</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/pg-2027/</id>
+<title>PG 2027 — Pacific Graphics, The Pacific Conference on Computer Graphics and Applications</title>
+<link href="https://conferences.clicvia.com/conference/pg-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>10–13 Oct 2027 · Hong Kong, China · Deadline: see official website · Official: https://pacificgraphics2027.github.io/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/</id>
+<title>Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,</title>
+<link href="https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>11–12 Aug 2027 · Roma, Italy · Deadline: see official website · Official: https://www.vaticanobservatory.va/en/iau-2027-fm6</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/</id>
+<title>LLP2027: 17th workshop of the Long-Lived Particle Community</title>
+<link href="https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>19–23 Jul 2027 · Vienna, Austria · Deadline: see official website · Official: https://indico.cern.ch/e/LLP_2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ismar-2027/</id>
 <title>ISMAR 2027 — International Symposium on Mixed and Augmented Reality</title>
@@ -398,33 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/icann-2027/"/>
 <updated>2026-11-16T06:00:00Z</updated>
 <summary>24–27 Aug 2027 · Linköping, Sweden · Deadline: see official website · Official: https://e-nns.org/icann2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/charting-the-dark-tunisia-dark-matter-and-galaxy-2027/</id>
-<title>Charting the Dark - Tunisia — Dark Matter and Galaxy Formation</title>
-<link href="https://conferences.clicvia.com/conference/charting-the-dark-tunisia-dark-matter-and-galaxy-2027/"/>
-<updated>2026-11-15T06:00:00Z</updated>
-<summary>1–6 Aug 2027 · Sousse, Tunisia · Deadline: see official website · Official: https://indico.mit.edu/event/2316/overview</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icra-2028/</id>
-<title>ICRA 2028 — IEEE International Conference on Robotics and Automation</title>
-<link href="https://conferences.clicvia.com/conference/icra-2028/"/>
-<updated>2026-11-14T06:00:00Z</updated>
-<summary>15–19 May 2028 · Riocentro, Brazil · Deadline: 15 Sep 2027 · Official: https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-74101/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cc-2027/</id>
-<title>CC 2027 — International Conference on Compiler Construction</title>
-<link href="https://conferences.clicvia.com/conference/cc-2027/"/>
-<updated>2026-11-14T06:00:00Z</updated>
-<summary>20–21 Mar 2027 · Salt Lake City, United States · Deadline: 3 Dec 2026 · Official: https://conf.researchr.org/home/CC-2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/intellisys-2027/</id>
-<title>IntelliSys 2027 — Intelligent Systems Conference</title>
-<link href="https://conferences.clicvia.com/conference/intellisys-2027/"/>
-<updated>2026-11-12T06:00:00Z</updated>
-<summary>2–3 Sep 2027 · Amsterdam, Netherlands · Deadline: 15 Nov 2026, 1 Dec 2026 · Official: https://saiconference.com/IntelliSys</summary>
 </entry>
 </feed>

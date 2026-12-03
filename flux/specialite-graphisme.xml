@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-graphisme.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-graphisme.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/pg-2027/</id>
+<title>PG 2027 — Pacific Graphics, The Pacific Conference on Computer Graphics and Applications</title>
+<link href="https://conferences.clicvia.com/conference/pg-2027/"/>
+<updated>2026-12-03T06:00:00Z</updated>
+<summary>10–13 Oct 2027 · Hong Kong, China · Deadline: see official website · Official: https://pacificgraphics2027.github.io/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ismar-2027/</id>
 <title>ISMAR 2027 — International Symposium on Mixed and Augmented Reality</title>
