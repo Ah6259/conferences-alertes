@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-03T06:00:00Z</updated>
+<updated>2026-12-04T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/manitou-gw-2027/</id>
+<title>MaNiTou GW 2027 — MaNiTou Gravitational Wave Physics and Astronomy Summer School in Les Houches</title>
+<link href="https://conferences.clicvia.com/conference/manitou-gw-2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>5–30 Jul 2027 · Les Houches, France · Deadline: see official website · Official: https://indico.in2p3.fr/event/39154/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/anp2027/</id>
+<title>ANP2027 — 3rd International Conference on Applied Nuclear Physics - ANP2027</title>
+<link href="https://conferences.clicvia.com/conference/anp2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>13–18 Jun 2027 · Bologna, Italy · Deadline: see official website · Official: https://agenda.infn.it/event/51529/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/mathematical-aspects-of-gravitational-theories-2027/</id>
+<title>Mathematical Aspects of Gravitational Theories — SIGRAV International School 2027</title>
+<link href="https://conferences.clicvia.com/conference/mathematical-aspects-of-gravitational-theories-2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>15–19 Feb 2027 · Vietri sul Mare, Italy · Deadline: see official website · Official: https://agenda.infn.it/event/54056/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/</id>
 <title>Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/qai2026/"/>
 <updated>2026-10-27T06:00:00Z</updated>
 <summary>13–16 Dec 2026 · Nottingham, United Kingdom · Deadline: see official website · Official: https://attend.ieee.org/qai-2026/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mathematical-and-statistical-physics-in-the-age-2027/</id>
-<title>Mathematical and Statistical Physics in the age of Artificial Intelligence</title>
-<link href="https://conferences.clicvia.com/conference/mathematical-and-statistical-physics-in-the-age-2027/"/>
-<updated>2026-10-26T06:00:00Z</updated>
-<summary>6–8 Jan 2027 · Budapest, Hungary · Deadline: see official website · Official: https://indico.global/e/math-stat-phys-ai</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icwip-2027/</id>
-<title>ICWIP 2027 — 9th International Conference on Women in Physics</title>
-<link href="https://conferences.clicvia.com/conference/icwip-2027/"/>
-<updated>2026-10-22T06:00:00Z</updated>
-<summary>7–11 Jun 2027 · Singapore, Singapore · Deadline: see official website · Official: https://events.cqt.sg/icwip2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/tools4onium-2027/</id>
-<title>Tools4Onium 2027 — Workshop on Tools for Quarkonia</title>
-<link href="https://conferences.clicvia.com/conference/tools4onium-2027/"/>
-<updated>2026-10-22T06:00:00Z</updated>
-<summary>9–13 Jan 2027 · Aussois, France · Deadline: see official website · Official: https://indico.cern.ch/e/tools4onium2027</summary>
 </entry>
 </feed>

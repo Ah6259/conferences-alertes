@@ -6590,7 +6590,7 @@
 "lien": "https://cpal.cc/",
 "limites": [
 {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "type": "article"
 }
 ],
@@ -7723,7 +7723,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-03",
+"derniere_date": "2026-12-04",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

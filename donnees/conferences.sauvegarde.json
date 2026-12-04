@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-03 04:54",
- "derniere_lecture_reussie": "2026-12-03 04:54",
+ "mis_a_jour": "2026-12-04 06:17",
+ "derniere_lecture_reussie": "2026-12-04 06:17",
  "dernier_passage": {
-  "date": "2026-12-03 04:54",
+  "date": "2026-12-04 06:17",
   "reussi": true
  },
  "statut_source": {
@@ -16,8 +16,8 @@
   "ccfddl": {
    "etat": "ok",
    "nombre": 262,
-   "brutes": 2378,
-   "derniere_reussite": "2026-12-03 04:54",
+   "brutes": 2379,
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 15,
    "brutes": 157,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 1,
    "brutes": 24,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -57,15 +57,15 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 148,
-   "brutes": 173,
-   "derniere_reussite": "2026-12-03 04:54",
+   "nombre": 150,
+   "brutes": 174,
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   },
@@ -73,12 +73,12 @@
    "etat": "ok",
    "nombre": 43,
    "brutes": 64,
-   "derniere_reussite": "2026-12-03 04:54",
+   "derniere_reussite": "2026-12-04 06:17",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 479,
+ "nombre": 481,
  "conferences": [
   {
    "id": "acm-siggraph-asia-2026",
@@ -211,47 +211,6 @@
    ],
    "lien": "https://conf.researchr.org/track/aplas-atva-2026/aplas-2026",
    "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "ats-2026",
-   "acronyme": "ATS",
-   "titre": "IEEE Asian Test Symposium",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-03",
-   "ville": "Kaohsiung",
-   "pays": "TW",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "systemes"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-07",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.ats2026.tw/",
-   "rang": "CCF C",
    "sources": [
     "ccfddl"
    ],
@@ -532,39 +491,6 @@
     "ccfddl"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "flavor-lhc-in-2026",
-   "acronyme": "",
-   "titre": "Flavor@LHC in Orsay",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-03",
-   "fin": "2026-12-03",
-   "ville": "Orsay",
-   "pays": "FR",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.ijclab.in2p3.fr/event/14191",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3210746",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -4709,6 +4635,39 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "mathematical-aspects-of-gravitational-theories-2027",
+   "acronyme": "",
+   "titre": "Mathematical Aspects of Gravitational Theories — SIGRAV International School 2027",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-02-15",
+   "fin": "2027-02-19",
+   "ville": "Vietri sul Mare",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "physique-theorique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://agenda.infn.it/event/54056/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237206",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-04"
+  },
+  {
    "id": "th-institute-on-quantum-sensing-simulation-and-2027",
    "acronyme": "",
    "titre": "TH institute on Quantum Sensing, Simulation and Computation",
@@ -6047,10 +6006,10 @@
    "specialites": [
     "genie-logiciel"
    ],
-   "date_limite": "2026-12-03",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-03",
@@ -6569,13 +6528,13 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-05",
+   "date_limite": "2026-12-12",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2026-12-05",
+     "date": "2026-12-12",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
@@ -12545,6 +12504,39 @@
    "ajoute_le": "2026-11-20"
   },
   {
+   "id": "anp2027",
+   "acronyme": "ANP2027",
+   "titre": "3rd International Conference on Applied Nuclear Physics - ANP2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-13",
+   "fin": "2027-06-18",
+   "ville": "Bologna",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "nucleaire"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://agenda.infn.it/event/51529/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237195",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-04"
+  },
+  {
    "id": "networking-2027",
    "acronyme": "Networking",
    "titre": "IFIP International Conference on Networking",
@@ -12610,8 +12602,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-03",
-   "type_limite": "resume",
+   "date_limite": "2026-12-10",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -14787,6 +14779,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "manitou-gw-2027",
+   "acronyme": "MaNiTou GW",
+   "titre": "MaNiTou Gravitational Wave Physics and Astronomy Summer School in Les Houches",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-07-05",
+   "fin": "2027-07-30",
+   "ville": "Les Houches",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.in2p3.fr/event/39154/overview",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237243",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-04"
   },
   {
    "id": "sat-2027",
@@ -19964,6 +19989,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-18"
+  },
+  {
+   "id": "sc-2027",
+   "acronyme": "SC",
+   "titre": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-14",
+   "fin": "2027-11-19",
+   "ville": "Denver",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "2027-03-25",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-25",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-01",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://sc27.supercomputing.org/",
+   "rang": "CORE A · CCF A",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-04"
   },
   {
    "id": "icdm-2027",

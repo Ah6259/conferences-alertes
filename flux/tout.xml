@@ -4,9 +4,37 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-03T06:00:00Z</updated>
+<updated>2026-12-04T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sc-2027/</id>
+<title>SC 2027 — International Conference for High Performance Computing, Networking, Storage, and Analysis</title>
+<link href="https://conferences.clicvia.com/conference/sc-2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>14–19 Nov 2027 · Denver, United States · Deadline: 25 Mar 2027, 1 Apr 2027 · Official: https://sc27.supercomputing.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/manitou-gw-2027/</id>
+<title>MaNiTou GW 2027 — MaNiTou Gravitational Wave Physics and Astronomy Summer School in Les Houches</title>
+<link href="https://conferences.clicvia.com/conference/manitou-gw-2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>5–30 Jul 2027 · Les Houches, France · Deadline: see official website · Official: https://indico.in2p3.fr/event/39154/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/anp2027/</id>
+<title>ANP2027 — 3rd International Conference on Applied Nuclear Physics - ANP2027</title>
+<link href="https://conferences.clicvia.com/conference/anp2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>13–18 Jun 2027 · Bologna, Italy · Deadline: see official website · Official: https://agenda.infn.it/event/51529/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/mathematical-aspects-of-gravitational-theories-2027/</id>
+<title>Mathematical Aspects of Gravitational Theories — SIGRAV International School 2027</title>
+<link href="https://conferences.clicvia.com/conference/mathematical-aspects-of-gravitational-theories-2027/"/>
+<updated>2026-12-04T06:00:00Z</updated>
+<summary>15–19 Feb 2027 · Vietri sul Mare, Italy · Deadline: see official website · Official: https://agenda.infn.it/event/54056/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ftc-2027/</id>
 <title>FTC 2027 — Future Technologies Conference</title>
@@ -398,33 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ising-field-theory-cft-integrability-and-2027/"/>
 <updated>2026-11-19T06:00:00Z</updated>
 <summary>25–29 Jan 2027 · Lausanne, Switzerland · Deadline: see official website · Official: https://indico.epfl.ch/event/36/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/acm-mm-2027/</id>
-<title>ACM MM 2027 — ACM International Conference on Multimedia</title>
-<link href="https://conferences.clicvia.com/conference/acm-mm-2027/"/>
-<updated>2026-11-18T06:00:00Z</updated>
-<summary>8–12 Nov 2027 · Hong Kong SAR, China · Deadline: see official website · Official: https://2027.acmmm.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sigops-atc-2027/</id>
-<title>SIGOPS ATC 2027 — ACM SIGOPS Annual Technical Conference</title>
-<link href="https://conferences.clicvia.com/conference/sigops-atc-2027/"/>
-<updated>2026-11-18T06:00:00Z</updated>
-<summary>28 Jun – 1 Jul 2027 · Rennes, France · Deadline: 19 Jan 2027 · Official: https://atc.sigops.org/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/many-facets-of-precision-fcc-ee-2027-winter/</id>
-<title>Many facets of precision: FCC-ee 2027 winter meeting</title>
-<link href="https://conferences.clicvia.com/conference/many-facets-of-precision-fcc-ee-2027-winter/"/>
-<updated>2026-11-18T06:00:00Z</updated>
-<summary>8–12 Feb 2027 · Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1727272</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icann-2027/</id>
-<title>ICANN 2027 — International Conference on Artificial Neural Networks</title>
-<link href="https://conferences.clicvia.com/conference/icann-2027/"/>
-<updated>2026-11-16T06:00:00Z</updated>
-<summary>24–27 Aug 2027 · Linköping, Sweden · Deadline: see official website · Official: https://e-nns.org/icann2027/</summary>
 </entry>
 </feed>
