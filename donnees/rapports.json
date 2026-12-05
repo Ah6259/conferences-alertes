@@ -5077,14 +5077,14 @@
 "2026-12": {
 "chiffres": {
 "afrique": 2,
-"evenements": 63,
+"evenements": 62,
 "limites": 55,
 "limites_conferences": 44,
 "par_continent": {
 "afrique": 2,
 "amerique-nord": 9,
 "amerique-sud": 2,
-"asie": 32,
+"asie": 31,
 "europe": 14,
 "oceanie": 4
 },
@@ -5094,12 +5094,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 23,
+"physique": 22,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 62
+"presentiel": 61
 },
 "par_pays": {
 "AU": 4,
@@ -5116,7 +5116,7 @@
 "ID": 1,
 "IN": 4,
 "IT": 2,
-"JP": 5,
+"JP": 4,
 "KR": 1,
 "MX": 1,
 "MY": 2,
@@ -5137,7 +5137,7 @@
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 9,
+"calcul-physique": 8,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5148,10 +5148,10 @@
 "ihm": 1,
 "info-interdisciplinaire": 4,
 "instrumentation": 2,
-"matiere-condensee": 3,
+"matiere-condensee": 2,
 "medecine": 1,
 "nucleaire": 3,
-"particules": 12,
+"particules": 11,
 "physique-theorique": 2,
 "quantique": 6,
 "reseaux": 4,
@@ -5163,7 +5163,7 @@
 },
 "par_type": {
 "atelier": 7,
-"conference": 55,
+"conference": 54,
 "ecole": 1
 },
 "pays": 28,
@@ -5448,29 +5448,6 @@
 "titre": "ESC Cardio Genomics Conference",
 "type": "conference",
 "ville": "Munich"
-},
-{
-"acronyme": "",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-04",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-05",
-"id": "juliacon-local-tokyo-2026",
-"lien": "https://juliacon.org/local/tokyo2026/",
-"limites": [],
-"mode": "presentiel",
-"pays": "JP",
-"specialites": [
-"particules",
-"calcul-physique",
-"matiere-condensee"
-],
-"titre": "JuliaCon Local Tokyo 2026",
-"type": "conference",
-"ville": "Kashiwa, Chiba"
 },
 {
 "acronyme": "PDCAT",
@@ -7723,7 +7700,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-04",
+"derniere_date": "2026-12-05",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

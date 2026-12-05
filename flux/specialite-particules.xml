@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-04T06:00:00Z</updated>
+<updated>2026-12-05T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/zimanyi-27-2027/</id>
+<title>Zimányi 27 2027 — 27th Zimányi School Winter Workshop on Heavy Ion Physics</title>
+<link href="https://conferences.clicvia.com/conference/zimanyi-27-2027/"/>
+<updated>2026-12-05T06:00:00Z</updated>
+<summary>6–10 Dec 2027 · Budapest, Hungary · Deadline: see official website · Official: https://zimanyischool.kfki.hu/27/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/tropical-methods-in-quantum-field-2027/</id>
+<title>Tropical Methods in Quantum Field Theory</title>
+<link href="https://conferences.clicvia.com/conference/tropical-methods-in-quantum-field-2027/"/>
+<updated>2026-12-05T06:00:00Z</updated>
+<summary>22–26 Feb 2027 · Waterloo, Canada · Deadline: see official website · Official: https://events.perimeterinstitute.ca/event/2666/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/</id>
 <title>Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/nehop-2027-new-horizons-on-primordial-black-hole/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>14–18 Jun 2027 · Patras, Greece · Deadline: see official website · Official: https://indico.global/event/17503/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/is2027/</id>
-<title>IS2027 — Initial Stages 2027 — The 9th International Conference on the Initial Stages in High-Energy Nuclear Collisions</title>
-<link href="https://conferences.clicvia.com/conference/is2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>7–11 Jun 2027 · Jyväskylä, Finland · Deadline: see official website · Official: https://indico.global/event/15638/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/15th-large-hadron-collider-physics-conference-2027/</id>
-<title>15th Large Hadron Collider Physics Conference (LHCP2027)</title>
-<link href="https://conferences.clicvia.com/conference/15th-large-hadron-collider-physics-conference-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>31 May – 4 Jun 2027 · Vancouver, Canada · Deadline: see official website · Official: https://indico.cern.ch/event/1689315/</summary>
 </entry>
 </feed>

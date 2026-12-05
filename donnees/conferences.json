@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-04 06:17",
- "derniere_lecture_reussie": "2026-12-04 06:17",
+ "mis_a_jour": "2026-12-05 14:26",
+ "derniere_lecture_reussie": "2026-12-05 14:26",
  "dernier_passage": {
-  "date": "2026-12-04 06:17",
+  "date": "2026-12-05 14:26",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 262,
-   "brutes": 2379,
-   "derniere_reussite": "2026-12-04 06:17",
+   "nombre": 253,
+   "brutes": 2390,
+   "derniere_reussite": "2026-12-05 14:25",
    "raison": "",
    "depuis": ""
   },
@@ -25,15 +25,15 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:25",
    "raison": "",
    "depuis": ""
   },
   "hci": {
    "etat": "ok",
-   "nombre": 15,
+   "nombre": 14,
    "brutes": 157,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:25",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:26",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 1,
    "brutes": 24,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:26",
    "raison": "",
    "depuis": ""
   },
@@ -57,486 +57,29 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:26",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 150,
-   "brutes": 174,
-   "derniere_reussite": "2026-12-04 06:17",
+   "nombre": 151,
+   "brutes": 175,
+   "derniere_reussite": "2026-12-05 14:26",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 43,
+   "nombre": 42,
    "brutes": 64,
-   "derniere_reussite": "2026-12-04 06:17",
+   "derniere_reussite": "2026-12-05 14:26",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 481,
+ "nombre": 472,
  "conferences": [
-  {
-   "id": "acm-siggraph-asia-2026",
-   "acronyme": "ACM SIGGRAPH ASIA",
-   "titre": "ACM SIGGRAPH Annual Conference in Asia",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "KLCC",
-   "pays": "MY",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "graphisme",
-    "ihm"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-05",
-     "type": "resume",
-     "libelle": "Abstract · Registration / full paper",
-     "heure": "23:59",
-     "fuseau": "UTC-12"
-    },
-    {
-     "date": "2026-05-12",
-     "type": "article",
-     "libelle": "Registration / full paper",
-     "heure": "23:59",
-     "fuseau": "UTC-12"
-    }
-   ],
-   "lien": "https://asia.siggraph.org/2026/",
-   "rang": "CORE A*",
-   "sources": [
-    "ccfddl",
-    "hci"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "acml-2026",
-   "acronyme": "ACML",
-   "titre": "Asian Conference on Machine Learning",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Melbourne",
-   "pays": "AU",
-   "mode": "presentiel",
-   "continent": "oceanie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "ia-apprentissage"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-06-20",
-     "type": "article",
-     "libelle": "Journal Track",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-05",
-     "type": "article",
-     "libelle": "Conference Track",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.acml-conf.org/2026/",
-   "rang": "CORE C · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-25"
-  },
-  {
-   "id": "aplas-2026",
-   "acronyme": "APLAS",
-   "titre": "Asian Symposium on Programming Languages and Systems",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Hong Kong SAR",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "genie-logiciel"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-06-22",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://conf.researchr.org/track/aplas-atva-2026/aplas-2026",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "atva-2026",
-   "acronyme": "ATVA",
-   "titre": "International Symposium on Automated Technology for Verification and Analysis",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Hong Kong SAR",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "genie-logiciel"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-19",
-     "type": "resume",
-     "libelle": "Abstract",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-21",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "bibm-2026",
-   "acronyme": "BIBM",
-   "titre": "IEEE International Conference on Bioinformatics and Biomedicine",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Dallas",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante",
-    "informatique"
-   ],
-   "specialites": [
-    "bioinformatique",
-    "info-interdisciplinaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-05",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "UTC-12"
-    }
-   ],
-   "lien": "https://ieeebibm.org/BIBM2026/",
-   "rang": "CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "icsoc-2026",
-   "acronyme": "ICSOC",
-   "titre": "International Conference on Service Oriented Computing",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Lodz",
-   "pays": "PL",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "genie-logiciel"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-10",
-     "type": "article",
-     "libelle": "Early round",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-12",
-     "type": "resume",
-     "libelle": "Abstract · Regular round",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-19",
-     "type": "article",
-     "libelle": "Regular round",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://icsoc2026.it.p.lodz.pl/",
-   "rang": "CORE A · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "wine-2026",
-   "acronyme": "WINE",
-   "titre": "Conference on Web and Internet Economics",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-01",
-   "fin": "2026-12-04",
-   "ville": "Hong Kong",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "info-interdisciplinaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-02",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://wine2026conf.github.io/",
-   "rang": "CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "setta-2026",
-   "acronyme": "SETTA",
-   "titre": "Symposium on Dependable Software Engineering: Theories, Tools and Applications",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-02",
-   "fin": "2026-12-04",
-   "ville": "",
-   "pays": "SG",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "theorie"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-24",
-     "type": "article",
-     "libelle": "Round 1 (extended)",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-08-24",
-     "type": "article",
-     "libelle": "Round 2 (extended)",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.setta2026.sg/",
-   "rang": "CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "wicon-2026",
-   "acronyme": "WiCON",
-   "titre": "International Wireless Internet Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-02",
-   "fin": "2026-12-04",
-   "ville": "Bratislava",
-   "pays": "SK",
-   "mode": "hybride",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "reseaux"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-09-30",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "UTC+0"
-    }
-   ],
-   "lien": "https://wicon.eai-conferences.org/2026/",
-   "rang": "",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "masters-cca-2026",
-   "acronyme": "Masters CCA 2026",
-   "titre": "Xe workshop de l'association des masters Comptabilité-Contrôle-Audit (CCA)",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-03",
-   "fin": "2026-12-04",
-   "ville": "Perpignan",
-   "pays": "FR",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "comptabilite"
-   ],
-   "specialites": [
-    "compta-generale",
-    "audit"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-12",
-     "type": "article",
-     "libelle": "Communication",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.afc-cca.com/assets/images/bibli/fichiers/Workshop-X-France-Master-CCA-Perpignan-3-et-4-decembre-20261.pdf",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://www.afc-cca.com/pages/manifestations-des-partenaires-lafc",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "cardio-genomics-conference-2026",
    "acronyme": "Cardio Genomics Conference",
@@ -575,41 +118,6 @@
     "bio"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "juliacon-local-tokyo-2026",
-   "acronyme": "",
-   "titre": "JuliaCon Local Tokyo 2026",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-04",
-   "fin": "2026-12-05",
-   "ville": "Kashiwa, Chiba",
-   "pays": "JP",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "calcul-physique",
-    "matiere-condensee"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://juliacon.org/local/tokyo2026/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3200075",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -5073,6 +4581,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-12-02"
+  },
+  {
+   "id": "tropical-methods-in-quantum-field-2027",
+   "acronyme": "",
+   "titre": "Tropical Methods in Quantum Field Theory",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-02-22",
+   "fin": "2027-02-26",
+   "ville": "Waterloo",
+   "pays": "CA",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "physique-theorique",
+    "matiere-condensee"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://events.perimeterinstitute.ca/event/2666/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237746",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-05"
   },
   {
    "id": "fast-2027",
@@ -13330,10 +12873,10 @@
    "specialites": [
     "reseaux"
    ],
-   "date_limite": "2026-12-04",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-27",
@@ -14357,10 +13900,10 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-04",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-04",
@@ -14881,10 +14424,10 @@
     "robotique",
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-04",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-04",
@@ -19298,11 +18841,40 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-01-11",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-01-11",
+     "type": "resume",
+     "libelle": "Abstract · Cycle 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-15",
+     "type": "article",
+     "libelle": "Cycle 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-12",
+     "type": "resume",
+     "libelle": "Abstract · Cycle 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-19",
+     "type": "article",
+     "libelle": "Cycle 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://www.sigsac.org/ccs/CCS2027/",
    "rang": "CORE A* · CCF A",
    "sources": [
@@ -20171,8 +19743,8 @@
    "specialites": [
     "reseaux"
    ],
-   "date_limite": "2026-12-04",
-   "type_limite": "article",
+   "date_limite": "2027-05-28",
+   "type_limite": "resume",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -20216,6 +19788,40 @@
    "ajoute_le": "2026-10-12"
   },
   {
+   "id": "zimanyi-27-2027",
+   "acronyme": "Zimányi 27",
+   "titre": "27th Zimányi School Winter Workshop on Heavy Ion Physics",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-12-06",
+   "fin": "2027-12-10",
+   "ville": "Budapest",
+   "pays": "HU",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "nucleaire"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://zimanyischool.kfki.hu/27/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237595",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-05"
+  },
+  {
    "id": "middleware-2027",
    "acronyme": "Middleware",
    "titre": "International Middleware Conference",
@@ -20233,8 +19839,8 @@
    "specialites": [
     "genie-logiciel"
    ],
-   "date_limite": "2026-12-04",
-   "type_limite": "article",
+   "date_limite": "2027-05-28",
+   "type_limite": "resume",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [

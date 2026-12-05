@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-04T06:00:00Z</updated>
+<updated>2026-12-05T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/zimanyi-27-2027/</id>
+<title>Zimányi 27 2027 — 27th Zimányi School Winter Workshop on Heavy Ion Physics</title>
+<link href="https://conferences.clicvia.com/conference/zimanyi-27-2027/"/>
+<updated>2026-12-05T06:00:00Z</updated>
+<summary>6–10 Dec 2027 · Budapest, Hungary · Deadline: see official website · Official: https://zimanyischool.kfki.hu/27/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/tropical-methods-in-quantum-field-2027/</id>
+<title>Tropical Methods in Quantum Field Theory</title>
+<link href="https://conferences.clicvia.com/conference/tropical-methods-in-quantum-field-2027/"/>
+<updated>2026-12-05T06:00:00Z</updated>
+<summary>22–26 Feb 2027 · Waterloo, Canada · Deadline: see official website · Official: https://events.perimeterinstitute.ca/event/2666/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/manitou-gw-2027/</id>
 <title>MaNiTou GW 2027 — MaNiTou Gravitational Wave Physics and Astronomy Summer School in Les Houches</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/2027-michigan-cosmology-summer/"/>
 <updated>2026-10-27T06:00:00Z</updated>
 <summary>14–18 Jun 2027 · Ann Arbor, United States · Deadline: see official website · Official: https://huterer.github.io/cosmology-school-2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/33rd-cracow-epiphany-conference-advances-in-2027/</id>
-<title>33rd Cracow Epiphany Conference — Advances in precission calculations for the LHC</title>
-<link href="https://conferences.clicvia.com/conference/33rd-cracow-epiphany-conference-advances-in-2027/"/>
-<updated>2026-10-27T06:00:00Z</updated>
-<summary>11–15 Jan 2027 · Kraków, Poland · Deadline: see official website · Official: https://epiphany.ifj.edu.pl</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/qai2026/</id>
-<title>QAI2026 — 2nd IEEE International Conference on Quantum Artificial Intelligence</title>
-<link href="https://conferences.clicvia.com/conference/qai2026/"/>
-<updated>2026-10-27T06:00:00Z</updated>
-<summary>13–16 Dec 2026 · Nottingham, United Kingdom · Deadline: see official website · Official: https://attend.ieee.org/qai-2026/</summary>
 </entry>
 </feed>
