@@ -939,5 +939,10 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   } catch (e) { check("robot/lastmod.py (données inventées) : " + e.message, false); }
   finally { rmSync(tmp, { recursive: true, force: true }); }
 }
+// DESIGN.1 (§ 77, 05/12/2026) : cibles à toucher d'au moins 24 px (pied à 44 px, titres des conférences, lien des étapes)
+{ const st = readFileSync(join(root, "assets/style.css"), "utf8");
+  check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
+  check("DESIGN.1 : titre d'une conférence et lien « Alertes Pro » des étapes à 24 px au moins", /\.cf h3 a,ol\.etapes li a\{padding-block:3px\}/.test(st));
+}
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);
