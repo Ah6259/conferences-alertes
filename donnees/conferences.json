@@ -1,23 +1,23 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-05 14:26",
- "derniere_lecture_reussie": "2026-12-05 14:26",
+ "mis_a_jour": "2026-12-06 14:42",
+ "derniere_lecture_reussie": "2026-12-06 14:42",
  "dernier_passage": {
-  "date": "2026-12-05 14:26",
+  "date": "2026-12-06 14:42",
   "reussi": true
  },
  "statut_source": {
-  "etat": "ok",
-  "raison": "",
-  "depuis": ""
+  "etat": "panne",
+  "raison": "source(s) en panne : Bioinformatics Conferences (format changé : aucune conférence lisible)",
+  "depuis": "2026-12-06"
  },
  "sources": {
   "ccfddl": {
    "etat": "ok",
    "nombre": 253,
    "brutes": 2390,
-   "derniere_reussite": "2026-12-05 14:25",
+   "derniere_reussite": "2026-12-06 14:36",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-05 14:25",
+   "derniere_reussite": "2026-12-06 14:36",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 14,
    "brutes": 157,
-   "derniere_reussite": "2026-12-05 14:25",
+   "derniere_reussite": "2026-12-06 14:36",
    "raison": "",
    "depuis": ""
   },
@@ -41,23 +41,23 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-05 14:26",
+   "derniere_reussite": "2026-12-06 14:36",
    "raison": "",
    "depuis": ""
   },
   "bio": {
-   "etat": "ok",
+   "etat": "panne",
    "nombre": 1,
-   "brutes": 24,
+   "brutes": 0,
    "derniere_reussite": "2026-12-05 14:26",
-   "raison": "",
-   "depuis": ""
+   "raison": "format changé : aucune conférence lisible",
+   "depuis": "2026-12-06"
   },
   "robo": {
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-05 14:26",
+   "derniere_reussite": "2026-12-06 14:42",
    "raison": "",
    "depuis": ""
   },
@@ -65,63 +65,21 @@
    "etat": "ok",
    "nombre": 151,
    "brutes": 175,
-   "derniere_reussite": "2026-12-05 14:26",
+   "derniere_reussite": "2026-12-06 14:42",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 42,
+   "nombre": 41,
    "brutes": 64,
-   "derniere_reussite": "2026-12-05 14:26",
+   "derniere_reussite": "2026-12-06 14:42",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 472,
+ "nombre": 470,
  "conferences": [
-  {
-   "id": "cardio-genomics-conference-2026",
-   "acronyme": "Cardio Genomics Conference",
-   "titre": "ESC Cardio Genomics Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-04",
-   "fin": "2026-12-05",
-   "ville": "Munich",
-   "pays": "DE",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "medecine",
-    "bioinformatique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-09-07",
-     "type": "article",
-     "libelle": "Submission",
-     "heure": "00:00",
-     "fuseau": "UTC+1"
-    }
-   ],
-   "lien": "https://esc365.escardio.org/event/2256",
-   "rang": "",
-   "sources": [
-    "bio"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "pdcat-2026",
    "acronyme": "PDCAT",
@@ -168,47 +126,6 @@
    "identifiant_source": "",
    "verifie_le": "",
    "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "rast-iasb-2026",
-   "acronyme": "RAST-IASB 2026",
-   "titre": "Review of Accounting Studies – IASB Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-04",
-   "fin": "2026-12-05",
-   "ville": "Vancouver",
-   "pays": "CA",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "comptabilite"
-   ],
-   "specialites": [
-    "compta-financiere"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-22",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.london.edu/faculty-and-research/accounting/review-of-accounting-studies",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://www.london.edu/faculty-and-research/accounting/review-of-accounting-studies",
    "ajoute_le": "2026-10-06"
   },
   {
