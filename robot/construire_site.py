@@ -111,6 +111,17 @@ def nom_dom(slug):
     return d[1], d[2], d[3]
 
 
+# Mots de plus pour la recherche de la page abonnement/ (06/12/2026) : ce que tape un professeur, pas seulement le nom affiché.
+ALIAS_SPECS = {
+    "cfao": "CATIA SOLIDWORKS 3DEXPERIENCE Dassault Systemes CAO FAO CAD CAM post-processeur post-processor commande numerique كاتيا",
+    "fabrication": "usinage fraisage tournage machining milling turning CNC machine-outil emboutissage forgeage additive impression 3D تفريز خراطة",
+    "genie-mecanique": "mecanique mechanics conception design ASME mecatronique mechatronics tribologie ميكانيك",
+    "ia-apprentissage": "IA AI deep learning reseaux de neurones",
+    "fintech": "blockchain crypto",
+    "audit": "commissaire aux comptes",
+}
+
+
 def nom_spec(slug):
     s = K.S_PAR_SLUG[slug]
     return s[2], s[3], s[4]
@@ -1007,7 +1018,7 @@ def bloc_essai_tg(robot):
 {bloc_code()}    <ol class="etapes-tg">
       <li>{L("Touchez « Ouvrir Telegram » : l'application s'ouvre sur notre robot.", "Tap “Open Telegram”: the app opens on our bot.", "المس « افتح تيليغرام »: يفتح التطبيق على برنامجنا.")}</li>
       <li>{L("Touchez <b>DÉMARRER</b> en bas de l'écran. Rien d'autre à écrire : vos choix sont déjà dans le lien.", "Tap <b>START</b> at the bottom of the screen. Nothing else to type: your choices are already in the link.", "المس <b>ابدأ</b> أسفل الشاشة. لا شيء آخر تكتبه: اختياراتك موجودة في الرابط.")}</li>
-      <li>{L("Le robot vous répond <b>le matin suivant, vers 8 h (heure de Tunis)</b>, puis vos conférences arrivent chaque matin. Vous pouvez fermer Telegram en attendant.", "The bot replies <b>the following morning, around 8 am (Tunis time)</b>, then your conferences arrive every morning. You can close Telegram meanwhile.", "يجيبك البرنامج <b>في الصباح الموالي، حوالي الساعة ⁦8⁩ (توقيت تونس)</b>، ثم تصلك مؤتمراتك كل صباح. يمكنك غلق تيليغرام في الأثناء.") if ABO["gratuit"] else L("Le robot vous répond <b>le matin suivant, vers 8 h (heure de Tunis)</b>. Vos conférences arrivent chaque matin dès réception de votre paiement (ci-dessous). Vous pouvez fermer Telegram en attendant.", "The bot replies <b>the following morning, around 8 am (Tunis time)</b>. Your conferences arrive every morning as soon as we receive your payment (below). You can close Telegram meanwhile.", "يجيبك البرنامج <b>في الصباح الموالي، حوالي الساعة ⁦8⁩ (توقيت تونس)</b>. تصلك مؤتمراتك كل صباح فور استلام دفعك (أسفله). يمكنك غلق تيليغرام في الأثناء.")}</li>
+      <li>{L("Le robot vous répond <b>dans les heures qui suivent, dans votre langue</b> (il passe plusieurs fois par jour, de 8 h à 20 h, heure de Tunis) : inscription confirmée, vos spécialités, puis vos prochaines conférences. Ensuite, elles arrivent chaque matin. Vous pouvez fermer Telegram en attendant.", "The bot replies <b>within a few hours, in your language</b> (it runs several times a day, 8 am to 8 pm Tunis time): sign-up confirmed, your specialties, then your next conferences. After that, they arrive every morning. You can close Telegram meanwhile.", "يجيبك البرنامج <b>خلال الساعات التالية وبلغتك</b> (يمرّ عدة مرات في اليوم، من ⁦8⁩ صباحًا إلى ⁦8⁩ مساءً بتوقيت تونس): تأكيد التسجيل وتخصصاتك ثم مؤتمراتك القادمة. بعد ذلك تصلك كل صباح. يمكنك غلق تيليغرام في الأثناء.") if ABO["gratuit"] else L("Le robot vous répond <b>le matin suivant, vers 8 h (heure de Tunis)</b>. Vos conférences arrivent chaque matin dès réception de votre paiement (ci-dessous). Vous pouvez fermer Telegram en attendant.", "The bot replies <b>the following morning, around 8 am (Tunis time)</b>. Your conferences arrive every morning as soon as we receive your payment (below). You can close Telegram meanwhile.", "يجيبك البرنامج <b>في الصباح الموالي، حوالي الساعة ⁦8⁩ (توقيت تونس)</b>. تصلك مؤتمراتك كل صباح فور استلام دفعك (أسفله). يمكنك غلق تيليغرام في الأثناء.")}</li>
     </ol>
     {bouton_essai_tg(robot)}
     <p class="petit">{L("Pas Telegram ? Il s'installe en une minute (Google Play, App Store), puis revenez toucher le bouton. En attendant, toutes les conférences et les flux RSS restent gratuits sur ce site.", "No Telegram? It installs in one minute (Google Play, App Store), then come back and tap the button. Meanwhile, all conferences and RSS feeds stay free on this site.", "ليس لديك تيليغرام؟ يُثبَّت في دقيقة (Google Play، App Store)، ثم عد والمس الزر. في الأثناء، كل المؤتمرات وتدفقات RSS مجانية في هذا الموقع.")}</p>
@@ -1067,15 +1078,29 @@ def pages_abonnement(confs, adr, v, etat):
     <p class="petit filet">{FILET}</p>
     <p class="petit">{L(f"Une facture vous est adressée. Pas de renouvellement automatique : nous vous prévenons {rj} jours avant la fin.", f"An invoice is sent to you. No automatic renewal: we warn you {rj} days before the end.", f"تُرسل إليك فاتورة. لا تجديد آلي: نعلمك قبل النهاية بـ{ISO(rj)} أيام.")}</p>
 """
+    # 06/12/2026 (Ahmed : « la liste des spécialités est beaucoup trop longue sur téléphone ») : un domaine = une partie REPLIÉE
+    # (§ 66 : titre + nombre, ouverte au toucher), spécialités en petites pastilles à cocher, case « Tout le domaine » (sans nom :
+    # jamais envoyée), recherche « au son » (assets/son.js) et nombre de spécialités choisies (assets/pass-reglages.js).
+    # Les valeurs envoyées (name="specialites", value=<spécialité>) ne changent pas : le robot privé les lit telles quelles.
+    # TOUTES les spécialités sont proposées, même sans conférence aujourd'hui : l'abonné reçoit la première dès qu'elle arrive.
     cs = compter(confs, "specialites")
     groupes = []
     for d in K.DOMAINES:
-        specs = [s for s in K.SPECIALITES if s[1] == d[0] and cs.get(s[0])]
-        if not specs:
-            continue
-        groupes.append(f'<p class="groupe">{LL(nom_dom(d[0]))}</p>' + "".join(
-            f'<label class="case"><input type="checkbox" name="specialites" value="{s[0]}" data-domaine="{d[0]}"> <span>{LL(nom_spec(s[0]))}</span></label>' for s in specs))
-    cases = "".join(groupes)
+        specs = [s for s in K.SPECIALITES if s[1] == d[0]]
+        puces = "".join(
+            f'<label class="case puce" data-cle="{E(" ".join(nom_spec(s[0])) + " " + ALIAS_SPECS.get(s[0], ""))}">'
+            f'<input type="checkbox" name="specialites" value="{s[0]}" data-domaine="{d[0]}"> <span>{LL(nom_spec(s[0]))}</span>'
+            + (f' <small class="puce-n">{cs[s[0]]}</small>' if cs.get(s[0]) else "") + '</label>' for s in specs)
+        tout = (f'<label class="case tout-dom"><input type="checkbox" class="tout-domaine" data-domaine="{d[0]}"> '
+                f'<span>{L("Tout le domaine", "Whole field", "كل المجال")}</span></label>' if len(specs) > 1 else "")
+        groupes.append(f'<details class="dom-specs" data-domaine="{d[0]}" data-cle="{E(" ".join(nom_dom(d[0])))}">'
+                       f'<summary><span class="dom-nom">{LL(nom_dom(d[0]))}</span> <span class="dom-n" data-total="{len(specs)}">{len(specs)}</span></summary>'
+                       f'<div class="puces">{tout}{puces}</div></details>')
+    cases = (f'<label class="abo-etiquette" for="abo-chercher">{L("Chercher une spécialité", "Search for a specialty", "ابحث عن تخصص")}</label>'
+             f'<input id="abo-chercher" type="search" autocomplete="off" enterkeyhint="search" maxlength="60" placeholder="CATIA, audit, sukuk, vision…">'
+             f'<p class="abo-rien petit" id="abo-rien" hidden>{L("Aucune spécialité ne correspond : essayez un autre mot.", "No specialty matches: try another word.", "لا يوجد تخصص مطابق: جرّب كلمة أخرى.")}</p>'
+             + "".join(groupes)
+             + f'<p class="abo-compte" id="abo-compte" aria-live="polite"><b class="n">0</b> {L("spécialité(s) choisie(s)", "specialty(ies) chosen", "تخصص(ات) مختار(ة)")}</p>')
     accepte = L('J\'accepte les <a href="conditions/">conditions de l\'abonnement</a>.', 'I accept the <a href="conditions/">subscription terms</a>.',
                 'أوافق على <a href="conditions/">شروط الاشتراك</a>.')
     hero = f"""{fil("../", L("Alertes Pro", "Pro Alerts", "تنبيهات Pro"))}
@@ -1131,7 +1156,7 @@ def pages_abonnement(confs, adr, v, etat):
     <input id="abo-email" type="email" name="email" required maxlength="200" autocomplete="email">
     <fieldset class="abo-choix" id="abo-specs">
       <legend>{L("Vos spécialités (une ou plusieurs)", "Your specialties (one or more)", "تخصصاتك (واحد أو أكثر)")}</legend>
-      <div class="cases">{cases}</div>
+      <div class="cases cases-specs">{cases}</div>
     </fieldset>
 {formule}    <label class="case"><input type="checkbox" name="conditions" value="oui" required id="abo-conditions"> <span>{accepte}</span></label>
     <input type="hidden" name="site" value="Radar des conférences">
@@ -1546,6 +1571,12 @@ def construire(donnees, sortie, jour):
          "<b>“Get these alerts” box</b> on the pages by specialty, field, continent, country and month: it shows the page's number of conferences; from a specialty or a field, the button opens Pro Alerts with that choice already ticked.",
          "<b>إطار «تلقَّ هذه التنبيهات»</b> في صفحات التخصص والمجال والقارة والبلد والشهر: يذكر عدد مؤتمرات الصفحة؛ ومن صفحة تخصص أو مجال يفتح الزر تنبيهات Pro مع هذا الاختيار محدّدًا مسبقًا."),
         ("<b>Alertes Pro</b> sur Telegram : voir plus bas.", "<b>Pro Alerts</b> on Telegram: see below.", "<b>تنبيهات Pro</b> على تيليغرام: انظر أسفله."),
+        ("<b>Choisir ses spécialités</b> (inscription aux Alertes Pro) : un domaine par partie repliée, des pastilles à cocher, une case « Tout le domaine », une recherche (par exemple « CATIA » ou « usinage ») et le nombre de spécialités choisies. Toutes les spécialités sont proposées, même sans conférence aujourd'hui : vous recevez la première dès qu'elle arrive.",
+         "<b>Choosing your specialties</b> (Pro Alerts sign-up): one folded section per field, tick-box chips, a “Whole field” box, a search (for example “CATIA” or “machining”) and the number of specialties chosen. Every specialty is offered, even without a conference today: you get the first one as soon as it arrives.",
+         "<b>اختيار التخصصات</b> (التسجيل في تنبيهات Pro): كل مجال في قسم مطويّ، وتخصصات للتحديد، وخانة «كل المجال»، وبحث (مثلًا «CATIA» أو «التشغيل الآلي») وعدد التخصصات المختارة. كل التخصصات معروضة حتى دون مؤتمر اليوم: يصلك أول مؤتمر حال وصوله."),
+        ("<b>Génie mécanique, fabrication / usinage et CAO / FAO</b> (CATIA, CAD/CAM) : conférences vérifiées une à une sur la page officielle de l'organisateur (CIRP, ESAFORM, NAMRC, MSEC, FAIM, 3DEXPERIENCE World…).",
+         "<b>Mechanical engineering, manufacturing / machining and CAD/CAM</b> (CATIA): conferences checked one by one on the organiser's official page (CIRP, ESAFORM, NAMRC, MSEC, FAIM, 3DEXPERIENCE World…).",
+         "<b>الهندسة الميكانيكية والتصنيع والتشغيل الآلي والتصميم والتصنيع بمساعدة الحاسوب</b> (CATIA، CAD/CAM): مؤتمرات تم التحقق منها واحدًا واحدًا في الصفحة الرسمية للمنظم."),
         ("Bouton <b>Partager</b> en haut de chaque page (menu de partage du téléphone).",
          "<b>Share</b> button at the top of each page (your phone's share menu).",
          "زر <b>شارك</b> في أعلى كل صفحة (قائمة المشاركة في الهاتف)."),

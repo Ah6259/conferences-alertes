@@ -464,6 +464,41 @@ check("page domaine : pas de filtre domaine, spécialités du domaine seulement,
   const wb = await page("abonnement/index.html", "lang=fr&specialite=zzz-inconnue&domaine=pas-un-domaine"), wn = await page("abonnement/index.html", "lang=fr");
   check("valeur inconnue ignorée (rien coché, pas de phrase, pas d'erreur) ; mélange connu + inconnu : seule la connue est cochée ; sans paramètre : rien coché",
     coches(wa).join() === spec1 && coches(wb).length === 0 && !repris(wb) && coches(wn).length === 0 && !repris(wn));
+  // 06/12/2026 (Ahmed : « la liste des spécialités est beaucoup trop longue sur téléphone ») : domaines repliés, « Tout le domaine »,
+  // recherche « au son », nombre choisi ; les valeurs envoyées ne changent pas
+  {
+    const dn = wn.document, doms = [...dn.querySelectorAll("#abo-specs details.dom-specs")];
+    const nb = () => dn.querySelector("#abo-compte .n").textContent;
+    check("spécialités : un domaine = une partie REPLIÉE au départ (titre + nombre), toutes les spécialités du site présentes, chacune dans son domaine",
+      doms.length >= 8 && doms.every(x => !x.open && /^\d+$/.test(x.querySelector(".dom-n").textContent))
+      && doms.reduce((n, x) => n + x.querySelectorAll('input[name="specialites"]').length, 0) === dn.getElementById("abo-form").getAttribute("data-specs").split(",").length
+      && doms.every(x => [...x.querySelectorAll('input[name="specialites"]')].every(c => c.getAttribute("data-domaine") === x.getAttribute("data-domaine"))));
+    const ing = dn.querySelector('details.dom-specs[data-domaine="ingenierie"]'), tout = ing.querySelector("input.tout-domaine");
+    tout.checked = true; tout.dispatchEvent(new wn.Event("change", { bubbles: true }));
+    const nIng = ing.querySelectorAll('input[name="specialites"]').length;
+    check(`« Tout le domaine » (ingénierie) : ses ${nIng} spécialités cochées, nombre du domaine « ${nIng} / ${nIng} », total ${nIng} ; la case elle-même n'a pas de nom (jamais envoyée)`,
+      coches(wn).length === nIng && ing.querySelector(".dom-n").textContent === `${nIng} / ${nIng}` && nb() === String(nIng) && !tout.name
+      && ["genie-mecanique", "fabrication", "cfao"].every(v => coches(wn).includes(v)));
+    tout.checked = false; tout.dispatchEvent(new wn.Event("change", { bubbles: true }));
+    const ch = dn.getElementById("abo-chercher"), visibles = () => [...dn.querySelectorAll("label.puce")].filter(l => !l.hidden && !l.closest("details").hidden).map(l => l.querySelector("input").value);
+    ch.value = "CATIA"; ch.dispatchEvent(new wn.Event("input", { bubbles: true }));
+    const vCatia = visibles();
+    ch.value = "usinage"; ch.dispatchEvent(new wn.Event("input", { bubbles: true }));
+    const vUs = visibles(), ouvert = dn.querySelector('details.dom-specs[data-domaine="ingenierie"]').open;
+    ch.value = "sukouk"; ch.dispatchEvent(new wn.Event("input", { bubbles: true }));
+    const vSon = visibles();
+    ch.value = "kangourou"; ch.dispatchEvent(new wn.Event("input", { bubbles: true }));
+    const rien = !dn.getElementById("abo-rien").hidden && visibles().length === 0;
+    ch.value = ""; ch.dispatchEvent(new wn.Event("input", { bubbles: true }));
+    check("recherche de spécialité : « CATIA » -> CAO / FAO seule ; « usinage » -> fabrication (domaine ouvert) ; « sukouk » (au son) -> sukuk ; « kangourou » -> message « aucune » ; vidée -> tout revient, replié",
+      vCatia.join() === "cfao" && vUs.includes("fabrication") && ouvert && vSon.join() === "sukuk" && rien
+      && visibles().length === doms.reduce((n, x) => n + x.querySelectorAll("label.puce").length, 0) && doms.every(x => !x.open) && nb() === "0");
+    const wq = await page("abonnement/index.html", "lang=ar&specialite=fabrication");
+    const dq = wq.document.querySelector('details.dom-specs[data-domaine="ingenierie"]');
+    check("?specialite=fabrication (AR) : cochée, son domaine OUVERT avec « 1 / N », total 1, les autres domaines restent repliés",
+      coches(wq).join() === "fabrication" && dq.open && /^1 \/ \d+$/.test(dq.querySelector(".dom-n").textContent) && wq.document.querySelector("#abo-compte .n").textContent === "1"
+      && [...wq.document.querySelectorAll("details.dom-specs")].filter(x => x.open).length === 1);
+  }
 }
 
 // ---- 8. Flux RSS (Atom) gratuits ------------------------------------------------------------------
@@ -587,7 +622,7 @@ const fa = d.getElementById("abo-form");
 check(GRATUIT ? "formulaire GRATUIT : pas de choix de formule" : "formulaire : formule 1 mois (cochée) ou 1 an, plus de formule « essai »", [...fa.querySelectorAll('[name="formule"]')].map(x => x.value + (x.checked ? "*" : "")).join(",") === (GRATUIT ? "" : "1 mois*,1 an"));
 check("formulaire : Formspree mwlpakqj, nom, institution, pays, téléphone, e-mail, spécialités, formule, conditions",
   fa.getAttribute("action") === "https://formspree.io/f/mwlpakqj" && ["nom", "etablissement", "pays", "telephone", "email", "conditions", ...(GRATUIT ? [] : ["formule"])].every(n => fa.querySelector(`[name="${n}"]`)) &&
-  fa.querySelectorAll('input[name="specialites"]').length === new Set(avenir.flatMap(c => c.specialites)).size);
+  fa.querySelectorAll('input[name="specialites"]').length === fa.getAttribute("data-specs").split(",").length);   // 06/12/2026 : TOUTES les spécialités, même sans conférence aujourd'hui
 // envoi simulé
 const envois = [], emails = [];   // emails = demandes au service d'e-mail automatique (A.17, 25/11/2026), gardées à part de Formspree
 w.fetch = (u, o) => { if (/api-email\.clicvia\.com/.test(u)) emails.push({ u, o }); else envois.push({ u, o }); return Promise.resolve({ ok: true, status: 200 }); };
@@ -612,10 +647,10 @@ if (!fa.getAttribute("data-robot")) {      // robot Telegram pas encore créé :
 } else { const ap = d.getElementById("apres-abo"), codeC = d.getElementById("abo-code").textContent, lienC = d.getElementById("abo-ouvrir-tg").getAttribute("href");
   const spec1 = fa.querySelector('input[name="specialites"]').value;
   check("inscription IMMÉDIATE : code de 6 caractères, « Ouvrir Telegram » avec les spécialités (start=e<CODE>_<spécialités>), code envoyé et dans WhatsApp",
-    /^[A-HJ-NP-Z2-9]{6}$/.test(codeC) && lienC === `https://t.me/${fa.getAttribute("data-robot")}?start=e${codeC}_${w.ESSAI_ALERTES.encoder([spec1], fa.getAttribute("data-specs").split(","))}`
+    /^[A-HJ-NP-Z2-9]{6}$/.test(codeC) && lienC === `https://t.me/${fa.getAttribute("data-robot")}?start=e${codeC}_${w.ESSAI_ALERTES.encoder([spec1], fa.getAttribute("data-specs").split(","))}_${d.documentElement.lang}`
     && lienC.split("start=")[1].length <= 64 && corps.code === codeC && (GRATUIT || decodeURIComponent(d.getElementById("abo-preuve-apres").href).includes("code " + codeC)));
-  check("inscription IMMÉDIATE : 3 gestes avant Telegram (DÉMARRER, réponse le matin suivant), plus d'« activation sous 24 heures »",
-    ap.querySelectorAll(".etapes-tg li").length === 3 && /DÉMARRER/.test(texte(ap)) && /le matin suivant/.test(texte(ap)));
+  check("inscription IMMÉDIATE : 3 gestes avant Telegram (DÉMARRER, réponse dans les heures qui suivent depuis le 06/12/2026), plus d'« activation sous 24 heures »",
+    ap.querySelectorAll(".etapes-tg li").length === 3 && /DÉMARRER/.test(texte(ap)) && (GRATUIT ? /dans les heures qui suivent, dans votre langue/ : /le matin suivant/).test(texte(ap)));
   // 25/11/2026 (parcours commun des Pass, règle commune § 70) : code en gros + « reçu aussi par e-mail » + mémoire « pass-commande » (FR, EN, AR)
   check("après l'envoi (FR) : code en GROS ; « Vous le recevez aussi par e-mail » AFFICHÉ (e-mail automatique en service, EMAIL_AUTO = true) ; code dans « pour_activer »" + (GRATUIT ? " ; gratuit : aucune phrase « motif »" : ""),
     ap.querySelector(".code-commande #abo-code").textContent === codeC && ap.querySelectorAll("[data-email-auto]").length === 1 && !ap.querySelector("[data-email-auto]").hidden && /var EMAIL_AUTO = true;/.test(lire("assets/pass-reglages.js"))
@@ -865,6 +900,10 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
     ["encadré « Recevoir ces alertes » des pages spécialité, domaine, continent, pays, mois (§ 71, 28/11/2026)", /id="encadre-pro"/.test(lire("specialite/banque-islamique/index.html")),
       /Encadré « Recevoir ces alertes »<\/b>[^<]*déjà coché[\s\S]*“Get these alerts” box<\/b>[\s\S]*إطار «تلقَّ هذه التنبيهات»<\/b>/],
     ["clics vers les Alertes Pro comptés (GoatCounter, § 71)", /\/conferences-alertes\/clic\//.test(js), /Les clics vers la page des Alertes Pro[^<]*GoatCounter[\s\S]*Clicks towards the Pro Alerts page[\s\S]*النقرات نحو صفحة تنبيهات Pro/],
+    ["choix des spécialités replié, recherche et nombre choisi (abonnement/, 06/12/2026)", /class="dom-specs"/.test(lire("abonnement/index.html")),
+      /<b>Choisir ses spécialités<\/b>[^<]*Tout le domaine[\s\S]*<b>Choosing your specialties<\/b>[\s\S]*<b>اختيار التخصصات<\/b>/],
+    ["génie mécanique, fabrication / usinage, CAO / FAO (06/12/2026)", /"genie-mecanique"/.test(lire("robot/classement.py")),
+      /<b>Génie mécanique, fabrication \/ usinage et CAO \/ FAO<\/b>[\s\S]*<b>Mechanical engineering, manufacturing/],
     ["éditeur Clicvia (données pour Google, 22/11/2026)", /clicvia\.com\/#organisation/.test(acc2), /Publié par <a href="https:\/\/clicvia\.com\/"/]];
   const manque = FONCTIONS.filter(([, sur, re]) => sur && !re.test(apx)).map(([n]) => n);
   check(`page « Comment fonctionne le site ? » à jour : chaque fonction du site y est expliquée (${FONCTIONS.length} fonctions)` + (manque.length ? " — manque : " + manque.join(", ") : ""),

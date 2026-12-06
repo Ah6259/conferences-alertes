@@ -1,6 +1,6 @@
 {
- "description": "Sélection éditoriale : conférences de comptabilité, finance et finance islamique, vérifiées une à une sur la page officielle de l'organisateur (faits : nom, dates, lieu, date limite, lien). Mise à jour à la main ou par le formulaire des organisateurs ; le robot mensuel verifier_officiels.py vérifie que chaque lien répond encore.",
- "verifie_le": "2026-11-22",
+ "description": "Sélection éditoriale : conférences de comptabilité, finance, finance islamique, génie mécanique, fabrication / usinage et CAO / FAO, vérifiées une à une sur la page officielle de l'organisateur (faits : nom, dates, lieu, date limite, lien). Mise à jour à la main ou par le formulaire des organisateurs ; le robot mensuel verifier_officiels.py vérifie que chaque lien répond encore.",
+ "verifie_le": "2026-12-06",
  "conferences": [
   {
    "acronyme": "S&P-DIFC IFC 2026",
@@ -1409,6 +1409,140 @@
    ],
    "page_verifiee": "https://eaa-online.org/arc/events/2027-journal-of-accounting-and-economics-jae-conference/",
    "verifie_le": "2026-10-06"
+  },
+  {
+   "acronyme": "3DEXPERIENCE World 2027",
+   "titre": "3DEXPERIENCE World 2027 (Dassault Systèmes : SOLIDWORKS, CATIA, CAO / FAO)",
+   "annee": 2027,
+   "debut": "2027-02-14",
+   "fin": "2027-02-17",
+   "ville": "Nashville",
+   "code_pays": "US",
+   "mode": "presentiel",
+   "specialites": [
+    "cfao"
+   ],
+   "lien": "https://3dexperienceworld.com/",
+   "dates_limites": [],
+   "page_verifiee": "https://3dexperienceworld.com/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "CIRP Design 2027",
+   "titre": "37th CIRP Design Conference",
+   "annee": 2027,
+   "debut": "2027-03-10",
+   "fin": "2027-03-12",
+   "ville": "Aix-en-Provence",
+   "code_pays": "FR",
+   "mode": "presentiel",
+   "specialites": [
+    "genie-mecanique",
+    "cfao"
+   ],
+   "lien": "https://cirpdesign2027.fr/",
+   "dates_limites": [],
+   "page_verifiee": "https://cirpdesign2027.fr/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "ESAFORM 2027",
+   "titre": "30th ESAFORM Conference on Material Forming",
+   "annee": 2027,
+   "debut": "2027-04-28",
+   "fin": "2027-04-30",
+   "ville": "Budapest",
+   "code_pays": "HU",
+   "mode": "presentiel",
+   "specialites": [
+    "fabrication",
+    "genie-mecanique"
+   ],
+   "lien": "https://esaform2027.nje.hu/",
+   "dates_limites": [],
+   "page_verifiee": "https://esaform2027.nje.hu/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "CIRP CMS 2027",
+   "titre": "60th CIRP Conference on Manufacturing Systems",
+   "annee": 2027,
+   "debut": "2027-05-12",
+   "fin": "2027-05-14",
+   "ville": "Vienna",
+   "code_pays": "AT",
+   "mode": "presentiel",
+   "specialites": [
+    "fabrication"
+   ],
+   "lien": "https://cms2027.com/",
+   "dates_limites": [],
+   "page_verifiee": "https://cms2027.com/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "FAIM 2027",
+   "titre": "36th International Conference on Flexible Automation and Intelligent Manufacturing",
+   "annee": 2027,
+   "debut": "2027-06-20",
+   "fin": "2027-06-24",
+   "ville": "Gdańsk",
+   "code_pays": "PL",
+   "mode": "presentiel",
+   "specialites": [
+    "fabrication"
+   ],
+   "lien": "https://faimconference.org/",
+   "dates_limites": [
+    {
+     "date": "2027-02-01",
+     "type": "article",
+     "libelle": "Full-length article submission"
+    }
+   ],
+   "page_verifiee": "https://faimconference.org/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "NAMRC 55",
+   "titre": "55th North American Manufacturing Research Conference (SME)",
+   "annee": 2027,
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Corvallis",
+   "code_pays": "US",
+   "mode": "presentiel",
+   "specialites": [
+    "fabrication"
+   ],
+   "lien": "https://namrc.sme.org/",
+   "dates_limites": [],
+   "page_verifiee": "https://namrc.sme.org/",
+   "verifie_le": "2026-12-06"
+  },
+  {
+   "acronyme": "MSEC 2027",
+   "titre": "ASME International Manufacturing Science and Engineering Conference (MSEC 2027)",
+   "annee": 2027,
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Corvallis",
+   "code_pays": "US",
+   "mode": "presentiel",
+   "specialites": [
+    "fabrication",
+    "genie-mecanique"
+   ],
+   "lien": "https://event.asme.org/MSEC",
+   "dates_limites": [
+    {
+     "date": "2027-03-05",
+     "type": "resume",
+     "libelle": "Presentation-only and poster abstracts"
+    }
+   ],
+   "page_verifiee": "https://event.asme.org/MSEC",
+   "verifie_le": "2026-12-06"
   }
  ]
 }

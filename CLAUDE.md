@@ -274,3 +274,16 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 - Bloc « DESIGN.1 » de fin d'assets/style.css : liens du pied de page à 44 px à toucher (21 px avant) ; titre de chaque conférence et lien
   « Pro Alerts / Alertes Pro » des étapes de l'accueil à 24 px au moins (padding d'un lien en ligne : la mise en page ne bouge pas ; 19-20 px avant).
   Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut à 390 et 1280 px.
+
+## 06/12/2026 — choix des spécialités compact, mécanique / usinage / CAO-FAO, langue du lien Telegram (branche `retouches`, en attente de l'accord d'Ahmed)
+- **abonnement/** (Ahmed : « liste beaucoup trop longue sur téléphone ») : un domaine = `details.dom-specs` REPLIÉ (titre + nombre, « 1 / 5 » quand
+  des choix sont faits), pastilles `label.puce` à cocher, case « Tout le domaine » (`input.tout-domaine`, SANS nom : jamais envoyée), recherche
+  `#abo-chercher` « au son » (assets/son.js + `ALIAS_SPECS` de construire_site.py : « CATIA », « usinage »…), total `#abo-compte`. Code : `choixSpecs()`
+  d'assets/pass-reglages.js (pass-commun.js NON modifié). Valeurs envoyées inchangées (`name="specialites"`). TOUTES les spécialités sont proposées,
+  même sans conférence aujourd'hui. Lien Telegram : `start=e<CODE>_<spécialités>_<fr|en|ar>` (langue de la page) : **publier le robot privé AVANT le site**
+  (l'ancien robot ne lit pas ce suffixe) et redéployer le service d'e-mail (sites.json de projets-ahmed : regex `tg` + nouvelles spécialités).
+- **Domaine « Ingénierie, mécanique et robotique »** : 3 spécialités ajoutées (`genie-mecanique`, `fabrication`, `cfao`) dans robot/classement.py ET la copie du
+  dépôt privé (identiques) ; mots-clés FR / EN / AR (jamais « FAO » seul = l'organisation de l'ONU, jamais « mechanics » seul = physique). L'ordre trié
+  des spécialités change : le codage du lien Telegram aussi (robot et site publiés ensemble). 7 conférences vérifiées ajoutées à la sélection officielle
+  (3DEXPERIENCE World, CIRP Design, ESAFORM, CIRP CMS, FAIM, NAMRC 55, MSEC 2027) ; `THEMES_SUIVIS["ingenierie"] = 4`. Tests : section J de test_pannes.py,
+  bloc « 06/12/2026 » de test_site.mjs (vérifiés par sabotage), FONCTIONS + 2 lignes de « Comment fonctionne le site ? ».

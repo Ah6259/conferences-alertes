@@ -8,6 +8,65 @@
 (function () {
   var PC = window.PassCommun;
   if (!PC) return;
+  // 06/12/2026 (Ahmed : « la liste des spécialités est beaucoup trop longue sur téléphone ») : domaines repliés (§ 66), nombre
+  // choisi par domaine et en tout, case « Tout le domaine » (sans nom : jamais envoyée), recherche « au son » (assets/son.js).
+  // Les cases name="specialites" restent les mêmes : rien ne change pour le robot ni pour le parcours commun.
+  function choixSpecs(form) {
+    var doms = form.querySelectorAll("details.dom-specs");
+    if (!doms.length) return;
+    var champ = document.getElementById("abo-chercher"), rien = document.getElementById("abo-rien"), compte = document.getElementById("abo-compte");
+    var son = window.sonRecherche;
+    function cases(d) { return d.querySelectorAll('input[name="specialites"]'); }
+    function maj() {
+      var total = 0;
+      for (var i = 0; i < doms.length; i++) {
+        var c = cases(doms[i]), n = 0;
+        for (var j = 0; j < c.length; j++) if (c[j].checked) n++;
+        total += n;
+        var b = doms[i].querySelector(".dom-n");
+        if (b) { b.textContent = n ? n + " / " + c.length : String(c.length); b.classList.toggle("choisi", n > 0); }
+        var t = doms[i].querySelector("input.tout-domaine");
+        if (t) { t.checked = n === c.length; t.indeterminate = n > 0 && n < c.length; }
+        if (n && !doms[i].open && !(champ && champ.value.trim())) doms[i].open = true;   // un domaine avec un choix reste visible
+      }
+      if (compte) { var nb = compte.querySelector(".n"); if (nb) nb.textContent = String(total); compte.classList.toggle("vide", !total); }
+    }
+    function chercher() {
+      var q = champ ? champ.value.trim() : "", vus = 0;
+      for (var i = 0; i < doms.length; i++) {
+        var l = doms[i].querySelectorAll("label.puce"), k = 0;
+        var domOk = !!q && cle(doms[i].getAttribute("data-cle")).length && ok(doms[i].getAttribute("data-cle"), q);
+        for (var j = 0; j < l.length; j++) {
+          var v = !q || domOk || ok(l[j].getAttribute("data-cle"), q);
+          l[j].hidden = !v;
+          if (v) k++;
+        }
+        var t = doms[i].querySelector("label.tout-dom");
+        if (t) t.hidden = !!q && !domOk;
+        doms[i].hidden = !k;
+        if (q) doms[i].open = k > 0;
+        vus += k;
+      }
+      if (rien) rien.hidden = vus > 0;
+      if (!q) { for (var m = 0; m < doms.length; m++) doms[m].open = false; maj(); }
+    }
+    function cle(t) { return son ? son.cle(t || "") : " " + String(t || "").toLowerCase() + " "; }
+    function ok(texte, q) {
+      if (son) return son.trouve(son.cle(texte || ""), q);
+      return String(texte || "").toLowerCase().indexOf(q.toLowerCase()) >= 0;
+    }
+    form.addEventListener("change", function (e) {
+      var x = e.target;
+      if (x && x.classList && x.classList.contains("tout-domaine")) {
+        var d = x.closest("details"), c = d ? cases(d) : [];
+        for (var j = 0; j < c.length; j++) c[j].checked = x.checked;
+      }
+      maj();
+    });
+    form.addEventListener("reset", function () { setTimeout(maj, 0); });
+    if (champ) champ.addEventListener("input", chercher);
+    maj();
+  }
   // E-mail automatique (A.17) EN SERVICE depuis le 25/11/2026 ; false = phrases [data-email-auto] cachées et rien envoyé
   var EMAIL_AUTO = true;
   var EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -44,6 +103,7 @@
       var cases = form.querySelectorAll('input[name="specialites"]');
       for (var i = 0; i < cases.length; i++)
         if (specs.indexOf(cases[i].value) >= 0 || doms.indexOf(cases[i].getAttribute("data-domaine") || "") >= 0) { cases[i].checked = true; fait = true; }
+      choixSpecs(form);
       var info = document.getElementById("abo-repris");
       if (fait && info) {
         info.hidden = false;
@@ -58,7 +118,9 @@
     telegram: function (c) {
       var f = c.form, robot = f.getAttribute("data-robot");
       if (!robot) return "";
-      return "https://t.me/" + robot + "?start=e" + c.code + "_" + PC.encoder(c.extra.specs, (f.getAttribute("data-specs") || "").split(","));
+      // 06/12/2026 : + « _fr », « _en » ou « _ar » = langue de la page, pour que le robot réponde dans la langue de l'abonné
+      return "https://t.me/" + robot + "?start=e" + c.code + "_" + PC.encoder(c.extra.specs, (f.getAttribute("data-specs") || "").split(",")) +
+        (/^(fr|en|ar)$/.test(c.langue || "") ? "_" + c.langue : "");
     },
     // Formspree : spécialités en UNE ligne (ex. « vision, langage ») + langue de la page ; « pour_activer » réservé ici pour garder
     // l'ordre des champs de toujours (pour_activer puis code ; le module le remplit ensuite)
