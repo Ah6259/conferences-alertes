@@ -451,6 +451,14 @@ html[dir="rtl"] .paie-etapes>li::before{left:auto;right:12px}
 .abo-attente .attente-titre{font-size:16.5px}
 .abo-attente .btn-tg-essai{margin:10px 0}
 .abo-attente .abo-nouvelle{width:100%;max-width:340px;margin-top:10px;cursor:pointer;font-family:inherit}
+/* « Comment ça marche ? » COMPACT (§ 66, Ahmed 06/12/2026) : replié au départ, titre + nombre d'étapes, ouvert au toucher */
+.comment-pli>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:44px}
+.comment-pli>summary::-webkit-details-marker{display:none}
+.comment-pli>summary h2{margin:0;flex:1}
+.comment-pli>summary::after{content:"+";font-weight:800;font-size:22px;line-height:1;margin:0}
+.comment-pli[open]>summary::after{content:"\2212"}
+.comment-n{font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;border:1px solid currentColor;opacity:.8;white-space:nowrap}
+.comment-pli[open]>summary{margin-bottom:8px}
 /*PAIEMENT-COMMUN-DEBUT*/
 /* ÉTAPE DE PAIEMENT COMMUNE (règle § 74) : recopiée depuis le module commun du Pass (pass-commun.js, bloc PAIEMENT) par synchroniser.py. NE PAS MODIFIER ICI. */
 .paie-applis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px;max-width:300px}

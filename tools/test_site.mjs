@@ -20,6 +20,9 @@ const check = (desc, cond) => { total++; if (!cond) { console.log("FAIL " + desc
   const { verifierSite } = await import((await import("node:url")).pathToFileURL(join(root, "tools/pass_commun_textes.mjs")).href);
   const pb = verifierSite(root);
   check("textes communs du parcours d'achat = module commun (data-pc), aucun écrit à la main" + (pb.length ? " : " + pb.slice(0, 3).join(" | ") : ""), !pb.length); }
+// 06/12/2026 (Ahmed : « Comment ça marche ? » prend trop de place) : bloc COMPACT (§ 66) : replié au départ, titre + nombre d'étapes
+for (const f of ["index.html", "abonnement/index.html", "publier/index.html"])
+  check(`${f} : « Comment ça marche ? » compact (§ 66) : replié au départ, titre + nombre d'étapes`, /<section class="carte comment-pass" id="comment-pass">\s*<details class="comment-pli"><summary><h2>[\s\S]{0,300}?<\/h2><span class="comment-n">[\s\S]{0,300}?(?:étapes|steps|خطوات)[\s\S]{0,80}?<\/summary>[\s\S]*?class="etapes"[\s\S]*?<\/details>\s*<\/section>/.test(lire(f)) && /Comment ça marche/.test(lire(f)));
 const plus = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * 86400000).toISOString().slice(0, 10);
 const ecart = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 86400000);
 

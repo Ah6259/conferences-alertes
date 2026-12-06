@@ -1121,8 +1121,8 @@ def pages_abonnement(confs, adr, v, etat):
   </ul>
 {bloc_paiement}  <a class="btn-pro" href="#inscription">{L("Je m'inscris", "Sign up", "أسجّل")}</a>
 </section>
-<section class="carte">
-  <h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل؟")}</h2>
+<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل؟")}</h2><span class="comment-n">{L("2 étapes", "2 steps", "⁦2⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Vous indiquez votre nom, votre institution, votre pays, votre téléphone WhatsApp ou Telegram et votre e-mail, puis vous choisissez vos <b>spécialités</b> dans le formulaire ci-dessous.</li>
 {etapes('fr', adr['robot'])}
@@ -1138,6 +1138,7 @@ def pages_abonnement(confs, adr, v, etat):
 {etapes('ar', adr['robot'])}
     <li>كل صباح: المؤتمرات الجديدة في تخصصاتك، وتذكير قبل كل أجل بـ⁦7⁩ أيام ثم بيوم.</li>
   </ol>
+  </details>
 </section>
 <section class="carte abo" id="inscription" aria-labelledby="abo-titre">
   <h2 id="abo-titre">{L("Inscription", "Sign-up", "التسجيل")}</h2>
@@ -1392,8 +1393,8 @@ def construire(donnees, sortie, jour):
 <h2 class="titre-section" id="mois">{L("Par mois", "By month", "حسب الشهر")}</h2>
 {grille(paires_mois(vis), "", "mois", "grille-mois", classe="mois")}
 {f'<p class="lien-rapports"><a href="rapports/">{L("Rapports du mois : les conférences en chiffres", "Monthly reports: conferences in figures", "تقارير الشهر: المؤتمرات بالأرقام")}</a></p>' if mois_rapports else ""}
-<section class="carte" style="margin-top:18px">
-  <h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل الموقع؟")}</h2>
+<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل الموقع؟")}</h2><span class="comment-n">{L("3 étapes", "3 steps", "⁦3⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Chaque jour, un robot lit des <b>listes ouvertes</b> de conférences tenues par des chercheurs (licence MIT) et la base publique <b>INSPIRE-HEP</b> (CC0).</li>
     <li>Les dates sont mises au même format, les doublons fusionnés, chaque conférence rangée par <b>domaine</b>, <b>spécialité</b> et <b>pays</b>. Les organisateurs connus pour leurs conférences « prédatrices » sont écartés.</li>
@@ -1411,6 +1412,7 @@ def construire(donnees, sortie, jour):
   </ol>
   <p class="avert">{L("Ce site n'est pas officiel et n'est lié à aucun organisateur. Vérifiez toujours le site officiel de la conférence : seul lui fait foi.", "This site is not official and is not affiliated with any organiser. Always check the conference's official website: it alone is authoritative.", "هذا الموقع ليس رسميًا ولا علاقة له بأي جهة منظمة. تثبّت دائمًا من الموقع الرسمي للمؤتمر: هو وحده المرجع.")} </p>
   <p class="lien-comment"><a href="a-propos/">{L("Comment fonctionne le site ?", "How does the site work?", "كيف يعمل الموقع؟")}</a></p>
+  </details>
 </section>
 {AVIS}"""
     titre = f"Academic conferences {ANS}: {len(vis)} upcoming, deadlines & free alerts · Conférences scientifiques | Conference Radar"
@@ -1709,12 +1711,13 @@ def construire(donnees, sortie, jour):
                   f'{L("Remplir le formulaire", "Fill in the form", "املأ الاستمارة")}</a>')
     else:
         action = f'<p class="bientot-pub" id="btn-publier">{L("Bientôt : le formulaire sera ouvert ici.", "Coming soon: the form will open here.", "قريبًا: ستُفتح الاستمارة هنا.")}</p>'
-    contenu = f"""<section class="carte">
-  <h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل؟")}</h2>
+    contenu = f"""<section class="carte comment-pass" id="comment-pass">
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل؟")}</h2><span class="comment-n">{L("3 étapes", "3 steps", "⁦3⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr"><li>Vous indiquez le nom, les dates, le lieu, la spécialité, la date limite et le <b>lien officiel</b> (https).</li><li>Un robot contrôle (dates à venir, lien officiel, pas de doublon, organisateurs douteux refusés).</li><li>La conférence apparaît dans la journée et disparaît après sa date de fin.</li></ol>
   <ol class="etapes" data-l="en"><li>You give the name, dates, venue, specialty, deadline and the <b>official link</b> (https).</li><li>A robot checks it (future dates, official link, no duplicate, dubious organisers refused).</li><li>The conference appears within the day and disappears after its end date.</li></ol>
   <ol class="etapes" data-l="ar"><li>تذكرون الاسم والتواريخ والمكان والتخصص وآخر أجل و<b>الرابط الرسمي</b> (⁨https⁩).</li><li>يراقب برنامج آلي الطلب (تواريخ قادمة، رابط رسمي، دون تكرار، رفض المنظمين المشبوهين).</li><li>يظهر المؤتمر في اليوم نفسه ويُحذف بعد تاريخ نهايته.</li></ol>
   {action}
+  </details>
 </section>"""
     pages.append(("publier/", page("publier/", "../", "Submit your conference for free · Signaler une conférence | Conference Radar",
                                    "Conference organisers: submit your academic conference for free. Automatic check, official link required. Signaler gratuitement une conférence.",

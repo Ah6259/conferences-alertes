@@ -287,3 +287,7 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   des spécialités change : le codage du lien Telegram aussi (robot et site publiés ensemble). 7 conférences vérifiées ajoutées à la sélection officielle
   (3DEXPERIENCE World, CIRP Design, ESAFORM, CIRP CMS, FAIM, NAMRC 55, MSEC 2027) ; `THEMES_SUIVIS["ingenierie"] = 4`. Tests : section J de test_pannes.py,
   bloc « 06/12/2026 » de test_site.mjs (vérifiés par sabotage), FONCTIONS + 2 lignes de « Comment fonctionne le site ? ».
+
+## 06/12/2026 — module commun du Pass 2026-12-06b + « Comment ça marche ? » compact (branche `retouches`, pas encore en ligne)
+- Module commun : vendeur nommé (« Vendu par Clicvia (clicvia.com), éditeur de sites web en Tunisie »), cartes de prix boutons (aucune ici : alertes gratuites).
+- « Comment ça marche ? » (accueil, abonnement/, publier/) : replié au départ, titre + « N étapes » (règle commune § 66.6) ; test « compact (§ 66) ».
