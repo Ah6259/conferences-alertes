@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-12-06a";
+  var VERSION = "2026-12-06b";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -92,9 +92,9 @@
     "paieConfiance": { "fr": "Vous payez directement dans l'application officielle (D17, izi, Flouci ou Wafacash) : nous ne voyons jamais vos codes.",
                        "ar": "تدفع مباشرة في التطبيق الرسمي (D17 أو izi أو Flouci أو Wafacash): لا نطّلع أبدًا على رموزك.",
                        "en": "You pay directly in the official app (D17, izi, Flouci or Wafacash): we never see your codes." },
-    "paieVendeur": { "fr": "Vendu par Clicvia (clicvia.com), éditeur de sites gratuits en Tunisie.",
-                     "ar": "البائع: ⁨Clicvia⁩ (⁨clicvia.com⁩)، ناشر مواقع مجانية في تونس.",
-                     "en": "Sold by Clicvia (clicvia.com), publisher of free websites in Tunisia." },
+    "paieVendeur": { "fr": "Vendu par Clicvia (clicvia.com), éditeur de sites web en Tunisie.",
+                     "ar": "البائع: ⁨Clicvia⁩ (⁨clicvia.com⁩)، ناشر مواقع إلكترونية في تونس.",
+                     "en": "Sold by Clicvia (clicvia.com), publisher of websites in Tunisia." },
     "waPaye": { "fr": "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", "ar": "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
                 "en": "I paid {prix} DT, here is the payment screenshot for {site}" },
     "waSansPrix": { "fr": "Je joins la capture du paiement pour {site}", "ar": "أرفق صورة الوصل لـ{site}", "en": "Here is the payment screenshot for {site}" },
@@ -408,6 +408,41 @@
       } catch (e) {}
     }
 
+    // CARTES DE PRIX = VRAIS BOUTONS (06/12/2026, Ahmed : « 9 DT / 19 DT / 29 DT ressemblent à des boutons mais ne font rien ») :
+    // tout <button data-choisir-formule="<valeur exacte du formulaire>"> coche cette formule dans le formulaire (montant, pour_activer
+    // et e-mail restent justes : c'est la même case), se marque choisi (aria-pressed), puis amène au formulaire (la case cochée reçoit
+    // le curseur, sans ouvrir le clavier). Une formule changée dans le formulaire met aussi les cartes à jour.
+    function cartesFormules(form) {
+      var cartes = document.querySelectorAll("[data-choisir-formule]");
+      if (!cartes.length) return;
+      function cases() { return form.querySelectorAll('input[name="formule"]'); }
+      function marquer() {
+        var c = cases(), v = "";
+        for (var i = 0; i < c.length; i++) if (c[i].checked || (c.length === 1 && c[i].type !== "radio")) v = c[i].value;   // formule unique : champ caché
+        for (var j = 0; j < cartes.length; j++) {
+          var oui = cartes[j].getAttribute("data-choisir-formule") === v;
+          cartes[j].setAttribute("aria-pressed", oui ? "true" : "false");
+          if (cartes[j].classList) cartes[j].classList[oui ? "add" : "remove"]("choisie");
+        }
+      }
+      function choisirCarte(e) {
+        var v = this.getAttribute("data-choisir-formule"), c = cases(), cible = null;
+        for (var i = 0; i < c.length; i++) if (c[i].value === v) cible = c[i];
+        if (cible) {
+          cible.checked = true;
+          try { cible.dispatchEvent(new Event("change", { bubbles: true })); } catch (x) {}
+        }
+        marquer();
+        var zone = !form.hidden ? form : (document.getElementById(idApres) && !document.getElementById(idApres).hidden ? document.getElementById(idApres) : form);
+        try { zone.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (x) { try { zone.scrollIntoView(); } catch (y) {} }
+        var foc = cible && cible.type === "radio" ? cible : form.querySelector('input:not([type="hidden"]), select');   // formule unique : 1er champ
+        if (foc && !form.hidden) try { foc.focus({ preventScroll: true }); } catch (x) { try { foc.focus(); } catch (y) {} }
+      }
+      for (var k = 0; k < cartes.length; k++) cartes[k].addEventListener("click", choisirCarte);
+      form.addEventListener("change", function (e) { if (e.target && e.target.name === "formule") marquer(); });
+      marquer();
+    }
+
     function demarrer() {
       var form = document.getElementById(idForm);
       if (!form || form.getAttribute("data-branche")) return;
@@ -435,6 +470,7 @@
       }
       function fermerAttente() { if (attente) attente.hidden = true; if (apres) apres.hidden = true; form.hidden = false; etatCommande(""); liensSansCommande(); }
       if (R.brancher) R.brancher({ form: form, champ: champ, val: val });
+      cartesFormules(form);
 
       // retour sur la page : la commande en attente est montrée à la place du formulaire
       // attendreRetour (facultatif) : promesse du site à attendre avant (ex. revérification du Pass déjà gardé) ;
