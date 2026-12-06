@@ -503,5 +503,9 @@ check("récolte : fiche avec un lien vers un agrégateur concurrent écartée, v
       len(R.CONCURRENTS) >= 10 and R.ecarte({"lien": "https://" + "".join(["ineurope", "conference"][::-1]) + ".net/x", "titre": "ICMCIS 2026"})   # nom jamais écrit en clair (test du dépôt public)
       and not R.ecarte({"lien": "https://www.icmcis.eu/", "titre": "ICMCIS 2026 Military Communications"}))
 
+# 06/12/2026 (Ahmed) : messages des canaux Telegram envoyés MUETS (jamais de sonnerie chez les abonnés)
+check("Telegram : messages des canaux envoyés muets (disable_notification)",
+      '"disable_notification": "true"' in open(os.path.join(SITE, "robot", "telegram.py"), encoding="utf-8").read())
+
 print(f"\n{total - erreurs}/{total} scénarios réussis" + (f" — {erreurs} ÉCHEC(S) : ne pas publier." if erreurs else " — tout est bon."))
 sys.exit(1 if erreurs else 0)

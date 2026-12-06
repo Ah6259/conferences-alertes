@@ -134,7 +134,8 @@ def decouper(blocs, marge=MARGE):
 def envoyer(jeton, canal, texte):
     """Envoie un message ; renvoie (True, "") ou (False, raison). Remplacée par une fausse fonction dans les tests."""
     donnees = urllib.parse.urlencode({"chat_id": canal, "text": texte, "parse_mode": "HTML",
-                                      "disable_web_page_preview": "true"}).encode()
+                                      "disable_web_page_preview": "true",
+        "disable_notification": "true"}).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{jeton}/sendMessage", data=donnees)
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
