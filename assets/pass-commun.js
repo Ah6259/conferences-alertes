@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-11-30b";
+  var VERSION = "2026-12-06a";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -92,6 +92,9 @@
     "paieConfiance": { "fr": "Vous payez directement dans l'application officielle (D17, izi, Flouci ou Wafacash) : nous ne voyons jamais vos codes.",
                        "ar": "تدفع مباشرة في التطبيق الرسمي (D17 أو izi أو Flouci أو Wafacash): لا نطّلع أبدًا على رموزك.",
                        "en": "You pay directly in the official app (D17, izi, Flouci or Wafacash): we never see your codes." },
+    "paieVendeur": { "fr": "Vendu par Clicvia (clicvia.com), éditeur de sites gratuits en Tunisie.",
+                     "ar": "البائع: ⁨Clicvia⁩ (⁨clicvia.com⁩)، ناشر مواقع مجانية في تونس.",
+                     "en": "Sold by Clicvia (clicvia.com), publisher of free websites in Tunisia." },
     "waPaye": { "fr": "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", "ar": "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
                 "en": "I paid {prix} DT, here is the payment screenshot for {site}" },
     "waSansPrix": { "fr": "Je joins la capture du paiement pour {site}", "ar": "أرفق صورة الوصل لـ{site}", "en": "Here is the payment screenshot for {site}" },
@@ -145,7 +148,7 @@
   "<li>{T:paieTransfert}<div class=\"a-taper-lignes\"><div>{T:paieNumero} <span class=\"a-taper\">{NUMERO}</span></div>",
   "<div>{T:paieMontant} <span class=\"a-taper\" data-paie-slot=\"montant\">{MONTANT}</span></div></div></li>",
   "<li><span class=\"motif-ligne{MOTIF_CLASSE}\">{T:paieMotif} <span data-paie-slot=\"motif\">{MOTIF}</span></span><br>{T:paieCapture}</li>",
-  "</ol><p class=\"paie-confiance\">{T:paieConfiance}</p></div>"
+  "</ol><p class=\"paie-confiance\">{T:paieConfiance}</p><p class=\"paie-vendeur\">{T:paieVendeur}</p></div>"
  ],
  "appli": "<span class=\"appli-groupe\"><a class=\"btn-appli\" data-app=\"{ID}\" data-ios=\"{IOS}\" href=\"{ANDROID}\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"{R}assets/paiement/{ID}.webp\" alt=\"{NOM}\" width=\"44\" height=\"44\"><span class=\"appli-ouvrir\">{T:paieOuvrir}</span></a>{AIDE}</span>",
  "aide": "<details class=\"aide-une\" data-aide=\"{ID}\"><summary title=\"{NOM} ?\" aria-label=\"{NOM} ?\">?</summary></details>",
@@ -176,6 +179,7 @@
   ".a-taper-lignes>div{line-height:1.3}",
   ".motif-ligne small{font-size:11px;font-weight:600;opacity:.85;letter-spacing:-.1px}",
   ".motif-avec-code .a-taper{padding:1px 6px;white-space:nowrap}",
+  ".paie-vendeur{margin:6px 0 0;font-size:13px;font-weight:700}",
   "/*PAIEMENT-COMMUN-FIN*/"
  ],
  "fichiers": {
