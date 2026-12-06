@@ -478,6 +478,26 @@ finally:
     SO.SUIVIS, SO.SELECTION, SO.MEMOIRE, SO.V.autorise = _vieux
     shutil.rmtree(_tmp_so, ignore_errors=True)
 
+# ------------------------------------------------------------------ J. Mécanique, usinage, CAO / FAO (06/12/2026, Ahmed : « il manque la mécanique… »)
+for _t, _s in [("ASME International Mechanical Engineering Congress", "genie-mecanique"), ("Congrès de génie mécanique", "genie-mecanique"),
+               ("CIRP Conference on Modelling of Machining Operations", "fabrication"), ("Journées usinage et fraisage CNC", "fabrication"),
+               ("ESAFORM Conference on Material Forming", "fabrication"), ("المؤتمر الدولي للتصنيع", "fabrication"),
+               ("CATIA and CAD/CAM user days: post-processors", "cfao"), ("Colloque CFAO et conception assistée", "cfao"),
+               ("التصميم بمساعدة الحاسوب", "cfao")]:
+    check(f"mécanique : « {_t} » -> {_s}", _s in K.specialites_par_mots(_t))
+for _t in ("Quantum mechanics school", "Statistical mechanics workshop", "FAO food security forum", "Computer Vision and Pattern Recognition"):
+    check(f"mécanique : « {_t} » n'est PAS classé en mécanique / fabrication / CAO-FAO",
+          not set(K.specialites_par_mots(_t)) & {"genie-mecanique", "fabrication", "cfao"})
+check("mécanique : les 3 spécialités sont dans le domaine « ingenierie »",
+      all(K.S_PAR_SLUG[s][1] == "ingenierie" for s in ("genie-mecanique", "fabrication", "cfao")))
+_ing = [c for c in S.lire_officiel(os.path.join(SITE, "donnees", "selection-officielle.json"))
+        if set(c["specialites"]) & {"genie-mecanique", "fabrication", "cfao"}]
+check("sélection officielle : au moins 7 conférences de mécanique / fabrication / CAO-FAO vérifiées, chacune avec sa page vérifiée",
+      len(_ing) >= 7 and all(c["page_verifiee"].startswith("https://") and c["verifie_le"] for c in _ing))
+check("sélection officielle : chacune des 3 spécialités a au moins une conférence",
+      all(any(s in c["specialites"] for c in _ing) for s in ("genie-mecanique", "fabrication", "cfao")))
+check("couverture : thème ingénierie suivi (issue « à enrichir » quand il en reste moins de 4)", V.THEMES_SUIVIS.get("ingenierie") == 4)
+
 # 27/11/2026 : une fiche qui nomme un concurrent (lien ou texte) est écartée dès la récolte (robot arrêté par le test du dépôt public)
 check("récolte : fiche avec un lien vers un agrégateur concurrent écartée, vraie conférence gardée, liste des concurrents lue",
       len(R.CONCURRENTS) >= 10 and R.ecarte({"lien": "https://" + "".join(["ineurope", "conference"][::-1]) + ".net/x", "titre": "ICMCIS 2026"})   # nom jamais écrit en clair (test du dépôt public)

@@ -15,7 +15,7 @@ DOMAINES = [
     ("finance", "Finance", "Finance", "المالية", "#1E5AA8"),
     ("finance-islamique", "Finance islamique", "Islamic finance", "التمويل الإسلامي", "#0B7A3E"),
     ("informatique", "Informatique et IA", "Computer science & AI", "الإعلامية والذكاء الاصطناعي", "#3F51B5"),
-    ("ingenierie", "Ingénierie et robotique", "Engineering & robotics", "الهندسة والروبوتيك", "#C26A1B"),
+    ("ingenierie", "Ingénierie, mécanique et robotique", "Engineering, mechanics & robotics", "الهندسة والميكانيك والروبوتيك", "#C26A1B"),
     ("physique", "Physique et astronomie", "Physics & astronomy", "الفيزياء وعلم الفلك", "#6B3FA0"),
     ("vie-sante", "Sciences de la vie et santé", "Life sciences & health", "علوم الحياة والصحة", "#C2412F"),
     ("mathematiques", "Mathématiques", "Mathematics", "الرياضيات", "#0E7C86"),
@@ -58,6 +58,10 @@ SPECIALITES = [
     ("info-interdisciplinaire", "informatique", "Informatique interdisciplinaire", "Interdisciplinary computing", "الإعلامية متعددة التخصصات"),
     ("robotique", "ingenierie", "Robotique et automatique", "Robotics & control", "الروبوتيك والتحكم الآلي"),
     ("signal", "ingenierie", "Traitement du signal", "Signal processing", "معالجة الإشارة"),
+    # 06/12/2026 (demande d'Ahmed : « il manque la mécanique, l'usinage, le fraisage, la FAO, CATIA ») :
+    ("genie-mecanique", "ingenierie", "Génie mécanique et conception", "Mechanical engineering & design", "الهندسة الميكانيكية والتصميم"),
+    ("fabrication", "ingenierie", "Fabrication, usinage et mise en forme", "Manufacturing, machining & forming", "التصنيع والتشغيل الآلي والتشكيل"),
+    ("cfao", "ingenierie", "CAO / FAO (CAD/CAM, CATIA)", "CAD/CAM & digital manufacturing (CATIA)", "التصميم والتصنيع بمساعدة الحاسوب (CAD/CAM)"),
     ("particules", "physique", "Physique des particules", "Particle physics", "فيزياء الجسيمات"),
     ("astro", "physique", "Astrophysique, cosmologie et gravitation", "Astrophysics, cosmology & gravitation", "الفيزياء الفلكية وعلم الكون والجاذبية"),
     ("nucleaire", "physique", "Physique nucléaire", "Nuclear physics", "الفيزياء النووية"),
@@ -339,6 +343,15 @@ MOTS = [   # (expression régulière sur le titre/les mots-clés, spécialité) 
     (r"\b(asset pricing|financial markets?|marches financiers|stock markets?)\b|الأسواق المالية|البورصة", "marches"),
     (r"\b(corporate finance|finance d.entreprise)\b|مالية الشركات", "finance-entreprise"),
     (r"\b(finance|financial)\b|المالية|التمويل", "finance-generale"),
+    # 06/12/2026 : mécanique, fabrication / usinage, CAO / FAO (avant « vision », « robot », « software » qui les prendraient)
+    (r"\b(cad/?cam|cad[- ]cam|cfao|cao/fao|computer[- ]aided (design|manufactur\w*|engineering)|catia|solidworks|3dexperience|dassault syst\w*"
+     r"|post[- ]?processors?|cnc programming|nc programming|g-code|toolpaths?|conception assistee|fabrication assistee)\b"
+     r"|التصميم بمساعدة الحاسوب|التصنيع بمساعدة الحاسوب|كاتيا", "cfao"),
+    (r"\b(manufactur\w*|machining|milling|cnc|machine tools?|usinage|fraisage|tournage|metal cutting|material forming|metal forming"
+     r"|mise en forme|additive manufactur\w*|production engineering|genie de production|esaform|namrc|msec|cirp)\b"
+     r"|تصنيع|التشغيل الآلي|تفريز|خراطة|التشكيل المعدني", "fabrication"),
+    (r"\b(mechanical engineering|mechanical design|genie mecanique|ingenierie mecanique|conception mecanique|asme|mechatronics?"
+     r"|mecatronique|tribolog\w*|machine design|mechanical systems?)\b|الهندسة الميكانيكية|الميكانيك", "genie-mecanique"),
     (r"\b(vision|image|visual|cvpr|iccv|eccv|bmvc|accv|wacv|3dv|pattern recognition)\b", "vision"),
     (r"\b(language|linguistic|nlp|acl|emnlp|naacl|coling|eacl|speech|interspeech|lrec|semantic)\b", "langage"),
     (r"\b(robot|robotics|icra|iros|humanoid|automation|control)\b", "robotique"),

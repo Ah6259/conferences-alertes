@@ -308,7 +308,7 @@ dl.paie dd small{font-size:13px;color:var(--doux)}
 .carte-etranger{font-size:13.5px;font-weight:700;background:var(--bleu-clair);color:var(--texte);border-radius:12px;padding:10px 12px;margin:8px 0}
 .abo form{display:flex;flex-direction:column;gap:8px}
 .abo .abo-etiquette{font-weight:700;font-size:14px;margin:4px 0 0}
-.abo input[type=text],.abo input:not([type]),.abo input[type=email]{width:100%;font:inherit;font-size:16px;padding:11px 13px;border:1.5px solid var(--ligne);
+.abo input[type=text],.abo input:not([type]),.abo input[type=email],.abo input[type=search]{width:100%;font:inherit;font-size:16px;padding:11px 13px;border:1.5px solid var(--ligne);
   border-radius:12px;background:var(--carte);color:var(--texte)}
 .abo input[type=email],.abo input[name=telephone]{direction:ltr}
 html[dir="rtl"] .abo input[type=email],html[dir="rtl"] .abo input[name=telephone]{text-align:right}
@@ -484,3 +484,29 @@ html[dir="rtl"] .aide-une{right:auto;left:-7px}
 footer nav{gap:0 16px}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
 .cf h3 a,ol.etapes li a{padding-block:3px}
+
+/* Choix des spécialités de abonnement/ (06/12/2026, Ahmed : « liste beaucoup trop longue sur téléphone ») : un domaine = une
+   partie repliée (titre + nombre, § 66), spécialités en petites pastilles à cocher, recherche, nombre choisi. Couleurs = variables
+   du site (mode clair et sombre). */
+.abo .cases-specs{display:block}
+.abo .dom-specs{border:1px solid var(--ligne);border-radius:12px;background:var(--bg);margin:0 0 8px}
+.abo .dom-specs>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 12px;
+  cursor:pointer;font-weight:800;font-size:14.5px;list-style:none}
+.abo .dom-specs>summary::-webkit-details-marker{display:none}
+.abo .dom-specs>summary::after{content:"+";flex:none;font-size:18px;color:var(--bleu);margin-inline-start:2px}
+.abo .dom-specs[open]>summary::after{content:"−"}
+.abo .dom-nom{min-width:0;flex:1}
+.abo .dom-n{flex:none;font-size:12.5px;font-weight:700;color:var(--doux);background:var(--carte);border:1px solid var(--ligne);
+  border-radius:999px;padding:2px 9px}
+.abo .dom-n.choisi{background:var(--bleu);border-color:var(--bleu);color:var(--carte)}
+.abo .puces{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px}
+.abo .puces .case{background:var(--carte);border:1px solid var(--ligne);border-radius:999px;padding:6px 11px;min-height:36px;
+  font-size:13.5px;gap:6px}
+.abo .puces .case input{width:16px;height:16px}
+.abo .puces .case:has(input:checked){background:var(--bleu-clair);border-color:var(--bleu)}
+.abo .puces .tout-dom{font-weight:800;color:var(--bleu)}
+.abo .puce-n{font-size:11.5px;color:var(--doux);font-weight:600}
+.abo #abo-chercher{margin-bottom:10px}
+.abo .abo-compte{margin:4px 0 0;font-size:14px;color:var(--bleu);font-weight:600}
+.abo .abo-compte.vide{color:var(--doux)}
+.abo .abo-rien{margin:0 0 8px}
