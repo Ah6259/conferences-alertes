@@ -275,7 +275,7 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   « Pro Alerts / Alertes Pro » des étapes de l'accueil à 24 px au moins (padding d'un lien en ligne : la mise en page ne bouge pas ; 19-20 px avant).
   Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut à 390 et 1280 px.
 
-## 06/12/2026 — choix des spécialités compact, mécanique / usinage / CAO-FAO, langue du lien Telegram (branche `retouches`, en attente de l'accord d'Ahmed)
+## 06/12/2026 — choix des spécialités compact, mécanique / usinage / CAO-FAO, langue du lien Telegram (EN LIGNE le 06/12/2026)
 - **abonnement/** (Ahmed : « liste beaucoup trop longue sur téléphone ») : un domaine = `details.dom-specs` REPLIÉ (titre + nombre, « 1 / 5 » quand
   des choix sont faits), pastilles `label.puce` à cocher, case « Tout le domaine » (`input.tout-domaine`, SANS nom : jamais envoyée), recherche
   `#abo-chercher` « au son » (assets/son.js + `ALIAS_SPECS` de construire_site.py : « CATIA », « usinage »…), total `#abo-compte`. Code : `choixSpecs()`
@@ -288,6 +288,9 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   (3DEXPERIENCE World, CIRP Design, ESAFORM, CIRP CMS, FAIM, NAMRC 55, MSEC 2027) ; `THEMES_SUIVIS["ingenierie"] = 4`. Tests : section J de test_pannes.py,
   bloc « 06/12/2026 » de test_site.mjs (vérifiés par sabotage), FONCTIONS + 2 lignes de « Comment fonctionne le site ? ».
 
-## 06/12/2026 — module commun du Pass 2026-12-06b + « Comment ça marche ? » compact (branche `retouches`, pas encore en ligne)
+## 06/12/2026 — module commun du Pass 2026-12-06b + « Comment ça marche ? » compact (EN LIGNE le 06/12/2026, tests verts)
 - Module commun : vendeur nommé (« Vendu par Clicvia (clicvia.com), éditeur de sites web en Tunisie »), cartes de prix boutons (aucune ici : alertes gratuites).
 - « Comment ça marche ? » (accueil, abonnement/, publier/) : replié au départ, titre + « N étapes » (règle commune § 66.6) ; test « compact (§ 66) ».
+
+## 06/12/2026 — messages Telegram MUETS (règle commune § 78, Ahmed : « ne pas déranger les visiteurs avec les alarmes »)
+- Tout message d'un robot vers le canal / groupe Telegram part avec `disable_notification` (le message arrive sans sonnerie) ; test qui le vérifie (tools/test_pannes.py).
