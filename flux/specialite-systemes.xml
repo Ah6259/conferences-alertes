@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-systemes.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-systemes.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -54,7 +54,7 @@
 <title>FAST 2028 — USENIX Conference on File and Storage Technologies</title>
 <link href="https://conferences.clicvia.com/conference/fast-2028/"/>
 <updated>2026-11-05T06:00:00Z</updated>
-<summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: see official website · Official: https://www.usenix.org/conference/fast28</summary>
+<summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: 16 Mar 2027, 7 Sep 2027 · Official: https://www.usenix.org/conference/fast28</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/isca-2027/</id>
@@ -223,12 +223,5 @@
 <link href="https://conferences.clicvia.com/conference/fpt-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>8–10 Dec 2026 · Honolulu, United States · Deadline: 1 May 2026, 19 Jun 2026, 19 Jun 2026 · Official: https://fpt2026.uark.edu</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/pdcat-2026/</id>
-<title>PDCAT 2026 — International Conference on Parallel and Distributed Computing, Applications and Technologies</title>
-<link href="https://conferences.clicvia.com/conference/pdcat-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>4–6 Dec 2026 · Changsha, China · Deadline: 21 Sep 2026, 20 Oct 2026 · Official: https://www.pd-cat.org/2026/</summary>
 </entry>
 </feed>

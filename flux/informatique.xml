@@ -4,9 +4,37 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/chitaly-2027/</id>
+<title>CHItaly 2027</title>
+<link href="https://conferences.clicvia.com/conference/chitaly-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>7–10 Sep 2027 · Brescia, Italy · Deadline: 9 Apr 2027 · Official: https://chitaly2027.unibs.it</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/chase-2027/</id>
+<title>CHASE 2027 — IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies</title>
+<link href="https://conferences.clicvia.com/conference/chase-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>2–5 Aug 2027 · Chapel Hill, United States · Deadline: 31 Jan 2027 · Official: https://conferences.computer.org/chase2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/eics-pacm-round-3-2027/</id>
+<title>EICS PACM (Round 3) 2027 — Symposium on Engineering Interactive Computing Systems</title>
+<link href="https://conferences.clicvia.com/conference/eics-pacm-round-3-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Toulouse, France · Deadline: 19 Feb 2027 · Official: https://eics.acm.org/2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/acm-creativity-cognition-c-c-2027/</id>
+<title>ACM Creativity &amp; Cognition (C&amp;C) 2027</title>
+<link href="https://conferences.clicvia.com/conference/acm-creativity-cognition-c-c-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>13–16 Jun 2027 · Online · Deadline: 19 Feb 2027, 25 Feb 2027 · Official: https://www.cc.acm.org/2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/sc-2027/</id>
 <title>SC 2027 — International Conference for High Performance Computing, Networking, Storage, and Analysis</title>
@@ -208,7 +236,7 @@
 <title>FAST 2028 — USENIX Conference on File and Storage Technologies</title>
 <link href="https://conferences.clicvia.com/conference/fast-2028/"/>
 <updated>2026-11-05T06:00:00Z</updated>
-<summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: see official website · Official: https://www.usenix.org/conference/fast28</summary>
+<summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: 16 Mar 2027, 7 Sep 2027 · Official: https://www.usenix.org/conference/fast28</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iswc-2027/</id>
@@ -398,33 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/acm-siggraph-asia-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>30 Nov – 3 Dec 2027 · Tokyo International Forum, Japan · Deadline: see official website · Official: https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/issre-2027/</id>
-<title>ISSRE 2027 — International Symposium on Software Reliability Engineering</title>
-<link href="https://conferences.clicvia.com/conference/issre-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>19–22 Oct 2027 · Taipa, China · Deadline: see official website · Official: https://conf.researchr.org/home/issre-2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/fm-2027/</id>
-<title>FM 2027 — International Symposium on Formal Methods</title>
-<link href="https://conferences.clicvia.com/conference/fm-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>18–22 Oct 2027 · Athens, Greece · Deadline: see official website · Official: https://www.fmeurope.org/feature/upcoming_conferences/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mobicom-2027/</id>
-<title>MobiCom 2027 — ACM Annual International Conference On Mobile Computing And Networking</title>
-<link href="https://conferences.clicvia.com/conference/mobicom-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>18–22 Oct 2027 ·  · Deadline: 26 Aug 2026, 2 Sep 2026 · Official: https://www.sigmobile.org/mobicom/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/securecomm-2027/</id>
-<title>SecureComm 2027 — International Conference on Security and Privacy in Communication Networks</title>
-<link href="https://conferences.clicvia.com/conference/securecomm-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>15–18 Oct 2027 · Hefei, China · Deadline: 1 Feb 2027, 15 Apr 2027 · Official: https://securecomm.eai-conferences.org/2027/</summary>
 </entry>
 </feed>

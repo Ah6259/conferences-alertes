@@ -4,9 +4,58 @@
 <id>https://conferences.clicvia.com/flux/ingenierie.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/ingenierie.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/msec-2027/</id>
+<title>MSEC 2027 — ASME International Manufacturing Science and Engineering Conference (MSEC 2027)</title>
+<link href="https://conferences.clicvia.com/conference/msec-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Corvallis, United States · Deadline: 5 Mar 2027 · Official: https://event.asme.org/MSEC</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/namrc-55-2027/</id>
+<title>NAMRC 55 2027 — 55th North American Manufacturing Research Conference (SME)</title>
+<link href="https://conferences.clicvia.com/conference/namrc-55-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Corvallis, United States · Deadline: see official website · Official: https://namrc.sme.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/faim-2027/</id>
+<title>FAIM 2027 — 36th International Conference on Flexible Automation and Intelligent Manufacturing</title>
+<link href="https://conferences.clicvia.com/conference/faim-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>20–24 Jun 2027 · Gdańsk, Poland · Deadline: 1 Feb 2027 · Official: https://faimconference.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cirp-cms-2027/</id>
+<title>CIRP CMS 2027 — 60th CIRP Conference on Manufacturing Systems</title>
+<link href="https://conferences.clicvia.com/conference/cirp-cms-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>12–14 May 2027 · Vienna, Austria · Deadline: see official website · Official: https://cms2027.com/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/esaform-2027/</id>
+<title>ESAFORM 2027 — 30th ESAFORM Conference on Material Forming</title>
+<link href="https://conferences.clicvia.com/conference/esaform-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>28–30 Apr 2027 · Budapest, Hungary · Deadline: see official website · Official: https://esaform2027.nje.hu/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cirp-design-2027/</id>
+<title>CIRP Design 2027 — 37th CIRP Design Conference</title>
+<link href="https://conferences.clicvia.com/conference/cirp-design-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>10–12 Mar 2027 · Aix-en-Provence, France · Deadline: see official website · Official: https://cirpdesign2027.fr/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/3dexperience-world-2027/</id>
+<title>3DEXPERIENCE World 2027 — 3DEXPERIENCE World 2027 (Dassault Systèmes : SOLIDWORKS, CATIA, CAO / FAO)</title>
+<link href="https://conferences.clicvia.com/conference/3dexperience-world-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>14–17 Feb 2027 · Nashville, United States · Deadline: see official website · Official: https://3dexperienceworld.com/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/icra-2028/</id>
 <title>ICRA 2028 — IEEE International Conference on Robotics and Automation</title>
@@ -120,9 +169,9 @@
 <summary>16–20 Dec 2026 · Tengchong, China · Deadline: 15 Aug 2026 · Official: https://www.robio2026.org/</summary>
 </entry>
 <entry>
-<id>https://conferences.clicvia.com/conference/neurips-2026-2/</id>
+<id>https://conferences.clicvia.com/conference/neurips-2026/</id>
 <title>NeurIPS 2026 — Conference on Neural Information Processing Systems</title>
-<link href="https://conferences.clicvia.com/conference/neurips-2026-2/"/>
+<link href="https://conferences.clicvia.com/conference/neurips-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>8–10 Dec 2026 · Sydney, France · Deadline: 5 May 2026, 6 May 2026, 7 May 2026 · Official: https://neurips.cc/Conferences/2026</summary>
 </entry>

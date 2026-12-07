@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-06 14:42",
- "derniere_lecture_reussie": "2026-12-06 14:42",
+ "mis_a_jour": "2026-12-07 16:37",
+ "derniere_lecture_reussie": "2026-12-07 16:37",
  "dernier_passage": {
-  "date": "2026-12-06 14:42",
+  "date": "2026-12-07 16:37",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 253,
    "brutes": 2390,
-   "derniere_reussite": "2026-12-06 14:36",
+   "derniere_reussite": "2026-12-07 16:31",
    "raison": "",
    "depuis": ""
   },
@@ -25,15 +25,15 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-06 14:36",
+   "derniere_reussite": "2026-12-07 16:31",
    "raison": "",
    "depuis": ""
   },
   "hci": {
    "etat": "ok",
-   "nombre": 14,
-   "brutes": 157,
-   "derniere_reussite": "2026-12-06 14:36",
+   "nombre": 17,
+   "brutes": 161,
+   "derniere_reussite": "2026-12-07 16:31",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-06 14:36",
+   "derniere_reussite": "2026-12-07 16:31",
    "raison": "",
    "depuis": ""
   },
@@ -57,111 +57,29 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-06 14:42",
+   "derniere_reussite": "2026-12-07 16:37",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 151,
-   "brutes": 175,
-   "derniere_reussite": "2026-12-06 14:42",
+   "nombre": 150,
+   "brutes": 174,
+   "derniere_reussite": "2026-12-07 16:37",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 41,
-   "brutes": 64,
-   "derniere_reussite": "2026-12-06 14:42",
+   "nombre": 48,
+   "brutes": 71,
+   "derniere_reussite": "2026-12-07 16:37",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 470,
+ "nombre": 479,
  "conferences": [
-  {
-   "id": "pdcat-2026",
-   "acronyme": "PDCAT",
-   "titre": "International Conference on Parallel and Distributed Computing, Applications and Technologies",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-04",
-   "fin": "2026-12-06",
-   "ville": "Changsha",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "systemes"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-09-21",
-     "type": "article",
-     "libelle": "First Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-10-20",
-     "type": "article",
-     "libelle": "Second Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.pd-cat.org/2026/",
-   "rang": "CORE C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "bangkok-school-on-2026",
-   "acronyme": "",
-   "titre": "Bangkok School on Cosmology",
-   "annee": 2026,
-   "type": "ecole",
-   "debut": "2026-12-06",
-   "fin": "2026-12-12",
-   "ville": "Bangkok",
-   "pays": "TH",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "astro",
-    "particules"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.ictp.it/event/11129/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3120087",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "humanoids-2026",
    "acronyme": "Humanoids",
@@ -202,73 +120,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "neurips-2026",
-   "acronyme": "NeurIPS 2026",
-   "titre": "40th Annual Conference on Neural Information Processing Systems",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-06",
-   "fin": "2026-12-12",
-   "ville": "Sydney",
-   "pays": "AU",
-   "mode": "presentiel",
-   "continent": "oceanie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "calcul-physique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://neurips.cc/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3216592",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "qtml-2026",
-   "acronyme": "QTML 2026",
-   "titre": "Quantum Techniques in Machine Learning — Bridging Quantum Computing and Machine Learning",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-06",
-   "fin": "2026-12-11",
-   "ville": "Stellenbosch",
-   "pays": "ZA",
-   "mode": "presentiel",
-   "continent": "afrique",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "quantique",
-    "calcul-physique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://qtml2026.nithecs.ac.za/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3213912",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-13"
   },
   {
    "id": "26th-australian-institute-of-physics-aip-2026",
@@ -711,7 +562,7 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "neurips-2026-2",
+   "id": "neurips-2026",
    "acronyme": "NeurIPS",
    "titre": "Conference on Neural Information Processing Systems",
    "annee": 2026,
@@ -3730,6 +3581,39 @@
    "ajoute_le": "2026-10-28"
   },
   {
+   "id": "black-holes-and-quantum-gravity-from-bulk-to-2027",
+   "acronyme": "",
+   "titre": "Black Holes and Quantum Gravity: from bulk to boundary",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-02-08",
+   "fin": "2027-02-10",
+   "ville": "Brussels",
+   "pays": "BE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://sites.google.com/view/bulktoboundary/home",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3237816",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "fc-2027",
    "acronyme": "FC",
    "titre": "Financial Cryptography and Data Security",
@@ -3922,6 +3806,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "3dexperience-world-2027",
+   "acronyme": "3DEXPERIENCE World 2027",
+   "titre": "3DEXPERIENCE World 2027 (Dassault Systèmes : SOLIDWORKS, CATIA, CAO / FAO)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-02-14",
+   "fin": "2027-02-17",
+   "ville": "Nashville",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "cfao"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://3dexperienceworld.com/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://3dexperienceworld.com/",
+   "ajoute_le": "2026-12-07"
   },
   {
    "id": "14th-tux-winter-workshop-on-quantum-2027",
@@ -5039,13 +4956,47 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "cirp-design-2027",
+   "acronyme": "CIRP Design 2027",
+   "titre": "37th CIRP Design Conference",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-03-10",
+   "fin": "2027-03-12",
+   "ville": "Aix-en-Provence",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "genie-mecanique",
+    "cfao"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://cirpdesign2027.fr/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://cirpdesign2027.fr/",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "eacl-2027",
    "acronyme": "EACL",
    "titre": "The Annual Conference of the European Chapter of the Association for Computational Linguistics",
    "annee": 2027,
    "type": "conference",
-   "debut": "2027-03-09",
-   "fin": "2027-03-14",
+   "debut": "2027-03-10",
+   "fin": "2027-03-12",
    "ville": "Athens",
    "pays": "GR",
    "mode": "presentiel",
@@ -8320,6 +8271,40 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "esaform-2027",
+   "acronyme": "ESAFORM 2027",
+   "titre": "30th ESAFORM Conference on Material Forming",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-04-28",
+   "fin": "2027-04-30",
+   "ville": "Budapest",
+   "pays": "HU",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "fabrication",
+    "genie-mecanique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://esaform2027.nje.hu/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://esaform2027.nje.hu/",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "jar-2027",
    "acronyme": "JAR 2027",
    "titre": "2027 Ray Ball Journal of Accounting Research Conference",
@@ -8946,6 +8931,40 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "himal-2027",
+   "acronyme": "HIMAL",
+   "titre": "Himal2027: International Conference on Particle Physics and Cosmology",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-09",
+   "fin": "2027-05-15",
+   "ville": "Kathmandu",
+   "pays": "NP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/event/1752966/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3238176",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "ispass-2027",
    "acronyme": "ISPASS",
    "titre": "International Symposium on Performance Analysis of Systems and Software",
@@ -9559,6 +9578,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "cirp-cms-2027",
+   "acronyme": "CIRP CMS 2027",
+   "titre": "60th CIRP Conference on Manufacturing Systems",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-12",
+   "fin": "2027-05-14",
+   "ville": "Vienna",
+   "pays": "AT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "fabrication"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://cms2027.com/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://cms2027.com/",
+   "ajoute_le": "2026-12-07"
   },
   {
    "id": "icassp-2027",
@@ -11144,8 +11196,8 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "2026-12-06",
-   "type_limite": "resume",
+   "date_limite": "2026-12-13",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -11964,6 +12016,54 @@
    "ajoute_le": "2026-11-20"
   },
   {
+   "id": "acm-creativity-cognition-c-c-2027",
+   "acronyme": "ACM Creativity & Cognition (C&C)",
+   "titre": "ACM Creativity & Cognition (C&C)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-13",
+   "fin": "2027-06-16",
+   "ville": "",
+   "pays": "",
+   "mode": "en-ligne",
+   "continent": "en-ligne",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-02-19",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-02-19",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-02-25",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://www.cc.acm.org/2027/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "anp2027",
    "acronyme": "ANP2027",
    "titre": "3rd International Conference on Applied Nuclear Physics - ANP2027",
@@ -12553,6 +12653,47 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "faim-2027",
+   "acronyme": "FAIM 2027",
+   "titre": "36th International Conference on Flexible Automation and Intelligent Manufacturing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-20",
+   "fin": "2027-06-24",
+   "ville": "Gdańsk",
+   "pays": "PL",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "fabrication"
+   ],
+   "date_limite": "2027-02-01",
+   "type_limite": "article",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [
+    {
+     "date": "2027-02-01",
+     "type": "article",
+     "libelle": "Full-length article submission",
+     "heure": "",
+     "fuseau": ""
+    }
+   ],
+   "lien": "https://faimconference.org/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://faimconference.org/",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "international-school-on-synergies-in-non-2027",
    "acronyme": "",
    "titre": "International School on Synergies in non-equilibrium QFT: from heavy ions to the cosmos",
@@ -12586,6 +12727,47 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-21"
+  },
+  {
+   "id": "eics-pacm-round-3-2027",
+   "acronyme": "EICS PACM (Round 3)",
+   "titre": "Symposium on Engineering Interactive Computing Systems",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Toulouse",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-02-19",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-02-19",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://eics.acm.org/2027/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
   },
   {
    "id": "gmp-2027",
@@ -12819,6 +13001,81 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "msec-2027",
+   "acronyme": "MSEC 2027",
+   "titre": "ASME International Manufacturing Science and Engineering Conference (MSEC 2027)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Corvallis",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "fabrication",
+    "genie-mecanique"
+   ],
+   "date_limite": "2027-03-05",
+   "type_limite": "resume",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [
+    {
+     "date": "2027-03-05",
+     "type": "resume",
+     "libelle": "Presentation-only and poster abstracts",
+     "heure": "",
+     "fuseau": ""
+    }
+   ],
+   "lien": "https://event.asme.org/MSEC",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://event.asme.org/MSEC",
+   "ajoute_le": "2026-12-07"
+  },
+  {
+   "id": "namrc-55-2027",
+   "acronyme": "NAMRC 55",
+   "titre": "55th North American Manufacturing Research Conference (SME)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Corvallis",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "ingenierie"
+   ],
+   "specialites": [
+    "fabrication"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://namrc.sme.org/",
+   "rang": "",
+   "sources": [
+    "officiel"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "2026-12-06",
+   "page_verifiee": "https://namrc.sme.org/",
+   "ajoute_le": "2026-12-07"
   },
   {
    "id": "sgp-2027",
@@ -15906,6 +16163,49 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "chase-2027",
+   "acronyme": "CHASE",
+   "titre": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-02",
+   "fin": "2027-08-05",
+   "ville": "Chapel Hill",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "vie-sante",
+    "informatique"
+   ],
+   "specialites": [
+    "medecine",
+    "info-interdisciplinaire"
+   ],
+   "date_limite": "2027-01-31",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-01-31",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://conferences.computer.org/chase2027/",
+   "rang": "",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "icml-2027",
    "acronyme": "ICML",
    "titre": "International Conference on Machine Learning",
@@ -17611,6 +17911,47 @@
    "ajoute_le": "2026-11-06"
   },
   {
+   "id": "chitaly-2027",
+   "acronyme": "CHItaly",
+   "titre": "CHItaly",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-07",
+   "fin": "2027-09-10",
+   "ville": "Brescia",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-04-09",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-04-09",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://chitaly2027.unibs.it",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-07"
+  },
+  {
    "id": "icsme-2027",
    "acronyme": "ICSME",
    "titre": "International Conference on Software Maintenance and Evolution",
@@ -18601,15 +18942,22 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2027-04-14",
-   "type_limite": "article",
+   "date_limite": "2027-04-26",
+   "type_limite": "resume",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2027-04-14",
+     "date": "2027-04-26",
+     "type": "resume",
+     "libelle": "Abstract · Main track; phase 1 notification June 11; author response June 26-30.",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-30",
      "type": "article",
-     "libelle": "Paper",
+     "libelle": "Main track; phase 1 notification June 11; author response June 26-30.",
      "heure": "23:59",
      "fuseau": "AoE"
     }
@@ -19893,11 +20241,26 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-03-16",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-16",
+     "type": "article",
+     "libelle": "Spring deadline; USENIX preliminary CFP",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-09-07",
+     "type": "article",
+     "libelle": "Fall deadline; USENIX preliminary CFP",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://www.usenix.org/conference/fast28",
    "rang": "CORE A · CCF A",
    "sources": [

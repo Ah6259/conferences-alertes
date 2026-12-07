@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/himal-2027/</id>
+<title>HIMAL 2027 — Himal2027: International Conference on Particle Physics and Cosmology</title>
+<link href="https://conferences.clicvia.com/conference/himal-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>9–15 May 2027 · Kathmandu, Nepal · Deadline: see official website · Official: https://indico.cern.ch/event/1752966/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/black-holes-and-quantum-gravity-from-bulk-to-2027/</id>
+<title>Black Holes and Quantum Gravity: from bulk to boundary</title>
+<link href="https://conferences.clicvia.com/conference/black-holes-and-quantum-gravity-from-bulk-to-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>8–10 Feb 2027 · Brussels, Belgium · Deadline: see official website · Official: https://sites.google.com/view/bulktoboundary/home</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/zimanyi-27-2027/</id>
 <title>Zimányi 27 2027 — 27th Zimányi School Winter Workshop on Heavy Ion Physics</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/5th-workshop-on-ultra-high-frequency-2027/"/>
 <updated>2026-10-28T06:00:00Z</updated>
 <summary>8–12 Feb 2027 · Barcelona, Spain · Deadline: see official website · Official: https://indico.ifae.es/event/2660/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/qat2027/</id>
-<title>QaT2027 — Quarkonia As Tools 2027</title>
-<link href="https://conferences.clicvia.com/conference/qat2027/"/>
-<updated>2026-10-28T06:00:00Z</updated>
-<summary>3–9 Jan 2027 · Aussois, France · Deadline: see official website · Official: https://indico.cern.ch/e/oniumtools2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/2027-michigan-cosmology-summer/</id>
-<title>2027 Michigan Cosmology Summer School</title>
-<link href="https://conferences.clicvia.com/conference/2027-michigan-cosmology-summer/"/>
-<updated>2026-10-27T06:00:00Z</updated>
-<summary>14–18 Jun 2027 · Ann Arbor, United States · Deadline: see official website · Official: https://huterer.github.io/cosmology-school-2027/</summary>
 </entry>
 </feed>

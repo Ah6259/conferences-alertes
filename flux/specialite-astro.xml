@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/himal-2027/</id>
+<title>HIMAL 2027 — Himal2027: International Conference on Particle Physics and Cosmology</title>
+<link href="https://conferences.clicvia.com/conference/himal-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>9–15 May 2027 · Kathmandu, Nepal · Deadline: see official website · Official: https://indico.cern.ch/event/1752966/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/manitou-gw-2027/</id>
 <title>MaNiTou GW 2027 — MaNiTou Gravitational Wave Physics and Astronomy Summer School in Les Houches</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/14th-bangkok-workshop-on-high-energy-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>4–8 Jan 2027 · Chulalongkorn University, Bangkok, Thailand · Deadline: see official website · Official: https://www.thaihep.phys.sc.chula.ac.th/BKK2027HEPTH/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/tmex-2027/</id>
-<title>TMEX 2027 — Theory meeting experiments: particle astrophysics and cosmology</title>
-<link href="https://conferences.clicvia.com/conference/tmex-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>4–10 Jan 2027 · Quy Nhon, Vietnam · Deadline: see official website · Official: https://vietnam.in2p3.fr/2027/tmex/</summary>
 </entry>
 </feed>

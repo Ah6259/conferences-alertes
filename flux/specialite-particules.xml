@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/himal-2027/</id>
+<title>HIMAL 2027 — Himal2027: International Conference on Particle Physics and Cosmology</title>
+<link href="https://conferences.clicvia.com/conference/himal-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>9–15 May 2027 · Kathmandu, Nepal · Deadline: see official website · Official: https://indico.cern.ch/event/1752966/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/black-holes-and-quantum-gravity-from-bulk-to-2027/</id>
+<title>Black Holes and Quantum Gravity: from bulk to boundary</title>
+<link href="https://conferences.clicvia.com/conference/black-holes-and-quantum-gravity-from-bulk-to-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>8–10 Feb 2027 · Brussels, Belgium · Deadline: see official website · Official: https://sites.google.com/view/bulktoboundary/home</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/zimanyi-27-2027/</id>
 <title>Zimányi 27 2027 — 27th Zimányi School Winter Workshop on Heavy Ion Physics</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/crism-v-cosmic-ray-and-the-interstellar-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>5–9 Jul 2027 · Grenoble, France · Deadline: see official website · Official: https://crism2027.sciencesconf.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cteq-mcgen-2027/</id>
-<title>CTEQ-MCgen-2027 — 2027 CTEQ Summer School &amp; 2027 MCgen CyberTraining Program — CTEQ Summer School on QCD and Electroweak Phenomenology, &amp; MCgen CyberTraining Program</title>
-<link href="https://conferences.clicvia.com/conference/cteq-mcgen-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>20 Jun – 1 Jul 2027 · East Lansing, United States · Deadline: see official website · Official: https://indico.cern.ch/event/1731793/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/nehop-2027-new-horizons-on-primordial-black-hole/</id>
-<title>NEHOP 2027 - New Horizons on Primordial Black Hole Physics</title>
-<link href="https://conferences.clicvia.com/conference/nehop-2027-new-horizons-on-primordial-black-hole/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>14–18 Jun 2027 · Patras, Greece · Deadline: see official website · Official: https://indico.global/event/17503/</summary>
 </entry>
 </feed>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Conference Radar — CAD/CAM &amp; digital manufacturing (CATIA)</title>
+<id>https://conferences.clicvia.com/flux/specialite-cfao.xml</id>
+<link rel="self" href="https://conferences.clicvia.com/flux/specialite-cfao.xml"/>
+<link href="https://conferences.clicvia.com/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<author><name>Conference Radar / Radar des conférences</name></author>
+<rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/cirp-design-2027/</id>
+<title>CIRP Design 2027 — 37th CIRP Design Conference</title>
+<link href="https://conferences.clicvia.com/conference/cirp-design-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>10–12 Mar 2027 · Aix-en-Provence, France · Deadline: see official website · Official: https://cirpdesign2027.fr/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/3dexperience-world-2027/</id>
+<title>3DEXPERIENCE World 2027 — 3DEXPERIENCE World 2027 (Dassault Systèmes : SOLIDWORKS, CATIA, CAO / FAO)</title>
+<link href="https://conferences.clicvia.com/conference/3dexperience-world-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>14–17 Feb 2027 · Nashville, United States · Deadline: see official website · Official: https://3dexperienceworld.com/</summary>
+</entry>
+</feed>

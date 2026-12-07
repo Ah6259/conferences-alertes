@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-ia-apprentissage.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-ia-apprentissage.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -75,7 +75,7 @@
 <title>ECAI 2027 — European Conference on Artificial Intelligence</title>
 <link href="https://conferences.clicvia.com/conference/ecai-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>4–7 Oct 2027 · Athens, Greece · Deadline: 14 Apr 2027 · Official: https://ecai2027.org/</summary>
+<summary>4–7 Oct 2027 · Athens, Greece · Deadline: 26 Apr 2027, 30 Apr 2027 · Official: https://ecai2027.org/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iros-2027/</id>
@@ -274,18 +274,18 @@
 <summary>23–26 Mar 2027 · Tokyo, Japan · Deadline: 12 Dec 2026 · Official: https://cpal.cc/</summary>
 </entry>
 <entry>
+<id>https://conferences.clicvia.com/conference/eacl-2027/</id>
+<title>EACL 2027 — The Annual Conference of the European Chapter of the Association for Computational Linguistics</title>
+<link href="https://conferences.clicvia.com/conference/eacl-2027/"/>
+<updated>2026-10-06T06:00:00Z</updated>
+<summary>10–12 Mar 2027 · Athens, Greece · Deadline: 3 Aug 2026, 11 Oct 2026 · Official: https://2027.eacl.org/</summary>
+</entry>
+<entry>
 <id>https://conferences.clicvia.com/conference/alt-2027/</id>
 <title>ALT 2027 — International Conference on Algorithmic Learning Theory</title>
 <link href="https://conferences.clicvia.com/conference/alt-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>9–12 Mar 2027 · Leiden, Netherlands · Deadline: 12 Oct 2026 · Official: https://algorithmiclearningtheory.org/alt2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/eacl-2027/</id>
-<title>EACL 2027 — The Annual Conference of the European Chapter of the Association for Computational Linguistics</title>
-<link href="https://conferences.clicvia.com/conference/eacl-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>9–14 Mar 2027 · Athens, Greece · Deadline: 3 Aug 2026, 11 Oct 2026 · Official: https://2027.eacl.org/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/aaai-2027/</id>
@@ -309,9 +309,9 @@
 <summary>16–18 Dec 2026 · Osaka, Japan · Deadline: 3 Jul 2026, 5 Jul 2026 · Official: https://accv2026.org/</summary>
 </entry>
 <entry>
-<id>https://conferences.clicvia.com/conference/neurips-2026-2/</id>
+<id>https://conferences.clicvia.com/conference/neurips-2026/</id>
 <title>NeurIPS 2026 — Conference on Neural Information Processing Systems</title>
-<link href="https://conferences.clicvia.com/conference/neurips-2026-2/"/>
+<link href="https://conferences.clicvia.com/conference/neurips-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>8–10 Dec 2026 · Sydney, France · Deadline: 5 May 2026, 6 May 2026, 7 May 2026 · Official: https://neurips.cc/Conferences/2026</summary>
 </entry>

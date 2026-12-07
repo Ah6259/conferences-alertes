@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/vie-sante.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/vie-sante.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-06T06:00:00Z</updated>
+<updated>2026-12-07T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/chase-2027/</id>
+<title>CHASE 2027 — IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies</title>
+<link href="https://conferences.clicvia.com/conference/chase-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>2–5 Aug 2027 · Chapel Hill, United States · Deadline: 31 Jan 2027 · Official: https://conferences.computer.org/chase2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/cogsci-2027/</id>
 <title>CogSci 2027 — Annual Meeting of the Cognitive Science Society</title>

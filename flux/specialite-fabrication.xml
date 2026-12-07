@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Conference Radar — Manufacturing, machining &amp; forming</title>
+<id>https://conferences.clicvia.com/flux/specialite-fabrication.xml</id>
+<link rel="self" href="https://conferences.clicvia.com/flux/specialite-fabrication.xml"/>
+<link href="https://conferences.clicvia.com/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<author><name>Conference Radar / Radar des conférences</name></author>
+<rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/msec-2027/</id>
+<title>MSEC 2027 — ASME International Manufacturing Science and Engineering Conference (MSEC 2027)</title>
+<link href="https://conferences.clicvia.com/conference/msec-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Corvallis, United States · Deadline: 5 Mar 2027 · Official: https://event.asme.org/MSEC</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/namrc-55-2027/</id>
+<title>NAMRC 55 2027 — 55th North American Manufacturing Research Conference (SME)</title>
+<link href="https://conferences.clicvia.com/conference/namrc-55-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Corvallis, United States · Deadline: see official website · Official: https://namrc.sme.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/faim-2027/</id>
+<title>FAIM 2027 — 36th International Conference on Flexible Automation and Intelligent Manufacturing</title>
+<link href="https://conferences.clicvia.com/conference/faim-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>20–24 Jun 2027 · Gdańsk, Poland · Deadline: 1 Feb 2027 · Official: https://faimconference.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cirp-cms-2027/</id>
+<title>CIRP CMS 2027 — 60th CIRP Conference on Manufacturing Systems</title>
+<link href="https://conferences.clicvia.com/conference/cirp-cms-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>12–14 May 2027 · Vienna, Austria · Deadline: see official website · Official: https://cms2027.com/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/esaform-2027/</id>
+<title>ESAFORM 2027 — 30th ESAFORM Conference on Material Forming</title>
+<link href="https://conferences.clicvia.com/conference/esaform-2027/"/>
+<updated>2026-12-07T06:00:00Z</updated>
+<summary>28–30 Apr 2027 · Budapest, Hungary · Deadline: see official website · Official: https://esaform2027.nje.hu/</summary>
+</entry>
+</feed>

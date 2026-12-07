@@ -5076,17 +5076,17 @@
 },
 "2026-12": {
 "chiffres": {
-"afrique": 2,
-"evenements": 62,
+"afrique": 1,
+"evenements": 59,
 "limites": 55,
 "limites_conferences": 44,
 "par_continent": {
-"afrique": 2,
+"afrique": 1,
 "amerique-nord": 9,
 "amerique-sud": 2,
-"asie": 31,
+"asie": 30,
 "europe": 14,
-"oceanie": 4
+"oceanie": 3
 },
 "par_domaine": {
 "comptabilite": 4,
@@ -5094,15 +5094,15 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 22,
+"physique": 19,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 61
+"presentiel": 58
 },
 "par_pays": {
-"AU": 4,
+"AU": 3,
 "BH": 1,
 "CA": 1,
 "CL": 1,
@@ -5125,19 +5125,18 @@
 "PT": 1,
 "SG": 3,
 "SK": 1,
-"TH": 2,
+"TH": 1,
 "TW": 1,
 "US": 8,
-"VN": 1,
-"ZA": 1
+"VN": 1
 },
 "par_specialite": {
 "aaoifi-charia": 1,
-"astro": 8,
+"astro": 7,
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 8,
+"calcul-physique": 6,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5151,9 +5150,9 @@
 "matiere-condensee": 2,
 "medecine": 1,
 "nucleaire": 3,
-"particules": 11,
+"particules": 10,
 "physique-theorique": 2,
-"quantique": 6,
+"quantique": 5,
 "reseaux": 4,
 "robotique": 3,
 "securite": 4,
@@ -5163,10 +5162,9 @@
 },
 "par_type": {
 "atelier": 7,
-"conference": 54,
-"ecole": 1
+"conference": 52
 },
-"pays": 28,
+"pays": 27,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -5492,28 +5490,6 @@
 "ville": "Vancouver"
 },
 {
-"acronyme": "",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-06",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-12",
-"id": "bangkok-school-on-2026",
-"lien": "https://indico.ictp.it/event/11129/",
-"limites": [],
-"mode": "presentiel",
-"pays": "TH",
-"specialites": [
-"astro",
-"particules"
-],
-"titre": "Bangkok School on Cosmology",
-"type": "ecole",
-"ville": "Bangkok"
-},
-{
 "acronyme": "Humanoids",
 "annee": 2026,
 "continent": "amerique-nord",
@@ -5533,49 +5509,6 @@
 "titre": "IEEE-RAS International Conference on Humanoid Robots",
 "type": "conference",
 "ville": "Santa Clara"
-},
-{
-"acronyme": "NeurIPS 2026",
-"annee": 2026,
-"continent": "oceanie",
-"debut": "2026-12-06",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-12",
-"id": "neurips-2026",
-"lien": "https://neurips.cc/",
-"limites": [],
-"mode": "presentiel",
-"pays": "AU",
-"specialites": [
-"calcul-physique"
-],
-"titre": "40th Annual Conference on Neural Information Processing Systems",
-"type": "conference",
-"ville": "Sydney"
-},
-{
-"acronyme": "QTML 2026",
-"annee": 2026,
-"continent": "afrique",
-"debut": "2026-12-06",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-11",
-"id": "qtml-2026",
-"lien": "https://qtml2026.nithecs.ac.za/",
-"limites": [],
-"mode": "presentiel",
-"pays": "ZA",
-"specialites": [
-"quantique",
-"calcul-physique"
-],
-"titre": "Quantum Techniques in Machine Learning — Bridging Quantum Computing and Machine Learning",
-"type": "conference",
-"ville": "Stellenbosch"
 },
 {
 "acronyme": "",
@@ -5801,7 +5734,7 @@
 "ingenierie"
 ],
 "fin": "2026-12-10",
-"id": "neurips-2026-2",
+"id": "neurips-2026",
 "lien": "https://neurips.cc/Conferences/2026",
 "limites": [],
 "mode": "presentiel",
@@ -7700,7 +7633,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-06",
+"derniere_date": "2026-12-07",
 "fini": false,
 "premier_jour": "2026-12-02"
 }
