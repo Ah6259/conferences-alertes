@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-07T06:00:00Z</updated>
+<updated>2026-12-08T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/iwqos-2027/</id>
+<title>IWQoS 2027 — IEEE/ACM International Symposium on Quality of Service</title>
+<link href="https://conferences.clicvia.com/conference/iwqos-2027/"/>
+<updated>2026-12-08T06:00:00Z</updated>
+<summary>7–9 Jun 2027 · Atlanta, United States · Deadline: 25 Jan 2027, 1 Feb 2027 · Official: https://iwqos2027.ieee-iwqos.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/synergies-for-black-hole-binaries-from-2027/</id>
+<title>Synergies for Black-Hole Binaries: from perturbative techniques to strong-field gravity</title>
+<link href="https://conferences.clicvia.com/conference/synergies-for-black-hole-binaries-from-2027/"/>
+<updated>2026-12-08T06:00:00Z</updated>
+<summary>10 May – 18 Jun 2027 · Florence, Italy · Deadline: see official website · Official: https://www.ggi.infn.it/single-workshop.php?id=573</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/nossdav-2027/</id>
+<title>NOSSDAV 2027 — International Workshop on Network and Operating System Support for Digital Audio and Video</title>
+<link href="https://conferences.clicvia.com/conference/nossdav-2027/"/>
+<updated>2026-12-08T06:00:00Z</updated>
+<summary>2 Apr 2027 · Ghent, Belgium · Deadline: 11 Jan 2027 · Official: https://nossdav.org/2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/chitaly-2027/</id>
 <title>CHItaly 2027</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/icifs-2027/"/>
 <updated>2026-11-22T06:00:00Z</updated>
 <summary>6–7 Apr 2027 · Bandar Seri Begawan · Deadline: 30 Nov 2026, 15 Feb 2027 · Official: https://submit.confbay.com/conf/icifs2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/wiefc-2027/</id>
-<title>WIEFC 2027 — 10th World Islamic Economics &amp; Finance Conference (Minhaj University Lahore)</title>
-<link href="https://conferences.clicvia.com/conference/wiefc-2027/"/>
-<updated>2026-11-22T06:00:00Z</updated>
-<summary>23–24 Jan 2027 · Lahore, Pakistan · Deadline: see official website · Official: https://submit.confbay.com/conf/wiefc2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/nthep-2027/</id>
-<title>NTHEP 2027 — New Trends in High-Energy Physics 2027</title>
-<link href="https://conferences.clicvia.com/conference/nthep-2027/"/>
-<updated>2026-11-21T06:00:00Z</updated>
-<summary>13–17 Sep 2027 · Sofia, Bulgaria · Deadline: see official website · Official: https://indico.cern.ch/event/1734082</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ccpqt-2027/</id>
-<title>CCPQT 2027 — 6th International Conference on Computing, Communication, Perception and Quantum Technology</title>
-<link href="https://conferences.clicvia.com/conference/ccpqt-2027/"/>
-<updated>2026-11-20T06:00:00Z</updated>
-<summary>20–22 Aug 2027 · Beijing, China · Deadline: see official website · Official: https://www.ccpqt.org/</summary>
 </entry>
 </feed>

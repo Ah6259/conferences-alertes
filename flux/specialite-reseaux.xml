@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-reseaux.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-reseaux.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-07T06:00:00Z</updated>
+<updated>2026-12-08T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/iwqos-2027/</id>
+<title>IWQoS 2027 — IEEE/ACM International Symposium on Quality of Service</title>
+<link href="https://conferences.clicvia.com/conference/iwqos-2027/"/>
+<updated>2026-12-08T06:00:00Z</updated>
+<summary>7–9 Jun 2027 · Atlanta, United States · Deadline: 25 Jan 2027, 1 Feb 2027 · Official: https://iwqos2027.ieee-iwqos.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/nossdav-2027/</id>
+<title>NOSSDAV 2027 — International Workshop on Network and Operating System Support for Digital Audio and Video</title>
+<link href="https://conferences.clicvia.com/conference/nossdav-2027/"/>
+<updated>2026-12-08T06:00:00Z</updated>
+<summary>2 Apr 2027 · Ghent, Belgium · Deadline: 11 Jan 2027 · Official: https://nossdav.org/2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/networking-2027/</id>
 <title>Networking 2027 — IFIP International Conference on Networking</title>

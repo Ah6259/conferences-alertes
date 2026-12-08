@@ -5077,16 +5077,16 @@
 "2026-12": {
 "chiffres": {
 "afrique": 1,
-"evenements": 59,
+"evenements": 57,
 "limites": 55,
 "limites_conferences": 44,
 "par_continent": {
 "afrique": 1,
 "amerique-nord": 9,
-"amerique-sud": 2,
+"amerique-sud": 1,
 "asie": 30,
 "europe": 14,
-"oceanie": 3
+"oceanie": 2
 },
 "par_domaine": {
 "comptabilite": 4,
@@ -5094,15 +5094,15 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 19,
+"physique": 17,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 58
+"presentiel": 56
 },
 "par_pays": {
-"AU": 3,
+"AU": 2,
 "BH": 1,
 "CA": 1,
 "CL": 1,
@@ -5118,7 +5118,6 @@
 "IT": 2,
 "JP": 4,
 "KR": 1,
-"MX": 1,
 "MY": 2,
 "NL": 1,
 "PL": 1,
@@ -5132,11 +5131,11 @@
 },
 "par_specialite": {
 "aaoifi-charia": 1,
-"astro": 7,
+"astro": 6,
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 6,
+"calcul-physique": 5,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5146,11 +5145,11 @@
 "ia-apprentissage": 3,
 "ihm": 1,
 "info-interdisciplinaire": 4,
-"instrumentation": 2,
+"instrumentation": 1,
 "matiere-condensee": 2,
 "medecine": 1,
-"nucleaire": 3,
-"particules": 10,
+"nucleaire": 2,
+"particules": 9,
 "physique-theorique": 2,
 "quantique": 5,
 "reseaux": 4,
@@ -5161,10 +5160,10 @@
 "vision": 1
 },
 "par_type": {
-"atelier": 7,
-"conference": 52
+"atelier": 6,
+"conference": 51
 },
-"pays": 27,
+"pays": 26,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -5511,29 +5510,6 @@
 "ville": "Santa Clara"
 },
 {
-"acronyme": "",
-"annee": 2026,
-"continent": "oceanie",
-"debut": "2026-12-07",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-11",
-"id": "26th-australian-institute-of-physics-aip-2026",
-"lien": "https://www.aip.org.au/CONGRESS",
-"limites": [],
-"mode": "presentiel",
-"pays": "AU",
-"specialites": [
-"instrumentation",
-"astro",
-"calcul-physique"
-],
-"titre": "26th Australian Institute of Physics (AIP) Congress",
-"type": "conference",
-"ville": "Sydney"
-},
-{
 "acronyme": "ACSAC",
 "annee": 2026,
 "continent": "amerique-nord",
@@ -5658,28 +5634,6 @@
 "titre": "International Symposium on Algorithms and Computation",
 "type": "conference",
 "ville": "Hangzhou"
-},
-{
-"acronyme": "UPC 2026",
-"annee": 2026,
-"continent": "amerique-sud",
-"debut": "2026-12-07",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-12",
-"id": "upc-2026",
-"lien": "https://indico.cern.ch/event/1648300/",
-"limites": [],
-"mode": "presentiel",
-"pays": "MX",
-"specialites": [
-"particules",
-"nucleaire"
-],
-"titre": "3rd International Workshop on the physics of Ultra Peripheral Collisions (UPC 2026)",
-"type": "atelier",
-"ville": "Playa del Carmen"
 },
 {
 "acronyme": "FPT",
@@ -7633,7 +7587,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-07",
+"derniere_date": "2026-12-08",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

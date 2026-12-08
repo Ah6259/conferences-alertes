@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-nucleaire.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-nucleaire.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-07T06:00:00Z</updated>
+<updated>2026-12-08T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -188,12 +188,5 @@
 <link href="https://conferences.clicvia.com/conference/4th-hot-qcd-matter-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>13–15 Dec 2026 · IISER Tirupati, India · Deadline: see official website · Official: https://indico.global/event/18540/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/upc-2026/</id>
-<title>UPC 2026 — 3rd International Workshop on the physics of Ultra Peripheral Collisions (UPC 2026)</title>
-<link href="https://conferences.clicvia.com/conference/upc-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>7–12 Dec 2026 · Playa del Carmen, Mexico · Deadline: see official website · Official: https://indico.cern.ch/event/1648300/</summary>
 </entry>
 </feed>
