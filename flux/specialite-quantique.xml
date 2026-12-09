@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-quantique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-quantique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-08T06:00:00Z</updated>
+<updated>2026-12-09T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/diquac-2027/</id>
+<title>DiQuaC 2027 — Dissipative Quantum Chaos 2027</title>
+<link href="https://conferences.clicvia.com/conference/diquac-2027/"/>
+<updated>2026-12-09T06:00:00Z</updated>
+<summary>7–9 Sep 2027 · Trento, Italy · Deadline: see official website · Official: https://sites.google.com/unitn.it/diquac2027/home</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ltd-2027/</id>
 <title>LTD 2027 — 22nd International Conference on Low Temperature Detectors (LTD2027)</title>
@@ -99,13 +106,6 @@
 <summary>3–7 May 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/478/</summary>
 </entry>
 <entry>
-<id>https://conferences.clicvia.com/conference/quposium2026/</id>
-<title>QUPosium2026 — QUPosium2026 — Diverse Sensing. New Eyes. New Physics</title>
-<link href="https://conferences.clicvia.com/conference/quposium2026/"/>
-<updated>2026-10-15T06:00:00Z</updated>
-<summary>8–10 Dec 2026 · Tsukuba, Japan · Deadline: see official website · Official: https://conference-indico.kek.jp/event/380/</summary>
-</entry>
-<entry>
 <id>https://conferences.clicvia.com/conference/icagac2027/</id>
 <title>ICAGAC2027 — 2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
 <link href="https://conferences.clicvia.com/conference/icagac2027/"/>
@@ -167,12 +167,5 @@
 <link href="https://conferences.clicvia.com/conference/nqcomp-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>9–11 Dec 2026 · Bengaluru, India · Deadline: see official website · Official: https://conference.manipal.edu/nqcomp2026/index.html</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/q2b-2026/</id>
-<title>Q2B Chicago</title>
-<link href="https://conferences.clicvia.com/conference/q2b-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>8–10 Dec 2026 · Chicago, United States · Deadline: see official website · Official: https://q2b.qcware.com</summary>
 </entry>
 </feed>

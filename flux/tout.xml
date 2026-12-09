@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-08T06:00:00Z</updated>
+<updated>2026-12-09T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/diquac-2027/</id>
+<title>DiQuaC 2027 — Dissipative Quantum Chaos 2027</title>
+<link href="https://conferences.clicvia.com/conference/diquac-2027/"/>
+<updated>2026-12-09T06:00:00Z</updated>
+<summary>7–9 Sep 2027 · Trento, Italy · Deadline: see official website · Official: https://sites.google.com/unitn.it/diquac2027/home</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sidm-donostia-2027/</id>
+<title>SIDM Donostia 2027 — SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs</title>
+<link href="https://conferences.clicvia.com/conference/sidm-donostia-2027/"/>
+<updated>2026-12-09T06:00:00Z</updated>
+<summary>7–18 Jun 2027 · San Sebastián, Spain · Deadline: see official website · Official: https://sidm-donostia-2027.dipc.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/spring-school-on-superstring-theory-and-related-2027/</id>
+<title>Spring School on Superstring Theory and Related Topics</title>
+<link href="https://conferences.clicvia.com/conference/spring-school-on-superstring-theory-and-related-2027/"/>
+<updated>2026-12-09T06:00:00Z</updated>
+<summary>5–9 Apr 2027 · Trieste, Italy · Deadline: see official website · Official: https://indico.ictp.it/event/11419</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iwqos-2027/</id>
 <title>IWQoS 2027 — IEEE/ACM International Symposium on Quality of Service</title>
@@ -358,13 +379,6 @@
 <summary>1–12 Feb 2027 · Genf, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1683986/</summary>
 </entry>
 <entry>
-<id>https://conferences.clicvia.com/conference/petra-colloquium-celebrating-petra-the-positron-2026/</id>
-<title>PETRA Colloquium — Celebrating PETRA - The “Positron-Elektron-Tandem-Ring-Anlage”</title>
-<link href="https://conferences.clicvia.com/conference/petra-colloquium-celebrating-petra-the-positron-2026/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>8 Dec 2026 · Hamburg, Germany · Deadline: see official website · Official: https://indico.desy.de/event/54481/</summary>
-</entry>
-<entry>
 <id>https://conferences.clicvia.com/conference/satml-2027/</id>
 <title>SATML 2027 — IEEE Conference on Secure and Trustworthy Machine Learning</title>
 <link href="https://conferences.clicvia.com/conference/satml-2027/"/>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/kazanforum-2027/"/>
 <updated>2026-11-22T06:00:00Z</updated>
 <summary>4–6 May 2027 · Kazan, Russia · Deadline: see official website · Official: https://kazanforum.ru/en</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ifn-me-2027/</id>
-<title>IFN ME 2027 — IFN Middle East Forum 2027</title>
-<link href="https://conferences.clicvia.com/conference/ifn-me-2027/"/>
-<updated>2026-11-22T06:00:00Z</updated>
-<summary>19 Apr 2027 · Dubai, United Arab Emirates · Deadline: see official website · Official: https://redmoneyevents.com/event/ifnme2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icifs-2027/</id>
-<title>ICIFS 2027 — 2nd International Conference on Islamic Finance &amp; Sustainability (Universiti Brunei Darussalam)</title>
-<link href="https://conferences.clicvia.com/conference/icifs-2027/"/>
-<updated>2026-11-22T06:00:00Z</updated>
-<summary>6–7 Apr 2027 · Bandar Seri Begawan · Deadline: 30 Nov 2026, 15 Feb 2027 · Official: https://submit.confbay.com/conf/icifs2027</summary>
 </entry>
 </feed>

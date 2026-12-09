@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-08 16:40",
- "derniere_lecture_reussie": "2026-12-08 16:40",
+ "mis_a_jour": "2026-12-09 19:04",
+ "derniere_lecture_reussie": "2026-12-09 19:04",
  "dernier_passage": {
-  "date": "2026-12-08 16:40",
+  "date": "2026-12-09 19:04",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 255,
    "brutes": 2395,
-   "derniere_reussite": "2026-12-08 16:34",
+   "derniere_reussite": "2026-12-09 18:58",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-08 16:34",
+   "derniere_reussite": "2026-12-09 18:58",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-08 16:34",
+   "derniere_reussite": "2026-12-09 18:58",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-08 16:34",
+   "derniere_reussite": "2026-12-09 18:58",
    "raison": "",
    "depuis": ""
   },
@@ -57,15 +57,15 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 37,
-   "derniere_reussite": "2026-12-08 16:40",
+   "derniere_reussite": "2026-12-09 19:04",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
    "nombre": 149,
-   "brutes": 173,
-   "derniere_reussite": "2026-12-08 16:40",
+   "brutes": 172,
+   "derniere_reussite": "2026-12-09 19:04",
    "raison": "",
    "depuis": ""
   },
@@ -73,7 +73,7 @@
    "etat": "ok",
    "nombre": 48,
    "brutes": 71,
-   "derniere_reussite": "2026-12-08 16:40",
+   "derniere_reussite": "2026-12-09 19:04",
    "raison": "",
    "depuis": ""
   }
@@ -585,108 +585,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "petra-colloquium-celebrating-petra-the-positron-2026",
-   "acronyme": "",
-   "titre": "PETRA Colloquium — Celebrating PETRA - The “Positron-Elektron-Tandem-Ring-Anlage”",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-08",
-   "ville": "Hamburg",
-   "pays": "DE",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "instrumentation"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.desy.de/event/54481/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3234066",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-11-26"
-  },
-  {
-   "id": "q2b-2026",
-   "acronyme": "",
-   "titre": "Q2B Chicago",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-10",
-   "ville": "Chicago",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "quantique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://q2b.qcware.com",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3127485",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "quposium2026",
-   "acronyme": "QUPosium2026",
-   "titre": "QUPosium2026 — Diverse Sensing. New Eyes. New Physics",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-10",
-   "ville": "Tsukuba",
-   "pays": "JP",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "astro",
-    "quantique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://conference-indico.kek.jp/event/380/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3214923",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-15"
   },
   {
    "id": "nqcomp-2026",
@@ -6502,6 +6400,41 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "spring-school-on-superstring-theory-and-related-2027",
+   "acronyme": "",
+   "titre": "Spring School on Superstring Theory and Related Topics",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-04-05",
+   "fin": "2027-04-09",
+   "ville": "Trieste",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "physique-theorique",
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.ictp.it/event/11419",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3240015",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-09"
+  },
+  {
    "id": "string-field-theory-and-related-2027",
    "acronyme": "",
    "titre": "String Field Theory and related aspects",
@@ -10247,10 +10180,10 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "2026-12-08",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-01",
@@ -10295,8 +10228,8 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "2026-12-08",
-   "type_limite": "resume",
+   "date_limite": "2026-12-15",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -11879,6 +11812,40 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-23"
+  },
+  {
+   "id": "sidm-donostia-2027",
+   "acronyme": "SIDM Donostia 2027",
+   "titre": "SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-07",
+   "fin": "2027-06-18",
+   "ville": "San Sebastián",
+   "pays": "ES",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://sidm-donostia-2027.dipc.org/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3215810",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-09"
   },
   {
    "id": "sigmetrics-2027",
@@ -14741,10 +14708,10 @@
    "specialites": [
     "genie-logiciel"
    ],
-   "date_limite": "2026-12-08",
-   "type_limite": "article",
-   "heure_limite": "22:59",
-   "fuseau_limite": "UTC",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-01",
@@ -18003,6 +17970,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-12-07"
+  },
+  {
+   "id": "diquac-2027",
+   "acronyme": "DiQuaC 2027",
+   "titre": "Dissipative Quantum Chaos 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-07",
+   "fin": "2027-09-09",
+   "ville": "Trento",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "quantique",
+    "matiere-condensee",
+    "physique-generale"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://sites.google.com/unitn.it/diquac2027/home",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3240004",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-09"
   },
   {
    "id": "icsme-2027",
