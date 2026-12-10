@@ -57,6 +57,9 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 ## Robustesse
 - Source en panne (injoignable, vide, format changé, < 30 % d'habitude) : ses anciennes conférences gardées 30 jours max,
   `statut_source` panne -> issue « Sources des conférences en panne depuis le … » (ouverte / complétée / refermée par maj.yml).
+  Panne de plus de 2 jours -> robot maj ROUGE (§ 51, montré « source » au tableau de bord + ligne au carnet « defauts a reparer.json »).
+  Source lisible dont toutes les conférences sont TERMINÉES = pas une panne (`toutes_terminees`, CONF.BIO 10/12/2026 : Bioinformatics
+  Conferences, pas mise à jour depuis le 30/01/2026) ; vraie page copiée dans `tools/exemples-sources/` et testée (format changé vu tout de suite).
 - Collecte totale < 50 % de la précédente : **publication refusée** (ancien fichier gardé).
 - Construction : JSON illisible ou chute > 50 % -> `donnees/conferences.sauvegarde.json` ; rien -> site existant gardé.
 - Bandeau daté si la dernière lecture réussie a ≥ 2 jours (calcul refait avec la date du visiteur).

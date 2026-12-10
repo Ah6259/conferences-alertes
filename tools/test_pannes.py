@@ -188,6 +188,29 @@ try:
     code, out = silence(R.collecter, sortie, plus(JOUR, 2), lire=faux_lire(dict(normal, hci=[{"titre": "x"}, {"rien": 1}])))
     d = json.load(open(sortie, encoding="utf-8"))
     check("format changé (fiches illisibles) : panne, anciennes gardées", d["sources"]["hci"]["etat"] == "panne" and "format changé" in d["sources"]["hci"]["raison"])
+    # CONF.BIO (10/12/2026) : « Bioinformatics Conferences » notée « format changé » du 06 au 10/12 alors que ses 24 fiches se lisaient
+    # bien : toutes étaient TERMINÉES (liste pas mise à jour depuis le 30/01/2026). Vraie page copiée dans tools/exemples-sources/bio.
+    ex = S.lire_bio(os.path.join(ICI, "exemples-sources", "bio"))
+    check(f"Bioinformatics Conferences, vraie page du 10/12/2026 : {len(ex)} fiches lues, toutes avec titre, lien et date de début "
+          "(si le format de la source change, ce test le voit)",
+          len(ex) >= 20 and all(f.get("titre") and str(f.get("lien")).startswith("http") and len(f.get("debut") or "") == 10 for f in ex))
+    a_venir_juin = [c for c in (R.normaliser(f, "2026-06-01") for f in ex) if c]
+    check(f"Bioinformatics Conferences, vraie page : {len(a_venir_juin)} conférences à venir au 01/06/2026, aucune au 10/12/2026, "
+          "et ce n'est PAS un format changé", len(a_venir_juin) >= 8 and R.toutes_terminees(ex, "2026-12-10")
+          and not [c for c in (R.normaliser(f, "2026-12-10") for f in ex) if c])
+    check("fiches illisibles (sans date) : jamais prises pour « toutes terminées »",
+          not R.toutes_terminees([{"titre": "x"}, {"rien": 1}], JOUR) and not R.toutes_terminees([], JOUR))
+    s_bio = os.path.join(tmp, "bio-terminees", "c.json")
+    os.makedirs(os.path.dirname(s_bio))
+    shutil.copyfile(sortie, s_bio)
+    _d = json.load(open(s_bio, encoding="utf-8"))
+    _d["sources"]["bio"]["nombre"] = 1                  # comme le 05/12/2026 : une seule conférence encore à venir la veille
+    json.dump(_d, open(s_bio, "w", encoding="utf-8"))
+    finies = [brute(f"B{k}", debut=plus("2026-01-10", k), fin=plus("2026-01-12", k), source="bio") for k in range(10)]
+    code, out = silence(R.collecter, s_bio, plus(JOUR, 2), lire=faux_lire(dict(normal, bio=finies)))
+    d_bio = json.load(open(s_bio, encoding="utf-8"))["sources"]["bio"]
+    check("source lisible dont toutes les conférences sont terminées : source ok (pas de panne ni d'alarme sans fin), 0 à venir, remarque",
+          d_bio["etat"] == "ok" and d_bio["nombre"] == 0 and "terminées" in d_bio.get("remarque", ""))
     # chute d'une source
     code, out = silence(R.collecter, sortie, plus(JOUR, 2), lire=faux_lire(dict(normal, ccfddl=jeu(5))))
     d = json.load(open(sortie, encoding="utf-8"))

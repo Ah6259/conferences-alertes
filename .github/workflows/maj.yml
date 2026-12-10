@@ -1,7 +1,7 @@
 # Mise à jour quotidienne : collecte des conférences (listes ouvertes MIT + INSPIRE-HEP) -> construction du site -> tests
 # -> alertes Telegram par domaine (si les secrets existent) -> commit (GitHub Pages republie tout seul).
 # En cas de panne d'une source : anciennes conférences gardées, issue GitHub « Sources des conférences en panne depuis le … »
-# ouverte (ou complétée), puis refermée automatiquement quand tout remarche.
+# ouverte (ou complétée), puis refermée automatiquement quand tout remarche ; robot ROUGE si la panne dure depuis plus de 2 jours (§ 51).
 name: maj-conferences
 on:
   schedule:
@@ -78,7 +78,7 @@ jobs:
           CODE_LECTURE: ${{ steps.lecture.outputs.code }}
         run: |
           python - <<'PY' > alerte.env
-          import json, os, shlex
+          import datetime as dt, json, os, shlex
           e = json.load(open("donnees/etat-source.json", encoding="utf-8"))
           panne = e["source_en_panne"]
           raison = e.get("raison") or ""
@@ -90,6 +90,7 @@ jobs:
           print("DEPUIS=" + q(f"{d[8:10]}/{d[5:7]}/{d[0:4]}" if d else "?"))
           print("RAISON=" + q(raison))
           print("DERNIERE=" + q(e.get("derniere_lecture_reussie") or "?"))
+          print(f"JOURS={(dt.date.today() - dt.date.fromisoformat(d)).days if panne and len(d) == 10 else 0}")
           PY
           cat alerte.env
           set -a; . ./alerte.env; set +a
@@ -111,4 +112,10 @@ jobs:
             fi
           elif [ -n "$NUM" ]; then
             gh issue close "$NUM" --comment "Toutes les sources remarchent : lecture réussie le $DERNIERE. Fermeture automatique."
+          fi
+          # CONF.BIO (10/12/2026, règle § 51) : une panne de plus de 2 jours met le robot au ROUGE (le site est déjà publié plus haut),
+          # pour que le tableau de bord la montre (état « source ») ; avant, le robot restait vert et seule l'issue la signalait.
+          if [ "$PANNE" = "1" ] && [ "$JOURS" -gt 2 ]; then
+            echo "::error::ÉCHEC source en panne depuis plus de 2 jours (depuis le $DEPUIS) : $RAISON"
+            exit 1
           fi

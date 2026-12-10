@@ -308,6 +308,21 @@ def lire_source(ident, cache, dossier_tmp):
     return S.LECTEURS[ident](chemin)
 
 
+def toutes_terminees(brutes, jour):
+    """CONF.BIO (10/12/2026) : vrai si la source se lit bien (au moins la moitié des fiches ont un titre et une date de début valide)
+    mais que toutes ses conférences sont TERMINÉES. Ce n'est pas un format changé : la liste n'a juste pas encore été mise à jour
+    (hlnicholls/bioinformatics-conferences, dernière modification le 30/01/2026, dernière conférence finie le 05/12/2026 :
+    « format changé » à tort, en panne du 06 au 10/12/2026)."""
+    lisibles = []
+    for f in brutes:
+        if not isinstance(f, dict):
+            continue
+        d1, d2 = str(f.get("debut") or ""), str(f.get("fin") or "")
+        if (f.get("titre") or f.get("acronyme")) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d1):
+            lisibles.append(d2 if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d2) and d2 >= d1 else d1)
+    return bool(lisibles) and 2 * len(lisibles) >= len(brutes) and all(fin < jour for fin in lisibles)
+
+
 def lire_avec_reprise(essai, ident, debut):
     """Une lecture suspecte (exception levée par essai()) est refaite : 2 min puis 4 min d'écart, tant que la collecte entière
     tient dans REPRISE_BUDGET. La première lecture correcte est gardée ; si tous les essais échouent, la dernière erreur remonte
@@ -342,7 +357,7 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
                 propres = [c for c in (normaliser(f, jour) for f in brutes if isinstance(f, dict)) if c]
                 if not brutes:
                     raise ValueError("réponse vide")
-                if not propres:
+                if not propres and not toutes_terminees(brutes, jour):
                     raise ValueError("format changé : aucune conférence lisible")
                 if len(brutes) < MINIMUM_BRUTES.get(ident, 0):
                     raise ValueError(f"presque rien lu : {len(brutes)} fiches (au moins {MINIMUM_BRUTES[ident]} attendues)")
@@ -353,6 +368,10 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
                 brutes, propres = lire_avec_reprise(essai, ident, debut)
                 etats[ident] = {"etat": "ok", "nombre": len(propres), "brutes": len(brutes),
                                 "derniere_reussite": maintenant(), "raison": "", "depuis": ""}
+                if not propres:
+                    etats[ident]["remarque"] = (f"aucune conférence à venir : ses {len(brutes)} fiches se lisent bien mais sont toutes "
+                                                "terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne")
+                    print(f"  {ident} : {etats[ident]['remarque']}")
                 toutes += propres
                 print(f"  {ident} : {len(propres)} conférences à venir (sur {len(brutes)} fiches)")
             except Exception as e:   # noqa: BLE001  (toute panne d'une source est rattrapée)
