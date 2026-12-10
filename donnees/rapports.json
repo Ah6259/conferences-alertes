@@ -5077,14 +5077,14 @@
 "2026-12": {
 "chiffres": {
 "afrique": 1,
-"evenements": 55,
+"evenements": 53,
 "limites": 55,
 "limites_conferences": 44,
 "par_continent": {
 "afrique": 1,
 "amerique-nord": 8,
 "amerique-sud": 1,
-"asie": 29,
+"asie": 27,
 "europe": 14,
 "oceanie": 2
 },
@@ -5094,12 +5094,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 15,
+"physique": 13,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 54
+"presentiel": 52
 },
 "par_pays": {
 "AU": 2,
@@ -5114,10 +5114,9 @@
 "GB": 1,
 "HK": 1,
 "ID": 1,
-"IN": 4,
+"IN": 3,
 "IT": 2,
 "JP": 3,
-"KR": 1,
 "MY": 2,
 "NL": 1,
 "PL": 1,
@@ -5135,7 +5134,7 @@
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 5,
+"calcul-physique": 4,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5149,9 +5148,9 @@
 "matiere-condensee": 2,
 "medecine": 1,
 "nucleaire": 2,
-"particules": 8,
-"physique-theorique": 2,
-"quantique": 3,
+"particules": 7,
+"physique-theorique": 1,
+"quantique": 2,
 "reseaux": 4,
 "robotique": 3,
 "securite": 4,
@@ -5161,9 +5160,9 @@
 },
 "par_type": {
 "atelier": 6,
-"conference": 49
+"conference": 47
 },
-"pays": 26,
+"pays": 25,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -5724,27 +5723,6 @@
 "ville": "Hamburg"
 },
 {
-"acronyme": "NQComp-2026",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-09",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-11",
-"id": "nqcomp-2026",
-"lien": "https://conference.manipal.edu/nqcomp2026/index.html",
-"limites": [],
-"mode": "presentiel",
-"pays": "IN",
-"specialites": [
-"quantique"
-],
-"titre": "2ndInternational Conference on Next-Gen Quantum and Advanced Computing: Algorithms, Security, and Beyond",
-"type": "conference",
-"ville": "Bengaluru"
-},
-{
 "acronyme": "RTSS",
 "annee": 2026,
 "continent": "asie",
@@ -5764,29 +5742,6 @@
 "titre": "The IEEE Real-Time Systems Symposium",
 "type": "conference",
 "ville": "Yokohama"
-},
-{
-"acronyme": "",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-09",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-11",
-"id": "string-data-2026",
-"lien": "https://rakkyeongseong.github.io/stringdata2026/",
-"limites": [],
-"mode": "presentiel",
-"pays": "KR",
-"specialites": [
-"particules",
-"physique-theorique",
-"calcul-physique"
-],
-"titre": "String Data 2026",
-"type": "conference",
-"ville": "Ulsan"
 },
 {
 "acronyme": "AFBC 2026",

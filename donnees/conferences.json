@@ -1,23 +1,23 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-09 19:04",
- "derniere_lecture_reussie": "2026-12-09 19:04",
+ "mis_a_jour": "2026-12-10 20:47",
+ "derniere_lecture_reussie": "2026-12-10 20:47",
  "dernier_passage": {
-  "date": "2026-12-09 19:04",
+  "date": "2026-12-10 20:47",
   "reussi": true
  },
  "statut_source": {
-  "etat": "panne",
-  "raison": "source(s) en panne : Bioinformatics Conferences (format changé : aucune conférence lisible)",
-  "depuis": "2026-12-06"
+  "etat": "ok",
+  "raison": "",
+  "depuis": ""
  },
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 255,
+   "nombre": 254,
    "brutes": 2395,
-   "derniere_reussite": "2026-12-09 18:58",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-09 18:58",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-09 18:58",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
@@ -41,86 +41,46 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-09 18:58",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
   "bio": {
-   "etat": "panne",
-   "nombre": 1,
-   "brutes": 0,
-   "derniere_reussite": "2026-12-05 14:26",
-   "raison": "format changé : aucune conférence lisible",
-   "depuis": "2026-12-06"
+   "etat": "ok",
+   "nombre": 0,
+   "brutes": 24,
+   "derniere_reussite": "2026-12-10 20:47",
+   "raison": "",
+   "depuis": "",
+   "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
   },
   "robo": {
    "etat": "ok",
-   "nombre": 18,
+   "nombre": 17,
    "brutes": 37,
-   "derniere_reussite": "2026-12-09 19:04",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 149,
-   "brutes": 172,
-   "derniere_reussite": "2026-12-09 19:04",
+   "nombre": 148,
+   "brutes": 171,
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 48,
+   "nombre": 47,
    "brutes": 71,
-   "derniere_reussite": "2026-12-09 19:04",
+   "derniere_reussite": "2026-12-10 20:47",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 480,
+ "nombre": 476,
  "conferences": [
-  {
-   "id": "humanoids-2026",
-   "acronyme": "Humanoids",
-   "titre": "IEEE-RAS International Conference on Humanoid Robots",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-06",
-   "fin": "2026-12-09",
-   "ville": "Santa Clara",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "ingenierie"
-   ],
-   "specialites": [
-    "robotique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-24",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "59:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://2026.ieee-humanoids.org/",
-   "rang": "",
-   "sources": [
-    "robo"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "acsac-2026",
    "acronyme": "ACSAC",
@@ -355,47 +315,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "isaac-2026",
-   "acronyme": "ISAAC",
-   "titre": "International Symposium on Algorithms and Computation",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-07",
-   "fin": "2026-12-09",
-   "ville": "Hangzhou",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "theorie"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-06-29",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.algo-door.com/isaac2026/index.html",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "fpt-2026",
    "acronyme": "FPT",
    "titre": "International Conference on Field Programmable Technology",
@@ -448,48 +367,6 @@
    "identifiant_source": "",
    "verifie_le": "",
    "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "icsibf-2026",
-   "acronyme": "ICSIBF 2026",
-   "titre": "6th International Conference on Sustainable Islamic Business and Finance (University of Bahrain, with AAOIFI)",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-09",
-   "ville": "Sakhir",
-   "pays": "BH",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "finance-islamique"
-   ],
-   "specialites": [
-    "economie-islamique",
-    "aaoifi-charia"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-10",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://icsibf.uob.edu.bh/",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://icsibf.uob.edu.bh/",
    "ajoute_le": "2026-10-06"
   },
   {
@@ -587,39 +464,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "nqcomp-2026",
-   "acronyme": "NQComp-2026",
-   "titre": "2ndInternational Conference on Next-Gen Quantum and Advanced Computing: Algorithms, Security, and Beyond",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-09",
-   "fin": "2026-12-11",
-   "ville": "Bengaluru",
-   "pays": "IN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "quantique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://conference.manipal.edu/nqcomp2026/index.html",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3153098",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "rtss-2026",
    "acronyme": "RTSS",
    "titre": "The IEEE Real-Time Systems Symposium",
@@ -663,41 +507,6 @@
     "ccfddl"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "string-data-2026",
-   "acronyme": "",
-   "titre": "String Data 2026",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-09",
-   "fin": "2026-12-11",
-   "ville": "Ulsan",
-   "pays": "KR",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "physique-theorique",
-    "calcul-physique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://rakkyeongseong.github.io/stringdata2026/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3182713",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -17647,6 +17456,41 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "lepton-photon-2027",
+   "acronyme": "Lepton Photon 2027",
+   "titre": "XXXIII International Symposium on Lepton Photon Interactions at High Energies",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-29",
+   "fin": "2027-09-03",
+   "ville": "Shanghai",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "instrumentation",
+    "particules",
+    "nucleaire"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/event/1756235",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3240114",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-10"
+  },
+  {
    "id": "ecml-pkdd-2027",
    "acronyme": "ECML-PKDD",
    "titre": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
@@ -18208,13 +18052,13 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2027-04-10",
+   "date_limite": "2027-04-09",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2027-04-10",
+     "date": "2027-04-09",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
