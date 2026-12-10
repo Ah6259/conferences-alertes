@@ -2,7 +2,7 @@
  "_version": 2,
  "a-propos/index.html": {
   "empreinte": "a751865ec719ce9c",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "abonnement/conditions/index.html": {
   "empreinte": "4e95c675203109fd",
@@ -42,15 +42,15 @@
  },
  "domaine/comptabilite/index.html": {
   "empreinte": "cff4ec4ef17b7d7d",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "domaine/finance-islamique/index.html": {
   "empreinte": "d231810e2503ebbe",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "domaine/finance/index.html": {
   "empreinte": "fd61482e260d8133",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "domaine/informatique/index.html": {
   "empreinte": "ebe751554a55b385",
@@ -58,7 +58,7 @@
  },
  "domaine/ingenierie/index.html": {
   "empreinte": "35c1138c800009cb",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "domaine/physique/index.html": {
   "empreinte": "85717242a6a7c234",
@@ -66,7 +66,7 @@
  },
  "domaine/vie-sante/index.html": {
   "empreinte": "72d4be207def2b79",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "flux/index.html": {
   "empreinte": "2f3cc2cbeadb4b50",
@@ -273,12 +273,12 @@
   "date": "2026-12-06"
  },
  "rapports/2026-12/index.html": {
-  "empreinte": "b2b57fccf02a5b9c",
+  "empreinte": "2d94c8981aa95b43",
   "date": "2026-12-09"
  },
  "rapports/index.html": {
-  "empreinte": "29134420c50b2090",
-  "date": "2026-12-09"
+  "empreinte": "e00f31ed00dc6288",
+  "date": "2026-12-10"
  },
  "specialite/aaoifi-charia/index.html": {
   "empreinte": "1f4f173019f48a98",
@@ -294,7 +294,7 @@
  },
  "specialite/banque-islamique/index.html": {
   "empreinte": "5f2e59e255588fac",
-  "date": "2026-12-02"
+  "date": "2026-12-09"
  },
  "specialite/banque/index.html": {
   "empreinte": "f99ecfb75616927f",
@@ -310,7 +310,7 @@
  },
  "specialite/cfao/index.html": {
   "empreinte": "ac6736e876bdfc2c",
-  "date": "2026-12-07"
+  "date": "2026-12-09"
  },
  "specialite/compta-financiere/index.html": {
   "empreinte": "a94127b412e7b21d",
@@ -326,15 +326,15 @@
  },
  "specialite/donnees/index.html": {
   "empreinte": "a009636035b6b727",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/economie-islamique/index.html": {
   "empreinte": "0bbfb37fe823a697",
-  "date": "2026-12-02"
+  "date": "2026-12-09"
  },
  "specialite/fabrication/index.html": {
   "empreinte": "b332a50784d12d0e",
-  "date": "2026-12-07"
+  "date": "2026-12-09"
  },
  "specialite/finance-entreprise/index.html": {
   "empreinte": "e6271761cda8c120",
@@ -354,7 +354,7 @@
  },
  "specialite/genie-mecanique/index.html": {
   "empreinte": "fb89a6a40d7b8b57",
-  "date": "2026-12-07"
+  "date": "2026-12-09"
  },
  "specialite/gouvernance/index.html": {
   "empreinte": "72dceda38966464a",
@@ -362,7 +362,7 @@
  },
  "specialite/graphisme/index.html": {
   "empreinte": "2e356462e24612bf",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/ia-apprentissage/index.html": {
   "empreinte": "6e8524ca87b9d0b9",
@@ -370,7 +370,7 @@
  },
  "specialite/ihm/index.html": {
   "empreinte": "96ad6458b4d2b52e",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/info-interdisciplinaire/index.html": {
   "empreinte": "bd9259b31c82c501",
@@ -382,7 +382,7 @@
  },
  "specialite/langage/index.html": {
   "empreinte": "36ec2e422ec1b7f4",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/marches/index.html": {
   "empreinte": "84cc430669221b13",
@@ -422,11 +422,11 @@
  },
  "specialite/reseaux/index.html": {
   "empreinte": "1d97d1bb79f8fec8",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/robotique/index.html": {
   "empreinte": "3c15093aed225bb6",
-  "date": "2026-12-07"
+  "date": "2026-12-09"
  },
  "specialite/securite/index.html": {
   "empreinte": "a3aa1e8c08b5005e",
@@ -434,7 +434,7 @@
  },
  "specialite/sukuk/index.html": {
   "empreinte": "d85a20648368215d",
-  "date": "2026-12-02"
+  "date": "2026-12-09"
  },
  "specialite/systemes/index.html": {
   "empreinte": "f00fea2e1294bed2",
@@ -442,7 +442,7 @@
  },
  "specialite/theorie/index.html": {
   "empreinte": "b047f9bd4979cd8a",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "specialite/vision/index.html": {
   "empreinte": "c8f1d4755ef5bc63",
@@ -450,7 +450,7 @@
  },
  "specialite/zakat-waqf/index.html": {
   "empreinte": "d3b279a4795f6ebb",
-  "date": "2026-12-02"
+  "date": "2026-12-09"
  },
  "video/index.html": {
   "empreinte": "1cac50417e4b596d",

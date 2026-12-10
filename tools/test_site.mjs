@@ -986,5 +986,40 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
   check("DESIGN.1 : titre d'une conférence et lien « Alertes Pro » des étapes à 24 px au moins", /\.cf h3 a,ol\.etapes li a\{padding-block:3px\}/.test(st));
 }
+// ---- CE.FORMULAIRES (10/12/2026, oui d'Ahmed) : étapes du formulaire d'alertes comptées dans GoatCounter (test qui BLOQUE l'envoi) :
+// « formulaire-alertes-commence@SITE » une seule fois au 1er champ touché, « envoi-alertes-<formule>@SITE » à l'inscription envoyée,
+// rien pour un robot (champ piège). Mesure du bilan hebdo du cercle : envois / clics vers les alertes.
+{
+  const PAGE = "abonnement/index.html", SITE = "conferences", URL_PAGE = "https://conferences.clicvia.com/abonnement/";
+  const ph = lire(PAGE), pr = lire("assets/pass-reglages.js");
+  check(`CE.FORMULAIRES : pass-reglages.js compte « formulaire-alertes-commence@${SITE} » et « envoi-alertes-<formule>@${SITE} » (apresEnvoi)`,
+    pr.includes(`var CE_SITE = "${SITE}"`) && pr.includes('"envoi-alertes-"') && pr.includes('"formulaire-alertes-commence@"') && /apresEnvoi: ceEnvoi,/.test(pr));
+  check("CE.FORMULAIRES : la page d'alertes charge pass-reglages.js ET le compteur GoatCounter",
+    /assets\/pass-reglages\.js\?v=/.test(ph) && /data-goatcounter="https:\/\/prix-eaux-tunisie\.goatcounter\.com\/count"/.test(ph));
+  let J = null; try { ({ JSDOM: J } = await import("jsdom")); } catch (e) {}
+  if (J) {
+    const essai = async robot => {
+      const dom = new J(ph.replace(/<script[^>]*src="[^"]*"[^>]*><\/script>/g, ""), { runScripts: "outside-only", url: URL_PAGE, pretendToBeVisual: true });
+      const w = dom.window, d = w.document, comptes = [];
+      w.goatcounter = { count: o => comptes.push(o) };
+      w.fetch = () => Promise.resolve({ ok: true, json: () => Promise.resolve({}) });
+      w.eval(lire("assets/pass-commun.js")); w.eval(pr);
+      d.dispatchEvent(new w.Event("DOMContentLoaded"));
+      const f = d.getElementById("abo-form");
+      const valeurs = { nom: "Test Visiteur", telephone: "+216 24 321 390", email: "test@example.com", entreprise: "Test SARL", etablissement: "Université de Tunis", pays: "Tunisie" };
+      for (const [n, v] of Object.entries(valeurs)) { const c = f.querySelector(`[name="${n}"]`); if (c) { c.value = v; c.dispatchEvent(new w.Event("input", { bubbles: true })); } }
+      for (const n of ["metiers", "gouvernorats", "specialites"]) { const c = f.querySelector(`input[name="${n}"]:not([value="tous"])`); if (c) c.checked = true; }
+      const cond = f.querySelector('[name="conditions"]'); if (cond) cond.checked = true;
+      if (robot) f.querySelector('[name="_gotcha"]').value = "robot";
+      f.dispatchEvent(new w.Event("submit", { cancelable: true }));
+      await new Promise(r => setTimeout(r, 30));
+      return comptes.filter(o => o.event).map(o => o.path);
+    };
+    const vrai = await essai(false), faux = await essai(true);
+    check(`CE.FORMULAIRES : visiteur -> 1 « commencé » puis 1 « envoyé » (${vrai.join(" | ") || "rien"})`,
+      vrai.length === 2 && vrai[0] === `formulaire-alertes-commence@${SITE}` && new RegExp(`^envoi-alertes-[a-z0-9-]+@${SITE}$`).test(vrai[1]));
+    check(`CE.FORMULAIRES : robot (champ piège) -> aucun « envoyé » compté (${faux.join(" | ") || "rien"})`, !faux.some(p => p.startsWith("envoi-")));
+  }
+}
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);

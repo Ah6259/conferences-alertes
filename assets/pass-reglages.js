@@ -70,12 +70,36 @@
   // E-mail automatique (A.17) EN SERVICE depuis le 25/11/2026 ; false = phrases [data-email-auto] cachées et rien envoyé
   var EMAIL_AUTO = true;
   var EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  /* CE.FORMULAIRES (10/12/2026, oui d'Ahmed) : étapes du formulaire d'alertes comptées dans GoatCounter (événements, comme les « envoi-… »
+     des annuaires) : « formulaire-alertes-commence@conferences » au 1er champ touché (une fois par page) et « envoi-alertes-<formule>@conferences »
+     quand l'inscription part (robot du champ piège : rien). Rien de personnel. Bilan hebdo du cercle : envois / clics vers les alertes. */
+  var CE_SITE = "conferences";
+  function ceCompter(path, title) {
+    try { if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: path, title: title, event: true }); } catch (x) {}
+  }
+  function ceBrancher() {
+    var f = document.getElementById("abo-form");
+    if (!f || f.getAttribute("data-ce-etapes")) return;
+    f.setAttribute("data-ce-etapes", "1");
+    var vu = false;
+    function debut() { if (vu) return; vu = true; ceCompter("formulaire-alertes-commence@" + CE_SITE, "Formulaire d'alertes commencé"); }
+    f.addEventListener("input", debut);
+    f.addEventListener("change", debut);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ceBrancher); else ceBrancher();
+  function ceEnvoi(c) {
+    var piege = c && c.form && c.form.querySelector('[name="_gotcha"]');
+    if (piege && piege.value) return;
+    var fo = String((c && c.formule) || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "sans-formule";
+    ceCompter("envoi-alertes-" + fo + "@" + CE_SITE, "Formulaire d'alertes envoyé (" + fo + ")");
+  }
   PC.brancher({
     site: "conferences",                            // clé du site dans email-clients/sites.json (e-mail automatique)
     type: "alertes-gratuit",                        // alertes sur Telegram, gratuites pour commencer (pas de code à taper sur le site)
     langues: ["en", "fr", "ar"],                    // 1re = langue d'une page sans langue connue
     nomSite: { fr: "Radar des conférences", en: "Conference Radar", ar: "رادار المؤتمرات" },
     emailAuto: EMAIL_AUTO,
+    apresEnvoi: ceEnvoi,                            // CE.FORMULAIRES : « formulaire envoyé » compté (voir plus haut)
     ids: { form: "abo-form", statut: "abo-status", apres: "apres-abo", attente: "abo-attente", nouvelle: "abo-nouvelle" },
     code: { alphabet: "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", longueur: 6 },
     formules: { "1 mois": { fr: "1 mois", en: "1 month", ar: "شهر" }, "1 an": { fr: "1 an", en: "1 year", ar: "سنة" } },
