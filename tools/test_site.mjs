@@ -1021,5 +1021,35 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
     check(`CE.FORMULAIRES : robot (champ piège) -> aucun « envoyé » compté (${faux.join(" | ") || "rien"})`, !faux.some(p => p.startsWith("envoi-")));
   }
 }
+{ // BING.TITRES (10/12/2026, oui d'Ahmed) : fiches très affichées dans Bing, presque jamais cliquées -> titre et description qui donnent
+  // envie de cliquer, en ANGLAIS seulement (page lang="en", § 73) : sigle + année, ville, dates, date limite ; titre <= 60, description <= 155,
+  // jamais deux fiches avec le même titre (fabriqués par seo_fiche de robot/construire_site.py)
+  const meta = (h, n) => ((h.match(new RegExp(`<meta (?:name|property)="${n}" content="([^"]*)"`)) || [])[1] || "");
+  const deco = t => t.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const MOIS = /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/;
+  const FR = /\b(Dates limites|lien officiel|Conférence|conférences|janv|févr|avr|juil|déc)\b/i;
+  const vus = new Map(), pb = { long: [], dlong: [], el: [], fr: [], og: [], dbl: [] };
+  for (const id of readdirSync(join(root, "conference"))) {
+    const f = join("conference", id, "index.html");
+    if (!existsSync(join(root, f))) continue;
+    const h = lire(f), c = PAR_ID[id];
+    const t = deco((h.match(/<title>([^<]*)<\/title>/) || [])[1] || ""), d = deco(meta(h, "description"));
+    if (t.length > 60) pb.long.push(`${id} (${t.length})`);
+    if (d.length > 155) pb.dlong.push(`${id} (${d.length})`);
+    const sig = t.split(" · ")[0];
+    if (!c || !t.includes(String(c.annee)) || !d.startsWith(sig) || !MOIS.test(t + " " + d) || !d.includes(String(c.annee)) ||
+        (c.ville && c.mode !== "en-ligne" && !d.includes(c.ville)) || (c.dates_limites.some(x => x.type !== "autre") && !/deadline/i.test(t + d))) pb.el.push(id);
+    if (FR.test(t) || FR.test(d)) pb.fr.push(id);
+    if (!deco(meta(h, "og:title")).startsWith(sig) || deco(meta(h, "og:description")) !== d) pb.og.push(id);
+    if (vus.has(t)) pb.dbl.push(`${id} = ${vus.get(t)}`); else vus.set(t, id);
+  }
+  const ex = a => a.length ? ` : ${a.length} (${a.slice(0, 4).join(", ")})` : "";
+  check(`BING.TITRES : ${vus.size} fiches, titre <= 60 caractères` + ex(pb.long), vus.size >= 200 && !pb.long.length);
+  check("BING.TITRES : description <= 155 caractères" + ex(pb.dlong), !pb.dlong.length);
+  check("BING.TITRES : titre = sigle + année ; description = sigle, dates, ville, date limite s'il y en a une" + ex(pb.el), !pb.el.length);
+  check("BING.TITRES : titre et description en anglais seulement (une page = une langue, § 73)" + ex(pb.fr), !pb.fr.length);
+  check("BING.TITRES : og:title commence par le sigle, og:description = description" + ex(pb.og), !pb.og.length);
+  check("BING.TITRES : aucun titre en double entre deux fiches" + ex(pb.dbl), !pb.dbl.length);
+}
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);

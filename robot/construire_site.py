@@ -701,7 +701,7 @@ CATEGORIES = ("specialite/", "pays/", "mois/", "continent/", "domaine/")   # pag
 
 
 def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", classe_hero="", scripts=(), alternates=True, og_image=None, og_type="website",
-         indexer=True):
+         indexer=True, og_titre=None):
     titre, description = titre_seo(titre), desc_seo(description)
     canon = URL_SITE + chemin
     # 14/10/2026 (contrôle de visibilité, règle commune § 8) : PAS de hreflang vers « ?lang=fr/en/ar ». Le serveur renvoie la même
@@ -729,7 +729,7 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
 <link rel="manifest" href="{racine}manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="Conference Radar — all" href="{racine}flux/tout.xml">
 <meta name="theme-color" content="#3B2F96">
-<meta property="og:title" content="{E(titre.split(' | ')[0])}">
+<meta property="og:title" content="{E(og_titre or titre.split(' | ')[0])}">
 <meta property="og:description" content="{E(description)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{URL_SITE}{og_image or OG_IMAGE}">
@@ -812,6 +812,63 @@ def jsonld_event(c):
     return '<script type="application/ld+json">\n' + json.dumps(ev, ensure_ascii=False).replace("</", "<\\/") + "\n</script>\n"
 
 
+TITRE_FICHE_MAXI, DESC_FICHE_MAXI = 60, 155
+TITRES_FICHES = set()   # titres déjà donnés pendant cette construction : jamais deux fiches avec le même <title>
+
+
+def seo_fiche(c, jour):
+    """BING.TITRES (10/12/2026, oui d'Ahmed « titres oui ») : les fiches étaient très affichées dans Bing mais presque jamais cliquées
+    (ISMRM 2027 : 683 affichages, 1 clic). Les recherches réelles relevées par Bing sont « sigle + année » (« ismrm 2027 »),
+    « sigle + année + ville » (« eaa 2027 turin ») et « sigle + année + abstract deadline ». Donc, en ANGLAIS seulement (la page est
+    lang="en", § 73) : titre <= 60 = « SIGLE ANNÉE · Ville, dates | Abstract Deadline » ; description <= 155 = nom complet, dates, lieu,
+    date limite (à venir, ou passée dite « was »), puis ce que la page donne vraiment (dates limites, lien officiel, alertes gratuites
+    RSS/Telegram). Rien d'autre promis (pas d'inscription : nous n'en avons pas la date). Test qui bloque : tools/test_site.mjs."""
+    sigle, nom = nom_conf(c)
+    acr = titre_seo(sigle, 32)
+    p_en = periode3(c["debut"], c["fin"])[1]
+    an = str(c["annee"])
+    court = p_en[:-len(an) - 1] if (p_en.endswith(" " + an) and an in acr and p_en.count(an) == 1) else p_en
+    pays = nom_pays(c["pays"])[1] if c["pays"] else ""
+    if c["mode"] == "en-ligne":
+        ville, lieu = "Online", "online"
+    else:
+        ville = c["ville"] or pays
+        lieu = ", ".join(x for x in (c["ville"], pays) if x)
+    soum = limites_soumission(c)
+    mot = "Abstract" if any(x["type"] == "resume" for x in soum) else ("Paper" if soum else "")
+    kw = f"{mot} Deadline" if mot else "Dates & Official Link"
+    base = f"{acr} · {ville}, {court}" if ville else f"{acr} · {court}"
+    choix = [f"{base} | {kw} & Official Link", f"{base} | {kw}", base, f"{acr} · {court} | {kw}", f"{acr} · {court}"]
+    if nom:
+        choix += [titre_seo(f"{acr} · {court} | {nom}", TITRE_FICHE_MAXI), titre_seo(f"{acr}: {nom}", TITRE_FICHE_MAXI)]
+    choix += [titre_seo(f"{acr} · {ville or court} | {c['id']}", TITRE_FICHE_MAXI)]
+    titre = next((t for t in choix if len(t) <= TITRE_FICHE_MAXI and t not in TITRES_FICHES), choix[-1])
+    TITRES_FICHES.add(titre)
+    # description
+    a_venir = limites_soumission(c, jour)
+    if a_venir:
+        x = a_venir[0]
+        dl = f"{'Abstract' if x['type'] == 'resume' else 'Paper'} deadline: {d3(x['date'])[1]}. "
+        dls = [dl]
+    elif soum:
+        x = max(soum, key=lambda y: y["date"])
+        dl = f"{'Abstract' if x['type'] == 'resume' else 'Paper'} deadline was {d3(x['date'])[1]}. "
+        dls = [dl, ""]   # date limite PASSÉE : peut céder sa place au nom complet (recherché : « european accounting association 2027 »)
+    else:
+        dl, dls = "", [""]
+    tete = [f"{acr} ({nom})" if nom else acr, acr] if nom else [acr]
+    ou = f", {lieu}" if lieu else ""
+    fins = ["All deadlines, official website link and free alerts.", "Deadlines, official link and free alerts.",
+            "Official link and free alerts."]
+    # ordre : nom complet (recherché), puis ce que la page donne (lien officiel, alertes) ; une date limite passée cède d'abord
+    essais = [(t, x, f) for t in tete for x in dls for f in fins] + [(t, dl, "") for t in tete]
+    desc = next((d for d in (f"{t}: {p_en}{ou}. {x}{f}".strip() for t, x, f in essais) if len(d) <= DESC_FICHE_MAXI), "")
+    desc = desc or desc_seo(f"{acr}: {p_en}{ou}. {dl}".strip(), DESC_FICHE_MAXI)
+    og = f"{acr} — {nom}" if nom else acr
+    og += f" · {lieu}, {p_en}" if lieu else f" · {p_en}"
+    return titre, desc, og
+
+
 def page_fiche(c, jour, v, etat, adr):
     racine = "../../"
     sigle, titre = nom_conf(c)
@@ -863,13 +920,9 @@ def page_fiche(c, jour, v, etat, adr):
 </section>
 {boutons_alertes(adr, [d0], racine)}
 <a class="btn-pro" href="{E(lien_abo(racine, specialite=s0))}" data-clic="abonnement-fiche">{L("Recevoir les rappels de cette spécialité sur Telegram (Alertes Pro)", "Get reminders for this specialty on Telegram (Pro Alerts)", "تلقَّ تذكيرات هذا التخصص على تيليغرام (تنبيهات Pro)")}</a>"""
-    titre_page = f"{sigle}{(' — ' + titre) if titre else ''}"[:90] + f" · {p[1]} | Conference Radar"
-    lieu_txt = ", ".join(x for x in (c["ville"], nom_pays(c["pays"])[1]) if x) or ("online" if c["mode"] == "en-ligne" else "")
-    desc = (f"{sigle}: {p[1]}{', ' + lieu_txt if lieu_txt else ''}. "
-            + (f"Submission deadline {d3(limites_soumission(c, jour)[0]['date'])[1]}. " if limites_soumission(c, jour) else "")
-            + f"Dates, deadlines, official link. Dates limites et lien officiel ({nom_spec(s0)[0]}).")
+    titre_page, desc, og_titre = seo_fiche(c, jour)
     return f"conference/{c['id']}/", page(f"conference/{c['id']}/", racine, titre_page, desc, hero, contenu, v, etat, jsonld_event(c),
-                                          indexer=not fiche_maigre(c))
+                                          indexer=not fiche_maigre(c), og_titre=og_titre)
 
 
 # ------------------------------------------------------------ flux Atom (alertes gratuites sans données personnelles)
@@ -1495,6 +1548,7 @@ def construire(donnees, sortie, jour):
                                 avant=encadre_lieu(n3, sel, "abonnement-mois", mois=True)))
 
     # ---- fiches
+    TITRES_FICHES.clear()
     for c in vis:
         pages.append(page_fiche(c, jour, v, etat, adr))
 
