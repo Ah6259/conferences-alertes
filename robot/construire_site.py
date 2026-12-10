@@ -1468,9 +1468,8 @@ def construire(donnees, sortie, jour):
   </details>
 </section>
 {AVIS}"""
-    titre = f"Academic conferences {ANS}: {len(vis)} upcoming, deadlines & free alerts · Conférences scientifiques | Conference Radar"
-    desc = ("Upcoming academic conferences worldwide by field and specialty, with submission deadlines and official links. Free, no sign-up. "
-            "Conférences scientifiques à venir, dates limites, alertes gratuites. المؤتمرات العلمية القادمة.")
+    titre = f"Academic conferences {ANS}: {len(vis)} upcoming, deadlines & free alerts | Conference Radar"
+    desc = "Upcoming academic conferences worldwide by field and specialty, with submission deadlines and official links. Free, no sign-up."
     pages.append(page_liste("", "", titre, desc, hero, vis, jour, v, etat, avant=avant, apres=apres, jsonld=jsonld, classe_hero=" hero-photo"))
 
     # ---- grands domaines
@@ -1484,8 +1483,8 @@ def construire(donnees, sortie, jour):
         avant = (f'<section class="carte"><h2>{L("Spécialités", "Specialties", "التخصصات")}</h2>{grille(paires_specs(sel, d), "../../", "specialite", "grille-specs")}</section>'
                  f'{boutons_alertes(adr, [d], "../../")}{encadre_domaine(d, sel)}')
         apres = f'<h2 class="titre-section">{L("Autres domaines", "Other fields", "مجالات أخرى")}</h2>{tuiles_domaines(vis, "../../", d)}'
-        titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, deadlines · Conférences {n3[0]} | Conference Radar"
-        desc = f"Upcoming {n3[1].lower()} conferences with submission deadlines and official links. Free. Conférences à venir : {n3[0].lower()}. {n3[2]}."
+        titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, deadlines | Conference Radar"  # BING.TITRES : une langue (§ 73)
+        desc = f"Upcoming {n3[1].lower()} conferences with submission deadlines and official links. Free alerts."
         pages.append(page_liste(f"domaine/{d}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("domaine",), avant=avant, apres=apres))
 
     # ---- spécialités
@@ -1500,8 +1499,8 @@ def construire(donnees, sortie, jour):
     <p class="intro">{L(f"{len(sel)} conférences à venir dans cette spécialité, avec leur date limite de soumission.", f"{len(sel)} upcoming conferences in this specialty, with their submission deadline.", f"{ISO(len(sel))} مؤتمر قادم في هذا التخصص مع آخر أجل للإرسال.")}</p>"""
         apres = f'<h2 class="titre-section">{L("Autres spécialités du domaine", "Other specialties in this field", "تخصصات أخرى في المجال")}</h2>{grille(paires_specs(vis, s[1]), "../../", "specialite", "grille-specs", s[0])}'
         avant = f'<p class="alertes-btn"><a class="btn-alerte btn-rss" href="../../flux/specialite-{s[0]}.xml">{ICONE_RSS}{L("Flux RSS gratuit de cette spécialité", "Free RSS feed for this specialty", "خلاصة ⁨RSS⁩ مجانية لهذا التخصص")}</a></p>' + encadre_specialite(s[0], sel)
-        titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, CFP deadlines · {n3[0]} | Conference Radar"
-        desc = f"Upcoming {n3[1]} conferences and calls for papers with deadlines and official links. Conférences {n3[0].lower()} à venir. {n3[2]}."
+        titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, CFP deadlines | Conference Radar"
+        desc = f"Upcoming {n3[1]} conferences and calls for papers with deadlines and official links. Free alerts."
         pages.append(page_liste(f"specialite/{s[0]}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("domaine", "specialite"), avant=avant, apres=apres))
 
     # ---- continents et pays
@@ -1516,8 +1515,8 @@ def construire(donnees, sortie, jour):
         pays_ici = [p for p in paires_pays(vis) if K.PAYS[p[0].upper()][3] == x[0]]
         apres = (f'<h2 class="titre-section">{L("Pays", "Countries", "البلدان")}</h2>{grille(pays_ici, "../../", "pays", "grille-pays")}' if pays_ici else "") + \
                 f'<h2 class="titre-section">{L("Autres continents", "Other continents", "قارات أخرى")}</h2>{grille(paires_conts(vis), "../../", "continent", "grille-continents", x[0])}'
-        titre = f"Academic conferences in {n3[1]} {ANS}: {len(sel)} upcoming · Conférences {n3[0]} | Conference Radar"
-        desc = f"Upcoming academic conferences in {n3[1]} with submission deadlines and official links. Conférences scientifiques : {n3[0]}. {n3[2]}."
+        titre = f"Academic conferences in {n3[1]} {ANS}: {len(sel)} upcoming | Conference Radar"
+        desc = f"Upcoming academic conferences in {n3[1]} with submission deadlines and official links. Free alerts."
         pages.append(page_liste(f"continent/{x[0]}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("continent",), apres=apres,
                                 avant=encadre_lieu(n3, sel, "abonnement-continent")))
     for code_bas, n3, n in paires_pays(vis):
@@ -1528,8 +1527,8 @@ def construire(donnees, sortie, jour):
     <h1>{L(f"Conférences : {n3[0]}", f"Conferences in {n3[1]}", f"مؤتمرات في {n3[2]}")}</h1>
     <p class="intro">{L(f"{len(sel)} conférences à venir.", f"{len(sel)} upcoming conferences.", f"{ISO(len(sel))} مؤتمر قادم.")}</p>"""
         apres = f'<h2 class="titre-section">{L("Autres pays", "Other countries", "بلدان أخرى")}</h2>{grille(paires_pays(vis), "../../", "pays", "grille-pays", code_bas)}'
-        titre = f"Academic conferences in {n3[1]} {ANS}: {len(sel)} upcoming · Conférences {n3[0]} | Conference Radar"
-        desc = f"Upcoming academic conferences in {n3[1]} with submission deadlines and official links. Conférences scientifiques : {n3[0]}. {n3[2]}."
+        titre = f"Academic conferences in {n3[1]} {ANS}: {len(sel)} upcoming | Conference Radar"
+        desc = f"Upcoming academic conferences in {n3[1]} with submission deadlines and official links. Free alerts."
         pages.append(page_liste(f"pays/{code_bas}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("continent",), apres=apres,
                                 avant=encadre_lieu(n3, sel, "abonnement-pays")))
 
@@ -1542,8 +1541,8 @@ def construire(donnees, sortie, jour):
         if cle in mois_rapports:
             hero += f'\n    <p class="intro"><a class="lien-rapport" href="../../rapports/{cle}/">{L("Le rapport du mois en chiffres", "The monthly report in figures", "تقرير الشهر بالأرقام")}</a></p>'
         apres = f'<h2 class="titre-section">{L("Autres mois", "Other months", "أشهر أخرى")}</h2>{grille(paires_mois(vis), "../../", "mois", "grille-mois", cle, "mois")}'
-        titre = f"Academic conferences {n3[1]}: {len(sel)} conferences · Conférences {n3[0].lower()} | Conference Radar"
-        desc = f"Academic conferences starting in {n3[1]}, with submission deadlines and official links. Conférences scientifiques de {n3[0].lower()}."
+        titre = f"Academic conferences {n3[1]}: {len(sel)} conferences | Conference Radar"
+        desc = f"Academic conferences starting in {n3[1]}, with submission deadlines, official links and free alerts."
         pages.append(page_liste(f"mois/{cle}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("mois",), apres=apres,
                                 avant=encadre_lieu(n3, sel, "abonnement-mois", mois=True)))
 

@@ -1050,6 +1050,9 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   check("BING.TITRES : titre et description en anglais seulement (une page = une langue, § 73)" + ex(pb.fr), !pb.fr.length);
   check("BING.TITRES : og:title commence par le sigle, og:description = description" + ex(pb.og), !pb.og.length);
   check("BING.TITRES : aucun titre en double entre deux fiches" + ex(pb.dbl), !pb.dbl.length);
+  const listes = ["index.html", ...["domaine", "specialite", "continent", "pays", "mois"].flatMap(r => readdirSync(join(root, r)).map(x => join(r, x, "index.html")))]
+    .filter(f => existsSync(join(root, f))).filter(f => { const h = lire(f); const td = deco(((h.match(/<title>([^<]*)<\/title>/) || [])[1] || "") + " " + meta(h, "description")); return FR.test(td) || /[\u0600-\u06FF]/.test(td); });
+  check("BING.TITRES : pages de listes (accueil, domaines, spécialités, pays, mois) : titre et description en anglais seulement (§ 73)" + ex(listes), !listes.length);
 }
 console.log(`\n${total - erreurs}/${total} vérifications réussies` + (erreurs ? ` — ${erreurs} ÉCHEC(S) : ne pas publier.` : " — tout est bon."));
 process.exit(erreurs ? 1 : 0);
