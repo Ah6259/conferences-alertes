@@ -5082,10 +5082,10 @@
 "limites_conferences": 44,
 "par_continent": {
 "afrique": 1,
-"amerique-nord": 8,
+"amerique-nord": 9,
 "amerique-sud": 1,
 "asie": 27,
-"europe": 14,
+"europe": 13,
 "oceanie": 2
 },
 "par_domaine": {
@@ -5110,7 +5110,7 @@
 "DE": 2,
 "EG": 1,
 "ES": 1,
-"FR": 4,
+"FR": 3,
 "GB": 1,
 "HK": 1,
 "ID": 1,
@@ -5125,7 +5125,7 @@
 "SK": 1,
 "TH": 1,
 "TW": 1,
-"US": 7,
+"US": 8,
 "VN": 1
 },
 "par_specialite": {
@@ -5509,6 +5509,29 @@
 "ville": "Santa Clara"
 },
 {
+"acronyme": "NeurIPS",
+"annee": 2026,
+"continent": "amerique-nord",
+"debut": "2026-12-06",
+"domaines": [
+"informatique",
+"ingenierie"
+],
+"fin": "2026-12-12",
+"id": "neurips-2026",
+"lien": "https://neurips.cc/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ia-apprentissage",
+"robotique"
+],
+"titre": "Conference on Neural Information Processing Systems",
+"type": "conference",
+"ville": "International Convention Centre"
+},
+{
 "acronyme": "ACSAC",
 "annee": 2026,
 "continent": "amerique-nord",
@@ -5676,29 +5699,6 @@
 "titre": "6th International Conference on Sustainable Islamic Business and Finance (University of Bahrain, with AAOIFI)",
 "type": "conference",
 "ville": "Sakhir"
-},
-{
-"acronyme": "NeurIPS",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-12-08",
-"domaines": [
-"informatique",
-"ingenierie"
-],
-"fin": "2026-12-10",
-"id": "neurips-2026",
-"lien": "https://neurips.cc/Conferences/2026",
-"limites": [],
-"mode": "presentiel",
-"pays": "FR",
-"specialites": [
-"ia-apprentissage",
-"robotique"
-],
-"titre": "Conference on Neural Information Processing Systems",
-"type": "conference",
-"ville": "Sydney"
 },
 {
 "acronyme": "",
@@ -7498,7 +7498,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-10",
+"derniere_date": "2026-12-11",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

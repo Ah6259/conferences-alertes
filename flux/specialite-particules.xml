@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-10T06:00:00Z</updated>
+<updated>2026-12-11T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/aldm2027/</id>
+<title>ALDM2027 — Axions and Light Dark Matter: From the Primordial Universe to the Lab</title>
+<link href="https://conferences.clicvia.com/conference/aldm2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>28 Jun – 2 Jul 2027 · Tsukuba, Japan · Deadline: see official website · Official: https://conference-indico.kek.jp/event/399/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/</id>
+<title>From the fine-structure constant to $\alpha(M_Z)$: gearing up for a future $Z$ factory</title>
+<link href="https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>12–14 Apr 2027 · CERN, Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1762291/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/lepton-photon-2027/</id>
 <title>Lepton Photon 2027 — XXXIII International Symposium on Lepton Photon Interactions at High Energies</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/bttb15-2027/"/>
 <updated>2026-10-10T06:00:00Z</updated>
 <summary>12–16 Apr 2027 · Amsterdam, Netherlands · Deadline: see official website · Official: https://indico.cern.ch/e/bttb15</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/fb24-2027/</id>
-<title>FB24 2027 — 24th International Conference on Few-Body Problems in Physics</title>
-<link href="https://conferences.clicvia.com/conference/fb24-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>27 Sep – 1 Oct 2027 · Bochum, Germany · Deadline: see official website · Official: https://www.indico.tp2.ruhr-uni-bochum.de/event/5/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/14th-international-workshop-on-the-ckm-unitarity-2027/</id>
-<title>14th International Workshop on the CKM Unitarity Triangle — CKM 2027</title>
-<link href="https://conferences.clicvia.com/conference/14th-international-workshop-on-the-ckm-unitarity-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>20–24 Sep 2027 · Victoria, Canada · Deadline: see official website · Official: https://indico.cern.ch/e/CKM2027</summary>
 </entry>
 </feed>

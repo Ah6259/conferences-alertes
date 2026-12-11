@@ -4,9 +4,37 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-10T06:00:00Z</updated>
+<updated>2026-12-11T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/aldm2027/</id>
+<title>ALDM2027 — Axions and Light Dark Matter: From the Primordial Universe to the Lab</title>
+<link href="https://conferences.clicvia.com/conference/aldm2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>28 Jun – 2 Jul 2027 · Tsukuba, Japan · Deadline: see official website · Official: https://conference-indico.kek.jp/event/399/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/qsg-2027/</id>
+<title>QSG 2027 — Quantum Science Generation 2027</title>
+<link href="https://conferences.clicvia.com/conference/qsg-2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>3–7 May 2027 · Trento, Italy · Deadline: see official website · Official: https://indico.ectstar.eu/event/295/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/</id>
+<title>From the fine-structure constant to $\alpha(M_Z)$: gearing up for a future $Z$ factory</title>
+<link href="https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>12–14 Apr 2027 · CERN, Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1762291/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/date-2027-2/</id>
+<title>DATE 2027 — Design, Automation and Test in Europe Conference — The European Event for Electronic System Design &amp; Test</title>
+<link href="https://conferences.clicvia.com/conference/date-2027-2/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>22–24 Mar 2027 · Dresden, Germany · Deadline: see official website · Official: https://www.date-conference.com/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/lepton-photon-2027/</id>
 <title>Lepton Photon 2027 — XXXIII International Symposium on Lepton Photon Interactions at High Energies</title>
@@ -398,33 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/simulating-extreme-spacetimes-with-spec-and-2027/"/>
 <updated>2026-11-04T06:00:00Z</updated>
 <summary>19–23 Jul 2027 · Providence, United States · Deadline: see official website · Official: https://icerm.brown.edu/program/topical_workshop/tw-27-ses2</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/13th-workshop-on-flavor-symmetries-and-2027/</id>
-<title>13th Workshop on Flavor Symmetries and Consequences in Accelerators and Cosmology (FLASY 2027)</title>
-<link href="https://conferences.clicvia.com/conference/13th-workshop-on-flavor-symmetries-and-2027/"/>
-<updated>2026-11-04T06:00:00Z</updated>
-<summary>4–9 Jul 2027 · Hyderabad, India · Deadline: see official website · Official: https://indico.global/e/flasy27</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/my-favourite-dark-matter-model-2027/</id>
-<title>My Favourite Dark Matter Model II</title>
-<link href="https://conferences.clicvia.com/conference/my-favourite-dark-matter-model-2027/"/>
-<updated>2026-11-04T06:00:00Z</updated>
-<summary>22–25 Mar 2027 · Angra do Heroísmo, Terceira Island, Portugal · Deadline: see official website · Official: https://indico.cern.ch/event/1747734/overview</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/th-institute-on-quantum-sensing-simulation-and-2027/</id>
-<title>TH institute on Quantum Sensing, Simulation and Computation</title>
-<link href="https://conferences.clicvia.com/conference/th-institute-on-quantum-sensing-simulation-and-2027/"/>
-<updated>2026-11-04T06:00:00Z</updated>
-<summary>15–26 Feb 2027 · Geenva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1739438/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/animma-2027/</id>
-<title>ANIMMA 2027 — 10th International Conference on Advancements in Nuclear Instrumentation Measurement Methods and their Applications</title>
-<link href="https://conferences.clicvia.com/conference/animma-2027/"/>
-<updated>2026-11-03T06:00:00Z</updated>
-<summary>14–18 Jun 2027 · Prague, Czech Republic · Deadline: see official website · Official: https://animma.com/</summary>
 </entry>
 </feed>

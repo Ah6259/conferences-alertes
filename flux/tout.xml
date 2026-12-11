@@ -4,9 +4,37 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-10T06:00:00Z</updated>
+<updated>2026-12-11T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/aldm2027/</id>
+<title>ALDM2027 — Axions and Light Dark Matter: From the Primordial Universe to the Lab</title>
+<link href="https://conferences.clicvia.com/conference/aldm2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>28 Jun – 2 Jul 2027 · Tsukuba, Japan · Deadline: see official website · Official: https://conference-indico.kek.jp/event/399/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/qsg-2027/</id>
+<title>QSG 2027 — Quantum Science Generation 2027</title>
+<link href="https://conferences.clicvia.com/conference/qsg-2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>3–7 May 2027 · Trento, Italy · Deadline: see official website · Official: https://indico.ectstar.eu/event/295/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/</id>
+<title>From the fine-structure constant to $\alpha(M_Z)$: gearing up for a future $Z$ factory</title>
+<link href="https://conferences.clicvia.com/conference/from-the-fine-structure-constant-to-alpha-m-z-2027/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>12–14 Apr 2027 · CERN, Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1762291/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/date-2027-2/</id>
+<title>DATE 2027 — Design, Automation and Test in Europe Conference — The European Event for Electronic System Design &amp; Test</title>
+<link href="https://conferences.clicvia.com/conference/date-2027-2/"/>
+<updated>2026-12-11T06:00:00Z</updated>
+<summary>22–24 Mar 2027 · Dresden, Germany · Deadline: see official website · Official: https://www.date-conference.com/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/lepton-photon-2027/</id>
 <title>Lepton Photon 2027 — XXXIII International Symposium on Lepton Photon Interactions at High Energies</title>
@@ -398,33 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/winter-workshop-on-geometry-mechanics-information-2027/"/>
 <updated>2026-11-25T06:00:00Z</updated>
 <summary>18–22 Jan 2027 · Madrid, Spain · Deadline: see official website · Official: https://www.icmat.es/congresos/2027/GMIQM/index.php</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/alphas-2027/</id>
-<title>alphas-2027 — alphas-2027: Workshop on Precision Measurements of the Strong Coupling Constant</title>
-<link href="https://conferences.clicvia.com/conference/alphas-2027/"/>
-<updated>2026-11-23T06:00:00Z</updated>
-<summary>10–14 May 2027 · ECT*, Trento, Italy · Deadline: see official website · Official: https://indico.cern.ch/e/alphas2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/string-field-theory-and-related-2027/</id>
-<title>String Field Theory and related aspects</title>
-<link href="https://conferences.clicvia.com/conference/string-field-theory-and-related-2027/"/>
-<updated>2026-11-23T06:00:00Z</updated>
-<summary>5–9 Apr 2027 · Munich, Germany · Deadline: see official website · Official: https://www.theorie.physik.uni-muenchen.de/activities/workshops/sft_2027/index.html</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cile-2027/</id>
-<title>CILE 2027 — Research Seminar on Economic Cosmologies and Ethics in Islamic Scholarship (CILE, Hamad Bin Khalifa University)</title>
-<link href="https://conferences.clicvia.com/conference/cile-2027/"/>
-<updated>2026-11-22T06:00:00Z</updated>
-<summary>14–16 Sep 2027 · Doha, Qatar · Deadline: 31 Dec 2026, 30 Apr 2027 · Official: https://cile.hbku.edu.qa/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ifn-asia-2027/</id>
-<title>IFN Asia 2027 — IFN Asia Forum 2027</title>
-<link href="https://conferences.clicvia.com/conference/ifn-asia-2027/"/>
-<updated>2026-11-22T06:00:00Z</updated>
-<summary>5 May 2027 · Kuala Lumpur, Malaysia · Deadline: see official website · Official: https://redmoneyevents.com/event/ifnasia2027/</summary>
 </entry>
 </feed>

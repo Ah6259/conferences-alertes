@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-systemes.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-systemes.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-10T06:00:00Z</updated>
+<updated>2026-12-11T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -216,12 +216,5 @@
 <link href="https://conferences.clicvia.com/conference/ispa-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>27–30 Dec 2026 · Kuala Lumpur, Malaysia · Deadline: 30 Sep 2026 · Official: https://ieee-ai-for-science.org/2026/ispa/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/fpt-2026/</id>
-<title>FPT 2026 — International Conference on Field Programmable Technology</title>
-<link href="https://conferences.clicvia.com/conference/fpt-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>8–10 Dec 2026 · Honolulu, United States · Deadline: 1 May 2026, 19 Jun 2026, 19 Jun 2026 · Official: https://fpt2026.uark.edu</summary>
 </entry>
 </feed>

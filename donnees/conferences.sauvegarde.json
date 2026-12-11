@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-10 20:47",
- "derniere_lecture_reussie": "2026-12-10 20:47",
+ "mis_a_jour": "2026-12-11 21:59",
+ "derniere_lecture_reussie": "2026-12-11 21:59",
  "dernier_passage": {
-  "date": "2026-12-10 20:47",
+  "date": "2026-12-11 21:59",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 254,
+   "nombre": 250,
    "brutes": 2395,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 18,
    "brutes": 127,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 37,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:58",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 148,
-   "brutes": 171,
-   "derniere_reussite": "2026-12-10 20:47",
+   "nombre": 152,
+   "brutes": 175,
+   "derniere_reussite": "2026-12-11 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -74,13 +74,99 @@
    "etat": "ok",
    "nombre": 47,
    "brutes": 71,
-   "derniere_reussite": "2026-12-10 20:47",
+   "derniere_reussite": "2026-12-11 21:59",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 476,
+ "nombre": 477,
  "conferences": [
+  {
+   "id": "neurips-2026",
+   "acronyme": "NeurIPS",
+   "titre": "Conference on Neural Information Processing Systems",
+   "annee": 2026,
+   "type": "conference",
+   "debut": "2026-12-06",
+   "fin": "2026-12-12",
+   "ville": "International Convention Centre",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique",
+    "ingenierie"
+   ],
+   "specialites": [
+    "ia-apprentissage",
+    "robotique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [
+    {
+     "date": "2026-05-04",
+     "type": "resume",
+     "libelle": "Abstract registration deadline",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-05-06",
+     "type": "article",
+     "libelle": "Paper submission deadline",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-05-06",
+     "type": "autre",
+     "libelle": "Supplementary materials deadline",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-07-22",
+     "type": "autre",
+     "libelle": "Reviews released to authors",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-07-27",
+     "type": "autre",
+     "libelle": "Author + Reviewer + AC Discussion Period starts",
+     "heure": "00:00",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-08-03",
+     "type": "autre",
+     "libelle": "Author + Reviewer + AC Discussion Period ends",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-09-24",
+     "type": "autre",
+     "libelle": "Author notification",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://neurips.cc/",
+   "rang": "CCF A",
+   "sources": [
+    "hf",
+    "robo"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-10-06"
+  },
   {
    "id": "acsac-2026",
    "acronyme": "ACSAC",
@@ -114,54 +200,6 @@
    ],
    "lien": "https://www.acsac.org/2026/",
    "rang": "CORE A · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "apsec-2026",
-   "acronyme": "APSEC",
-   "titre": "Asia-Pacific Software Engineering Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-07",
-   "fin": "2026-12-10",
-   "ville": "Bali",
-   "pays": "ID",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "genie-logiciel"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-13",
-     "type": "resume",
-     "libelle": "Abstract · Optional abstract",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-20",
-     "type": "article",
-     "libelle": "Optional abstract",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://conf.researchr.org/home/apsec-2026",
-   "rang": "CORE C · CCF C",
    "sources": [
     "ccfddl"
    ],
@@ -212,68 +250,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "conext-2026",
-   "acronyme": "CoNEXT",
-   "titre": "International Conference on Emerging Networking Experiments and Technologies",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-07",
-   "fin": "2026-12-10",
-   "ville": "Utrecht",
-   "pays": "NL",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "reseaux"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2025-12-05",
-     "type": "resume",
-     "libelle": "Abstract · December Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2025-12-12",
-     "type": "article",
-     "libelle": "December Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-29",
-     "type": "resume",
-     "libelle": "Abstract · June Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-06-05",
-     "type": "article",
-     "libelle": "June Cycle",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://conferences.sigcomm.org/co-next/2026/#!/home",
-   "rang": "CORE A · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "globecom-2026",
    "acronyme": "GLOBECOM",
    "titre": "IEEE Global Communications Conference",
@@ -308,155 +284,6 @@
    "rang": "CORE B · CCF C",
    "sources": [
     "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "fpt-2026",
-   "acronyme": "FPT",
-   "titre": "International Conference on Field Programmable Technology",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-10",
-   "ville": "Honolulu",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "systemes"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-01",
-     "type": "article",
-     "libelle": "Journal track",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-06-19",
-     "type": "article",
-     "libelle": "Conference track",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-06-19",
-     "type": "resume",
-     "libelle": "Abstract · Conference track",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://fpt2026.uark.edu",
-   "rang": "CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "neurips-2026",
-   "acronyme": "NeurIPS",
-   "titre": "Conference on Neural Information Processing Systems",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-08",
-   "fin": "2026-12-10",
-   "ville": "Sydney",
-   "pays": "FR",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique",
-    "ingenierie"
-   ],
-   "specialites": [
-    "ia-apprentissage",
-    "robotique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-05",
-     "type": "resume",
-     "libelle": "Abstract",
-     "heure": "11:59",
-     "fuseau": "UTC+0"
-    },
-    {
-     "date": "2026-05-06",
-     "type": "article",
-     "libelle": "Paper submission deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-06",
-     "type": "autre",
-     "libelle": "Supplementary materials deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-07",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "11:59",
-     "fuseau": "UTC+0"
-    },
-    {
-     "date": "2026-07-22",
-     "type": "autre",
-     "libelle": "Reviews released to authors",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-27",
-     "type": "autre",
-     "libelle": "Author + Reviewer + AC Discussion Period starts",
-     "heure": "00:00",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-08-03",
-     "type": "autre",
-     "libelle": "Author + Reviewer + AC Discussion Period ends",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-09-24",
-     "type": "autre",
-     "libelle": "Author notification",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://neurips.cc/Conferences/2026",
-   "rang": "CORE A* · CCF A",
-   "sources": [
-    "ccfddl",
-    "hf",
-    "robo"
    ],
    "identifiant_source": "",
    "verifie_le": "",
@@ -5319,6 +5146,39 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "date-2027-2",
+   "acronyme": "DATE 2027",
+   "titre": "Design, Automation and Test in Europe Conference — The European Event for Electronic System Design & Test",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-03-22",
+   "fin": "2027-03-24",
+   "ville": "Dresden",
+   "pays": "DE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "calcul-physique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.date-conference.com/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3240999",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-11"
+  },
+  {
    "id": "ecir-2027",
    "acronyme": "ECIR",
    "titre": "European Conference on Information Retrieval",
@@ -7109,6 +6969,39 @@
    "ajoute_le": "2026-10-10"
   },
   {
+   "id": "from-the-fine-structure-constant-to-alpha-m-z-2027",
+   "acronyme": "",
+   "titre": "From the fine-structure constant to $\\alpha(M_Z)$: gearing up for a future $Z$ factory",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-04-12",
+   "fin": "2027-04-14",
+   "ville": "CERN, Geneva",
+   "pays": "CH",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/event/1762291/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3241237",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-11"
+  },
+  {
    "id": "refsq-2027",
    "acronyme": "REFSQ",
    "titre": "Requirements Engineering: Foundation for Software Quality",
@@ -8337,6 +8230,40 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-28"
+  },
+  {
+   "id": "qsg-2027",
+   "acronyme": "QSG 2027",
+   "titre": "Quantum Science Generation 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-03",
+   "fin": "2027-05-07",
+   "ville": "Trento",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "matiere-condensee",
+    "quantique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.ectstar.eu/event/295/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3241200",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-11"
   },
   {
    "id": "kazanforum-2027",
@@ -9906,8 +9833,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-10",
-   "type_limite": "resume",
+   "date_limite": "2026-12-17",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -11991,10 +11918,10 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-10",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-05-23",
@@ -13554,6 +13481,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "aldm2027",
+   "acronyme": "ALDM2027",
+   "titre": "Axions and Light Dark Matter: From the Primordial Universe to the Lab",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-28",
+   "fin": "2027-07-02",
+   "ville": "Tsukuba",
+   "pays": "JP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules",
+    "quantique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://conference-indico.kek.jp/event/399/overview",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3240803",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-11"
   },
   {
    "id": "colt-2027",
