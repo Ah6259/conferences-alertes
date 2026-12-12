@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-11T06:00:00Z</updated>
+<updated>2026-12-12T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -97,12 +97,5 @@
 <link href="https://conferences.clicvia.com/conference/bigdata-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>14–17 Dec 2026 · Phoenix, United States · Deadline: 21 Aug 2026 · Official: https://bigdataieee.org/BigData2026/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/rtss-2026/</id>
-<title>RTSS 2026 — The IEEE Real-Time Systems Symposium</title>
-<link href="https://conferences.clicvia.com/conference/rtss-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>9–11 Dec 2026 · Yokohama, Japan · Deadline: 21 May 2026, 26 May 2026 · Official: https://2026.rtss.org/</summary>
 </entry>
 </feed>

@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-11T06:00:00Z</updated>
+<updated>2026-12-12T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sstd-2027/</id>
+<title>SSTD 2027 — International Symposium on Spatial and Temporal Data</title>
+<link href="https://conferences.clicvia.com/conference/sstd-2027/"/>
+<updated>2026-12-12T06:00:00Z</updated>
+<summary>1–3 Sep 2027 · Raleigh, United States · Deadline: 13 Dec 2026, 19 Dec 2026, 4 Apr 2027 · Official: https://sstdconf27.github.io/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/2027-cau-bsm-focus/</id>
+<title>2027 CAU BSM Focus — 2027 Chung-Ang University Beyond the Standard Model Focus Workshop</title>
+<link href="https://conferences.clicvia.com/conference/2027-cau-bsm-focus/"/>
+<updated>2026-12-12T06:00:00Z</updated>
+<summary>16–19 Feb 2027 · Seoul, South Korea · Deadline: see official website · Official: https://indico.cern.ch/event/1757789/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/aldm2027/</id>
 <title>ALDM2027 — Axions and Light Dark Matter: From the Primordial Universe to the Lab</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/wispp-2027/"/>
 <updated>2026-11-26T06:00:00Z</updated>
 <summary>1–12 Feb 2027 · Genf, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1683986/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/satml-2027/</id>
-<title>SATML 2027 — IEEE Conference on Secure and Trustworthy Machine Learning</title>
-<link href="https://conferences.clicvia.com/conference/satml-2027/"/>
-<updated>2026-11-25T06:00:00Z</updated>
-<summary>4–6 May 2027 · Reykjavik, Iceland · Deadline: 22 Sep 2026, 29 Sep 2026 · Official: https://satml.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/winter-workshop-on-geometry-mechanics-information-2027/</id>
-<title>Winter Workshop on Geometry, Mechanics, Information and Quantum Mechanics</title>
-<link href="https://conferences.clicvia.com/conference/winter-workshop-on-geometry-mechanics-information-2027/"/>
-<updated>2026-11-25T06:00:00Z</updated>
-<summary>18–22 Jan 2027 · Madrid, Spain · Deadline: see official website · Official: https://www.icmat.es/congresos/2027/GMIQM/index.php</summary>
 </entry>
 </feed>

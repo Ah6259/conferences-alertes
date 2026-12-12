@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-11T06:00:00Z</updated>
+<updated>2026-12-12T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/2027-cau-bsm-focus/</id>
+<title>2027 CAU BSM Focus — 2027 Chung-Ang University Beyond the Standard Model Focus Workshop</title>
+<link href="https://conferences.clicvia.com/conference/2027-cau-bsm-focus/"/>
+<updated>2026-12-12T06:00:00Z</updated>
+<summary>16–19 Feb 2027 · Seoul, South Korea · Deadline: see official website · Official: https://indico.cern.ch/event/1757789/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/aldm2027/</id>
 <title>ALDM2027 — Axions and Light Dark Matter: From the Primordial Universe to the Lab</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ctd2027/"/>
 <updated>2026-11-06T06:00:00Z</updated>
 <summary>26–30 Apr 2027 · Frascati, Italy · Deadline: see official website · Official: https://indico.cern.ch/event/1703755/overview</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/simulating-extreme-spacetimes-with-spec-and-2027/</id>
-<title>Simulating Extreme Spacetimes with SpEC and SpECTRE II: Summer school and developers’ meeting</title>
-<link href="https://conferences.clicvia.com/conference/simulating-extreme-spacetimes-with-spec-and-2027/"/>
-<updated>2026-11-04T06:00:00Z</updated>
-<summary>19–23 Jul 2027 · Providence, United States · Deadline: see official website · Official: https://icerm.brown.edu/program/topical_workshop/tw-27-ses2</summary>
 </entry>
 </feed>

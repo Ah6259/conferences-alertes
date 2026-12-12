@@ -5078,8 +5078,8 @@
 "chiffres": {
 "afrique": 1,
 "evenements": 53,
-"limites": 55,
-"limites_conferences": 44,
+"limites": 57,
+"limites_conferences": 45,
 "par_continent": {
 "afrique": 1,
 "amerique-nord": 9,
@@ -7367,6 +7367,36 @@
 "ville": "Athens"
 },
 {
+"acronyme": "SSTD",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-09-01",
+"domaines": [
+"informatique"
+],
+"fin": "2027-09-03",
+"id": "sstd-2027",
+"lien": "https://sstdconf27.github.io/",
+"limites": [
+{
+"date": "2026-12-13",
+"type": "resume"
+},
+{
+"date": "2026-12-19",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"donnees"
+],
+"titre": "International Symposium on Spatial and Temporal Data",
+"type": "conference",
+"ville": "Raleigh"
+},
+{
 "acronyme": "IntelliSys",
 "annee": 2027,
 "continent": "europe",
@@ -7498,7 +7528,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-11",
+"derniere_date": "2026-12-12",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

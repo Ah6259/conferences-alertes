@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-11T06:00:00Z</updated>
+<updated>2026-12-12T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sstd-2027/</id>
+<title>SSTD 2027 — International Symposium on Spatial and Temporal Data</title>
+<link href="https://conferences.clicvia.com/conference/sstd-2027/"/>
+<updated>2026-12-12T06:00:00Z</updated>
+<summary>1–3 Sep 2027 · Raleigh, United States · Deadline: 13 Dec 2026, 19 Dec 2026, 4 Apr 2027 · Official: https://sstdconf27.github.io/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iwqos-2027/</id>
 <title>IWQoS 2027 — IEEE/ACM International Symposium on Quality of Service</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/icic-2027/"/>
 <updated>2026-10-10T06:00:00Z</updated>
 <summary>22–26 Jul 2027 · Jinan, China · Deadline: 15 Mar 2027 · Official: https://ic-icc.cn/2027/index.php</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/eurovis-2027/</id>
-<title>EuroVis 2027 — Eurographics Conference on Visualization</title>
-<link href="https://conferences.clicvia.com/conference/eurovis-2027/"/>
-<updated>2026-10-10T06:00:00Z</updated>
-<summary>31 May – 4 Jun 2027 · Stuttgart, Germany · Deadline: 23 Nov 2026, 2 Dec 2026 · Official: https://eurovis27.github.io/web/</summary>
 </entry>
 </feed>

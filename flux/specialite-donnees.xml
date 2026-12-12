@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-donnees.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-donnees.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-11T06:00:00Z</updated>
+<updated>2026-12-12T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sstd-2027/</id>
+<title>SSTD 2027 — International Symposium on Spatial and Temporal Data</title>
+<link href="https://conferences.clicvia.com/conference/sstd-2027/"/>
+<updated>2026-12-12T06:00:00Z</updated>
+<summary>1–3 Sep 2027 · Raleigh, United States · Deadline: 13 Dec 2026, 19 Dec 2026, 4 Apr 2027 · Official: https://sstdconf27.github.io/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iswc-2027/</id>
 <title>ISWC 2027 — International Semantic Web Conference</title>
