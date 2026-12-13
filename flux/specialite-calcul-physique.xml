@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-calcul-physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-calcul-physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-12T06:00:00Z</updated>
+<updated>2026-12-13T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/susthep-2027/</id>
+<title>SustHEP 2027 — Sustainable High Energy Physics (HEP) conference 2027</title>
+<link href="https://conferences.clicvia.com/conference/susthep-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>28–30 Jun 2027 · United Kingdom · Deadline: see official website · Official: https://indico.global/e/susthep27</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/date-2027-2/</id>
 <title>DATE 2027 — Design, Automation and Test in Europe Conference — The European Event for Electronic System Design &amp; Test</title>
@@ -104,13 +111,6 @@
 <link href="https://conferences.clicvia.com/conference/qihep-2027-quantum-information-high-energy/"/>
 <updated>2026-10-30T06:00:00Z</updated>
 <summary>6–10 Jun 2027 · Evanston, United States · Deadline: see official website · Official: https://events.cels.anl.gov/event/961/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sim2science-ml-with-imperfect-scientific-models-2026/</id>
-<title>Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators</title>
-<link href="https://conferences.clicvia.com/conference/sim2science-ml-with-imperfect-scientific-models-2026/"/>
-<updated>2026-10-21T06:00:00Z</updated>
-<summary>12 Dec 2026 · Paris, France · Deadline: see official website · Official: https://www.sim2science.com/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/eps-hep-2027/</id>

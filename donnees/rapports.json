@@ -5077,14 +5077,14 @@
 "2026-12": {
 "chiffres": {
 "afrique": 1,
-"evenements": 53,
+"evenements": 52,
 "limites": 57,
 "limites_conferences": 45,
 "par_continent": {
 "afrique": 1,
 "amerique-nord": 9,
 "amerique-sud": 1,
-"asie": 27,
+"asie": 26,
 "europe": 13,
 "oceanie": 2
 },
@@ -5094,12 +5094,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 13,
+"physique": 12,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 52
+"presentiel": 51
 },
 "par_pays": {
 "AU": 2,
@@ -5114,7 +5114,7 @@
 "GB": 1,
 "HK": 1,
 "ID": 1,
-"IN": 3,
+"IN": 2,
 "IT": 2,
 "JP": 3,
 "MY": 2,
@@ -5145,7 +5145,7 @@
 "ihm": 1,
 "info-interdisciplinaire": 4,
 "instrumentation": 1,
-"matiere-condensee": 2,
+"matiere-condensee": 1,
 "medecine": 1,
 "nucleaire": 2,
 "particules": 7,
@@ -5160,7 +5160,7 @@
 },
 "par_type": {
 "atelier": 6,
-"conference": 47
+"conference": 46
 },
 "pays": 25,
 "themes_site": 6,
@@ -5805,27 +5805,6 @@
 "titre": "9th Annual Workshop for Machine Learning and the Physical Sciences",
 "type": "atelier",
 "ville": "Atlanta"
-},
-{
-"acronyme": "ICC 2026",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-12",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-15",
-"id": "icc-2026",
-"lien": "https://www.iccindia.in/",
-"limites": [],
-"mode": "presentiel",
-"pays": "IN",
-"specialites": [
-"matiere-condensee"
-],
-"titre": "6th International Conference on Condensed Matter & Applied Physics",
-"type": "conference",
-"ville": "Bikaner"
 },
 {
 "acronyme": "",
@@ -6668,11 +6647,11 @@
 "lien": "https://www.ets2027.co.uk/",
 "limites": [
 {
-"date": "2026-12-08",
+"date": "2026-12-15",
 "type": "resume"
 },
 {
-"date": "2026-12-15",
+"date": "2026-12-22",
 "type": "article"
 }
 ],
@@ -7528,7 +7507,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-12",
+"derniere_date": "2026-12-13",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

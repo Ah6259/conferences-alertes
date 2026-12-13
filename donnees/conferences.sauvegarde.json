@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-12 20:44",
- "derniere_lecture_reussie": "2026-12-12 20:44",
+ "mis_a_jour": "2026-12-13 20:10",
+ "derniere_lecture_reussie": "2026-12-13 20:10",
  "dernier_passage": {
-  "date": "2026-12-12 20:44",
+  "date": "2026-12-13 20:10",
   "reussi": true
  },
  "statut_source": {
@@ -15,17 +15,17 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 247,
-   "brutes": 2395,
-   "derniere_reussite": "2026-12-12 20:44",
+   "nombre": 250,
+   "brutes": 2398,
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
   "hf": {
    "etat": "ok",
-   "nombre": 18,
+   "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
@@ -49,231 +49,38 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
   },
   "robo": {
    "etat": "ok",
-   "nombre": 17,
+   "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 152,
-   "brutes": 175,
-   "derniere_reussite": "2026-12-12 20:44",
+   "nombre": 151,
+   "brutes": 174,
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 46,
+   "nombre": 45,
    "brutes": 71,
-   "derniere_reussite": "2026-12-12 20:44",
+   "derniere_reussite": "2026-12-13 20:10",
    "raison": "",
    "depuis": ""
   }
  },
  "nombre": 473,
  "conferences": [
-  {
-   "id": "neurips-2026",
-   "acronyme": "NeurIPS",
-   "titre": "Conference on Neural Information Processing Systems",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-06",
-   "fin": "2026-12-12",
-   "ville": "International Convention Centre",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "informatique",
-    "ingenierie"
-   ],
-   "specialites": [
-    "ia-apprentissage",
-    "robotique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-05-04",
-     "type": "resume",
-     "libelle": "Abstract registration deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-06",
-     "type": "article",
-     "libelle": "Paper submission deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-06",
-     "type": "autre",
-     "libelle": "Supplementary materials deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-22",
-     "type": "autre",
-     "libelle": "Reviews released to authors",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-27",
-     "type": "autre",
-     "libelle": "Author + Reviewer + AC Discussion Period starts",
-     "heure": "00:00",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-08-03",
-     "type": "autre",
-     "libelle": "Author + Reviewer + AC Discussion Period ends",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-09-24",
-     "type": "autre",
-     "libelle": "Author notification",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://neurips.cc/",
-   "rang": "CCF A",
-   "sources": [
-    "hf",
-    "robo"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "afbc-2026",
-   "acronyme": "AFBC 2026",
-   "titre": "39th Australasian Finance and Banking Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-10",
-   "fin": "2026-12-12",
-   "ville": "Sydney",
-   "pays": "AU",
-   "mode": "presentiel",
-   "continent": "oceanie",
-   "domaines": [
-    "finance"
-   ],
-   "specialites": [
-    "banque"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-10",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.unsw.edu.au/business/our-research/research-centres-institutes/institute-of-global-finance/annual-australasian-finance-and-banking-conference/39th-australasian-finance-and-banking-conference",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://www.unsw.edu.au/business/our-research/research-centres-institutes/institute-of-global-finance/annual-australasian-finance-and-banking-conference/39th-australasian-finance-and-banking-conference",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "icc-2026",
-   "acronyme": "ICC 2026",
-   "titre": "6th International Conference on Condensed Matter & Applied Physics",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-12",
-   "fin": "2026-12-15",
-   "ville": "Bikaner",
-   "pays": "IN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "matiere-condensee"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.iccindia.in/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3125870",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "sim2science-ml-with-imperfect-scientific-models-2026",
-   "acronyme": "",
-   "titre": "Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "ville": "Paris",
-   "pays": "FR",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "calcul-physique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.sim2science.com/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3216591",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-21"
-  },
   {
    "id": "4th-hot-qcd-matter-2026",
    "acronyme": "",
@@ -5226,10 +5033,10 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-12",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-12",
@@ -9754,19 +9561,19 @@
     "systemes"
    ],
    "date_limite": "2026-12-15",
-   "type_limite": "article",
+   "type_limite": "resume",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2026-12-08",
+     "date": "2026-12-15",
      "type": "resume",
      "libelle": "Abstract · Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE a",
      "heure": "23:59",
      "fuseau": "AoE"
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "type": "article",
      "libelle": "Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are reposito",
      "heure": "23:59",
@@ -13561,6 +13368,41 @@
    "ajoute_le": "2026-11-18"
   },
   {
+   "id": "susthep-2027",
+   "acronyme": "SustHEP 2027",
+   "titre": "Sustainable High Energy Physics (HEP) conference 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-28",
+   "fin": "2027-06-30",
+   "ville": "",
+   "pays": "GB",
+   "mode": "en-ligne",
+   "continent": "en-ligne",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "instrumentation",
+    "astro",
+    "calcul-physique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.global/e/susthep27",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3241359",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-13"
+  },
+  {
    "id": "synergies-in-non-equilibrium-qft-from-heavy-ions-2027",
    "acronyme": "",
    "titre": "Synergies in non-equilibrium QFT: from heavy ions to the cosmos",
@@ -16448,6 +16290,39 @@
    "ajoute_le": "2026-11-26"
   },
   {
+   "id": "uai-2027",
+   "acronyme": "UAI",
+   "titre": "Conference on Uncertainty in Artificial Intelligence",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-17",
+   "fin": "2027-08-19",
+   "ville": "Toronto",
+   "pays": "CA",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ia-apprentissage"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.auai.org/uai2027/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-13"
+  },
+  {
    "id": "icdar-2027",
    "acronyme": "ICDAR",
    "titre": "International Conference on Document Analysis and Recognition",
@@ -19066,6 +18941,47 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "prcv-2027",
+   "acronyme": "PRCV",
+   "titre": "Chinese Conference on Pattern Recognition and Computer Vision",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-15",
+   "fin": "2027-10-17",
+   "ville": "Dunhuang",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "graphisme"
+   ],
+   "date_limite": "2027-06-10",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC+8",
+   "dates_limites": [
+    {
+     "date": "2027-06-10",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC+8"
+    }
+   ],
+   "lien": "https://www.prcv.cn/",
+   "rang": "CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-13"
+  },
+  {
    "id": "securecomm-2027",
    "acronyme": "SecureComm",
    "titre": "International Conference on Security and Privacy in Communication Networks",
@@ -19505,6 +19421,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-09"
+  },
+  {
+   "id": "ieee-vis-2027",
+   "acronyme": "IEEE VIS",
+   "titre": "IEEE Visualization Conference",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-07",
+   "fin": "2027-11-12",
+   "ville": "Chicago",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "graphisme"
+   ],
+   "date_limite": "2027-03-21",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-21",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-03-31",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://ieeevis.org/year/2027/welcome/",
+   "rang": "CORE A · CCF A",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-13"
   },
   {
    "id": "acm-mm-2027",

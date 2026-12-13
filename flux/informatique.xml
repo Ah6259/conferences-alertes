@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-12T06:00:00Z</updated>
+<updated>2026-12-13T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ieee-vis-2027/</id>
+<title>IEEE VIS 2027 — IEEE Visualization Conference</title>
+<link href="https://conferences.clicvia.com/conference/ieee-vis-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>7–12 Nov 2027 · Chicago, United States · Deadline: 21 Mar 2027, 31 Mar 2027 · Official: https://ieeevis.org/year/2027/welcome/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/prcv-2027/</id>
+<title>PRCV 2027 — Chinese Conference on Pattern Recognition and Computer Vision</title>
+<link href="https://conferences.clicvia.com/conference/prcv-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>15–17 Oct 2027 · Dunhuang, China · Deadline: 10 Jun 2027 · Official: https://www.prcv.cn/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/uai-2027/</id>
+<title>UAI 2027 — Conference on Uncertainty in Artificial Intelligence</title>
+<link href="https://conferences.clicvia.com/conference/uai-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>17–19 Aug 2027 · Toronto, Canada · Deadline: see official website · Official: https://www.auai.org/uai2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/sstd-2027/</id>
 <title>SSTD 2027 — International Symposium on Spatial and Temporal Data</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/kr-2027/"/>
 <updated>2026-10-11T06:00:00Z</updated>
 <summary>21–24 Sep 2027 · Buenos Aires, Argentina · Deadline: 23 Apr 2027, 28 Apr 2027 · Official: https://kr.org/KR2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icip-2027/</id>
-<title>ICIP 2027 — The IEEE International Conference on Image Processing</title>
-<link href="https://conferences.clicvia.com/conference/icip-2027/"/>
-<updated>2026-10-10T06:00:00Z</updated>
-<summary>29 Nov – 3 Dec 2027 · Singapore · Deadline: 31 Mar 2027 · Official: https://2027.ieeeicip.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icdm-2027/</id>
-<title>ICDM 2027 — IEEE International Conference on Data Mining</title>
-<link href="https://conferences.clicvia.com/conference/icdm-2027/"/>
-<updated>2026-10-10T06:00:00Z</updated>
-<summary>15–18 Nov 2027 · Brisbane, Australia · Deadline: 6 Jun 2027 · Official: https://icdm2027-website.onrender.com/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icic-2027/</id>
-<title>ICIC 2027 — International Conference on Intelligent Computing</title>
-<link href="https://conferences.clicvia.com/conference/icic-2027/"/>
-<updated>2026-10-10T06:00:00Z</updated>
-<summary>22–26 Jul 2027 · Jinan, China · Deadline: 15 Mar 2027 · Official: https://ic-icc.cn/2027/index.php</summary>
 </entry>
 </feed>

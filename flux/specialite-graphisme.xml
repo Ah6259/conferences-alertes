@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-graphisme.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-graphisme.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-12T06:00:00Z</updated>
+<updated>2026-12-13T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ieee-vis-2027/</id>
+<title>IEEE VIS 2027 — IEEE Visualization Conference</title>
+<link href="https://conferences.clicvia.com/conference/ieee-vis-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>7–12 Nov 2027 · Chicago, United States · Deadline: 21 Mar 2027, 31 Mar 2027 · Official: https://ieeevis.org/year/2027/welcome/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/prcv-2027/</id>
+<title>PRCV 2027 — Chinese Conference on Pattern Recognition and Computer Vision</title>
+<link href="https://conferences.clicvia.com/conference/prcv-2027/"/>
+<updated>2026-12-13T06:00:00Z</updated>
+<summary>15–17 Oct 2027 · Dunhuang, China · Deadline: 10 Jun 2027 · Official: https://www.prcv.cn/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/pg-2027/</id>
 <title>PG 2027 — Pacific Graphics, The Pacific Conference on Computer Graphics and Applications</title>
