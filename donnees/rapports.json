@@ -5077,15 +5077,15 @@
 "2026-12": {
 "chiffres": {
 "afrique": 1,
-"evenements": 52,
+"evenements": 50,
 "limites": 57,
 "limites_conferences": 45,
 "par_continent": {
 "afrique": 1,
 "amerique-nord": 9,
 "amerique-sud": 1,
-"asie": 26,
-"europe": 13,
+"asie": 25,
+"europe": 12,
 "oceanie": 2
 },
 "par_domaine": {
@@ -5094,12 +5094,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 12,
+"physique": 10,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 51
+"presentiel": 49
 },
 "par_pays": {
 "AU": 2,
@@ -5111,10 +5111,9 @@
 "EG": 1,
 "ES": 1,
 "FR": 3,
-"GB": 1,
 "HK": 1,
 "ID": 1,
-"IN": 2,
+"IN": 1,
 "IT": 2,
 "JP": 3,
 "MY": 2,
@@ -5147,10 +5146,10 @@
 "instrumentation": 1,
 "matiere-condensee": 1,
 "medecine": 1,
-"nucleaire": 2,
-"particules": 7,
+"nucleaire": 1,
+"particules": 6,
 "physique-theorique": 1,
-"quantique": 2,
+"quantique": 1,
 "reseaux": 4,
 "robotique": 3,
 "securite": 4,
@@ -5160,9 +5159,9 @@
 },
 "par_type": {
 "atelier": 6,
-"conference": 46
+"conference": 44
 },
-"pays": 25,
+"pays": 24,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -5828,28 +5827,6 @@
 "ville": "Paris"
 },
 {
-"acronyme": "",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-13",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-15",
-"id": "4th-hot-qcd-matter-2026",
-"lien": "https://indico.global/event/18540/",
-"limites": [],
-"mode": "presentiel",
-"pays": "IN",
-"specialites": [
-"particules",
-"nucleaire"
-],
-"titre": "4th Hot QCD Matter Conference",
-"type": "conference",
-"ville": "IISER Tirupati"
-},
-{
 "acronyme": "INDOCRYPT",
 "annee": 2026,
 "continent": "asie",
@@ -5869,27 +5846,6 @@
 "titre": "International Conference on Cryptology in India",
 "type": "conference",
 "ville": "Bengaluru"
-},
-{
-"acronyme": "QAI2026",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-12-13",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-16",
-"id": "qai2026",
-"lien": "https://attend.ieee.org/qai-2026/",
-"limites": [],
-"mode": "presentiel",
-"pays": "GB",
-"specialites": [
-"quantique"
-],
-"titre": "2nd IEEE International Conference on Quantum Artificial Intelligence",
-"type": "conference",
-"ville": "Nottingham"
 },
 {
 "acronyme": "SIGIR-AP",

@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-13T06:00:00Z</updated>
+<updated>2026-12-14T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/rqi-north-2027/</id>
+<title>RQI-North 2027 — 17th Relativistic Quantum Information-North 2027</title>
+<link href="https://conferences.clicvia.com/conference/rqi-north-2027/"/>
+<updated>2026-12-14T06:00:00Z</updated>
+<summary>28 Jun – 2 Jul 2027 · València, Spain · Deadline: see official website · Official: https://eventos.adeit.es/160867</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sm-lhc-2027/</id>
+<title>SM@LHC 2027 — Standard Model at the LHC 2027</title>
+<link href="https://conferences.clicvia.com/conference/sm-lhc-2027/"/>
+<updated>2026-12-14T06:00:00Z</updated>
+<summary>26–29 Apr 2027 · Cracow, Poland · Deadline: see official website · Official: https://indico.cern.ch/e/SMatLHC2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/susthep-2027/</id>
 <title>SustHEP 2027 — Sustainable High Energy Physics (HEP) conference 2027</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/kitp-program-merging-strong-field-and-2028/"/>
 <updated>2026-11-07T06:00:00Z</updated>
 <summary>8 May – 22 Jun 2028 · Santa Barbara, United States · Deadline: see official website · Official: https://www.kitp.ucsb.edu/activities/PERFECTWAVE28</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mt30-2027/</id>
-<title>MT30 2027 — 30th International Conference on Magnet Technology</title>
-<link href="https://conferences.clicvia.com/conference/mt30-2027/"/>
-<updated>2026-11-07T06:00:00Z</updated>
-<summary>3–8 Oct 2027 · Bexco, South Korea · Deadline: see official website · Official: https://mt-30.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/eucas-2027/</id>
-<title>EUCAS 2027 — 18th European Conference on Applied Superconductivity</title>
-<link href="https://conferences.clicvia.com/conference/eucas-2027/"/>
-<updated>2026-11-07T06:00:00Z</updated>
-<summary>5–7 Sep 2027 · Heidelberg, Germany · Deadline: see official website · Official: https://eucas2027.esas.org/</summary>
 </entry>
 </feed>

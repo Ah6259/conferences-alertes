@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-13T06:00:00Z</updated>
+<updated>2026-12-14T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sm-lhc-2027/</id>
+<title>SM@LHC 2027 — Standard Model at the LHC 2027</title>
+<link href="https://conferences.clicvia.com/conference/sm-lhc-2027/"/>
+<updated>2026-12-14T06:00:00Z</updated>
+<summary>26–29 Apr 2027 · Cracow, Poland · Deadline: see official website · Official: https://indico.cern.ch/e/SMatLHC2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/2027-cau-bsm-focus/</id>
 <title>2027 CAU BSM Focus — 2027 Chung-Ang University Beyond the Standard Model Focus Workshop</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-loop-integrals-for-2027/"/>
 <updated>2026-10-20T06:00:00Z</updated>
 <summary>15–19 Mar 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/476/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/psr2027/</id>
-<title>PSR2027 — Parton Showers and Resummation</title>
-<link href="https://conferences.clicvia.com/conference/psr2027/"/>
-<updated>2026-10-14T06:00:00Z</updated>
-<summary>18–21 May 2027 · Amsterdam, Netherlands · Deadline: see official website · Official: https://indico.cern.ch/event/1741750/</summary>
 </entry>
 </feed>

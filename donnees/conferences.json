@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-13 20:10",
- "derniere_lecture_reussie": "2026-12-13 20:10",
+ "mis_a_jour": "2026-12-14 21:59",
+ "derniere_lecture_reussie": "2026-12-14 21:59",
  "dernier_passage": {
-  "date": "2026-12-13 20:10",
+  "date": "2026-12-14 21:59",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 250,
    "brutes": 2398,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
    "nombre": 151,
-   "brutes": 174,
-   "derniere_reussite": "2026-12-13 20:10",
+   "brutes": 173,
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   },
@@ -74,47 +74,13 @@
    "etat": "ok",
    "nombre": 45,
    "brutes": 71,
-   "derniere_reussite": "2026-12-13 20:10",
+   "derniere_reussite": "2026-12-14 21:59",
    "raison": "",
    "depuis": ""
   }
  },
  "nombre": 473,
  "conferences": [
-  {
-   "id": "4th-hot-qcd-matter-2026",
-   "acronyme": "",
-   "titre": "4th Hot QCD Matter Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-13",
-   "fin": "2026-12-15",
-   "ville": "IISER Tirupati",
-   "pays": "IN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "nucleaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.global/event/18540/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3208118",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "indocrypt-2026",
    "acronyme": "INDOCRYPT",
@@ -155,39 +121,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "qai2026",
-   "acronyme": "QAI2026",
-   "titre": "2nd IEEE International Conference on Quantum Artificial Intelligence",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-13",
-   "fin": "2026-12-16",
-   "ville": "Nottingham",
-   "pays": "GB",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "quantique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://attend.ieee.org/qai-2026/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3213100",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-27"
   },
   {
    "id": "sigir-ap-2026",
@@ -7426,6 +7359,39 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "sm-lhc-2027",
+   "acronyme": "SM@LHC",
+   "titre": "Standard Model at the LHC 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-04-26",
+   "fin": "2027-04-29",
+   "ville": "Cracow",
+   "pays": "PL",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/e/SMatLHC2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3114982",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-14"
+  },
+  {
    "id": "fg-2027",
    "acronyme": "FG",
    "titre": "International Conference on Automatic Face and Gesture Recognition",
@@ -10466,10 +10432,10 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "2026-12-13",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-09",
@@ -13325,6 +13291,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-20"
+  },
+  {
+   "id": "rqi-north-2027",
+   "acronyme": "RQI-North 2027",
+   "titre": "17th Relativistic Quantum Information-North 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-28",
+   "fin": "2027-07-02",
+   "ville": "València",
+   "pays": "ES",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "quantique",
+    "matiere-condensee"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://eventos.adeit.es/160867",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3242046",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-14"
   },
   {
    "id": "sigops-atc-2027",
@@ -16307,11 +16308,19 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-02-26",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-26",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://www.auai.org/uai2027/",
    "rang": "CORE A · CCF B",
    "sources": [
@@ -16772,11 +16781,26 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-04-01",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-04-01",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-08",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://recsys.acm.org/recsys27/",
    "rang": "CORE A · CCF B",
    "sources": [
@@ -16936,11 +16960,19 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-03-16",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-16",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://e-nns.org/icann2027/",
    "rang": "CORE C · CCF C",
    "sources": [
@@ -17134,11 +17166,26 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-03-05",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-05",
+     "type": "resume",
+     "libelle": "Abstract · Research track",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-03-12",
+     "type": "article",
+     "libelle": "Research track",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://ecmlpkdd.org/2027/",
    "rang": "CORE A · CCF B",
    "sources": [
@@ -17242,8 +17289,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-13",
-   "type_limite": "resume",
+   "date_limite": "2026-12-19",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [

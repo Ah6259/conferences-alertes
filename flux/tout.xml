@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-13T06:00:00Z</updated>
+<updated>2026-12-14T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/rqi-north-2027/</id>
+<title>RQI-North 2027 — 17th Relativistic Quantum Information-North 2027</title>
+<link href="https://conferences.clicvia.com/conference/rqi-north-2027/"/>
+<updated>2026-12-14T06:00:00Z</updated>
+<summary>28 Jun – 2 Jul 2027 · València, Spain · Deadline: see official website · Official: https://eventos.adeit.es/160867</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sm-lhc-2027/</id>
+<title>SM@LHC 2027 — Standard Model at the LHC 2027</title>
+<link href="https://conferences.clicvia.com/conference/sm-lhc-2027/"/>
+<updated>2026-12-14T06:00:00Z</updated>
+<summary>26–29 Apr 2027 · Cracow, Poland · Deadline: see official website · Official: https://indico.cern.ch/e/SMatLHC2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ieee-vis-2027/</id>
 <title>IEEE VIS 2027 — IEEE Visualization Conference</title>
@@ -26,7 +40,7 @@
 <title>UAI 2027 — Conference on Uncertainty in Artificial Intelligence</title>
 <link href="https://conferences.clicvia.com/conference/uai-2027/"/>
 <updated>2026-12-13T06:00:00Z</updated>
-<summary>17–19 Aug 2027 · Toronto, Canada · Deadline: see official website · Official: https://www.auai.org/uai2027/</summary>
+<summary>17–19 Aug 2027 · Toronto, Canada · Deadline: 26 Feb 2027 · Official: https://www.auai.org/uai2027/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/susthep-2027/</id>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/6th-joint-ictp-trieste-ictp-saifr-cosmology-2027/"/>
 <updated>2026-11-26T06:00:00Z</updated>
 <summary>26 Jul – 6 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/electron-ion-collider-as-a-probe-of-quantum-2027-2/</id>
-<title>Electron-Ion Collider as a Probe of Quantum Chromodynamics (Workshop)</title>
-<link href="https://conferences.clicvia.com/conference/electron-ion-collider-as-a-probe-of-quantum-2027-2/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>19–21 May 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/weic2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/electron-ion-collider-as-a-probe-of-quantum-2027/</id>
-<title>Electron-Ion Collider as a Probe of Quantum Chromodynamics (School)</title>
-<link href="https://conferences.clicvia.com/conference/electron-ion-collider-as-a-probe-of-quantum-2027/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>17–19 May 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/seic2027/</summary>
 </entry>
 </feed>
