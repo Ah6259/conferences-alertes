@@ -70,44 +70,21 @@
   // E-mail automatique (A.17) EN SERVICE depuis le 25/11/2026 ; false = phrases [data-email-auto] cachées et rien envoyé
   var EMAIL_AUTO = true;
   var EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  /* CE.FORMULAIRES (10/12/2026, oui d'Ahmed) : étapes du formulaire d'alertes comptées dans GoatCounter (événements, comme les « envoi-… »
-     des annuaires) : « formulaire-alertes-commence@conferences » au 1er champ touché (une fois par page) et « envoi-alertes-<formule>@conferences »
-     quand l'inscription part (robot du champ piège : rien). Rien de personnel. Bilan hebdo du cercle : envois / clics vers les alertes. */
-  var CE_SITE = "conferences";
-  function ceCompter(path, title) {
-    try { if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: path, title: title, event: true }); } catch (x) {}
-  }
-  function ceBrancher() {
-    var f = document.getElementById("abo-form");
-    if (!f || f.getAttribute("data-ce-etapes")) return;
-    f.setAttribute("data-ce-etapes", "1");
-    var vu = false;
-    function debut() { if (vu) return; vu = true; ceCompter("formulaire-alertes-commence@" + CE_SITE, "Formulaire d'alertes commencé"); }
-    f.addEventListener("input", debut);
-    f.addEventListener("change", debut);
-  }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ceBrancher); else ceBrancher();
-  function ceEnvoi(c) {
-    var piege = c && c.form && c.form.querySelector('[name="_gotcha"]');
-    if (piege && piege.value) return;
-    var fo = String((c && c.formule) || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "sans-formule";
-    ceCompter("envoi-alertes-" + fo + "@" + CE_SITE, "Formulaire d'alertes envoyé (" + fo + ")");
-  }
+  /* § 87 (14/12/2026) : les étapes du formulaire (commencé, envoyé) sont comptées par le module commun (mêmes noms d'événements
+     qu'avant : formulaire-alertes-commence@conferences, envoi-alertes-gratuit@conferences). Nom, téléphone, e-mail d'abord ; institution
+     et pays ensuite ; spécialités PLIÉES : aucune cochée = toutes. */
+  function toutesLesSpecs(f) { return (f.getAttribute("data-specs") || "").split(",").filter(Boolean); }
   PC.brancher({
     site: "conferences",                            // clé du site dans email-clients/sites.json (e-mail automatique)
     type: "alertes-gratuit",                        // alertes sur Telegram, gratuites pour commencer (pas de code à taper sur le site)
     langues: ["en", "fr", "ar"],                    // 1re = langue d'une page sans langue connue
     nomSite: { fr: "Radar des conférences", en: "Conference Radar", ar: "رادار المؤتمرات" },
     emailAuto: EMAIL_AUTO,
-    apresEnvoi: ceEnvoi,                            // CE.FORMULAIRES : « formulaire envoyé » compté (voir plus haut)
     ids: { form: "abo-form", statut: "abo-status", apres: "apres-abo", attente: "abo-attente", nouvelle: "abo-nouvelle" },
     code: { alphabet: "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", longueur: 6 },
     formules: { "1 mois": { fr: "1 mois", en: "1 month", ar: "شهر" }, "1 an": { fr: "1 an", en: "1 year", ar: "سنة" } },
     telephone: "international",
-    etapes: ["nom",
-      function (c) { return c.val("etablissement") ? null : { fr: "Indiquez votre université ou institution.", en: "Enter your university or institution.", ar: "اكتب جامعتك أو مؤسستك.", champ: "etablissement" }; },
-      function (c) { return c.val("pays") ? null : { fr: "Indiquez votre pays.", en: "Enter your country.", ar: "اكتب بلدك.", champ: "pays" }; },
-      "telephone",
+    etapes: ["nom", "telephone",
       // e-mail : même message vide ou invalide (« … : vous y recevez votre code et le lien Telegram. » quand l'e-mail automatique marche)
       function (c) {
         if (EMAIL_OK.test(c.email)) return null;
@@ -115,7 +92,8 @@
           ? { fr: "Indiquez une adresse e-mail valide : vous y recevez votre code et le lien Telegram.", en: "Enter a valid e-mail address: you receive your code and the Telegram link there.", ar: "اكتب بريدًا إلكترونيًا صحيحًا: يصلك عليه رمزك ورابط تيليغرام.", champ: "email" }
           : { fr: "Indiquez une adresse e-mail valide.", en: "Enter a valid e-mail address.", ar: "اكتب بريدًا إلكترونيًا صحيحًا.", champ: "email" };
       },
-      function (c) { return c.extra.specs.length ? null : { fr: "Cochez au moins une spécialité.", en: "Tick at least one specialty.", ar: "اختر تخصصًا واحدًا على الأقل." }; },
+      function (c) { return c.val("etablissement") ? null : { fr: "Indiquez votre université ou institution.", en: "Enter your university or institution.", ar: "اكتب جامعتك أو مؤسستك.", champ: "etablissement" }; },
+      function (c) { return c.val("pays") ? null : { fr: "Indiquez votre pays.", en: "Enter your country.", ar: "اكتب بلدك.", champ: "pays" }; },
       "conditions"],
     // 28/11/2026 (règle commune § 71) : venu d'une page spécialité ou domaine (abonnement/?specialite=…  ou  ?domaine=…) -> ces
     // spécialités sont déjà cochées (domaine = toutes ses spécialités). Seules les cases qui existent sont cochées : valeur inconnue ignorée.
@@ -128,7 +106,8 @@
       for (var i = 0; i < cases.length; i++)
         if (specs.indexOf(cases[i].value) >= 0 || doms.indexOf(cases[i].getAttribute("data-domaine") || "") >= 0) { cases[i].checked = true; fait = true; }
       choixSpecs(form);
-      var info = document.getElementById("abo-repris");
+      var info = document.getElementById("abo-repris"), pli = document.getElementById("abo-choix-pli");
+      if (fait && pli) pli.open = true;                // choix repris d'une autre page : montrés
       if (fait && info) {
         info.hidden = false;
         // l'arrivée sur #inscription a lieu avant la fin du chargement : on montre la phrase une fois la page prête
@@ -137,7 +116,10 @@
       }
     },
     // champs du site : spécialités cochées
-    lire:function (c) { c.extra.specs = PC.coches(c.form, "specialites"); },
+    lire:function (c) {
+      c.extra.specs = PC.coches(c.form, "specialites");
+      if (!c.extra.specs.length) c.extra.specs = toutesLesSpecs(c.form);       // § 87 : rien coché = toutes les spécialités
+    },
     // lien Telegram qui contient les choix (vide si le robot n'est pas réglé) : le robot crée l'inscription
     telegram: function (c) {
       var f = c.form, robot = f.getAttribute("data-robot");

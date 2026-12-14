@@ -315,6 +315,10 @@ html[dir="rtl"] .abo input[type=email],html[dir="rtl"] .abo input[name=telephone
 .abo input:focus{outline:0;border-color:var(--bleu);box-shadow:0 0 0 4px var(--bleu-clair)}
 .abo fieldset{border:0;margin:8px 0 0;padding:0;min-width:0}
 .abo legend{font-weight:800;font-size:14.5px;padding:0;margin:0 0 6px}
+/* § 87 (14/12/2026) : choix détaillés PLIÉS sous les 3 cases (nom, téléphone, e-mail) ; rien coché = tous */
+.abo-plie{margin:12px 0;border:1.5px solid var(--ligne);border-radius:12px;padding:0 12px;background:var(--bg)}
+.abo-plie>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:800;color:var(--bleu)}
+.abo-plie[open]{padding-bottom:10px}
 .abo .cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
 .abo .groupe{grid-column:1 / -1;font-size:12.5px;font-weight:800;color:var(--doux);text-transform:uppercase;letter-spacing:.03em;margin:6px 0 0}
 .abo .case{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;min-width:0;cursor:pointer}

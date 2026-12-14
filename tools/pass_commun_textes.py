@@ -234,6 +234,36 @@ def verifier_page(html, parcours, nom="page", paiement=None):
                 pb.append(f"{nom} : texte commun « {t[:50]} » écrit hors d'un élément data-pc=\"{cle}\"")
     if WA_TEXTE.search(html):
         pb.append(f"{nom} : lien WhatsApp avec un message écrit dans la page (le module l'écrit : href=\"https://wa.me/21624321390\")")
+    pb += verifier_formulaire(html, nom)
+    return pb
+
+
+# § 87 (14/12/2026) : formulaire d'achat COURT et sans nom technique (même contrôle que verifierFormulaire de pass_commun_textes.mjs)
+TECHNIQUES = re.compile(r"\b(formspree|resend)\b", re.I)
+
+
+def texte_visible(html):
+    html = re.sub(r"<!--[\s\S]*?-->", " ", html)
+    html = re.sub(r"<(script|style|noscript)\b[\s\S]*?</\1>", " ", html, flags=re.I)
+    return re.sub(r"<[^>]*>", " ", html)
+
+
+def verifier_formulaire(html, nom="page"):
+    pb = []
+    m = TECHNIQUES.search(texte_visible(html))
+    if m:
+        pb.append(f"{nom} : nom technique « {m.group(1)} » dans le texte visible (§ 87 : le retirer ; texte commun data-pc=\"donneesForm\")")
+    for f in re.findall(r"<form\b[\s\S]*?</form>", html, flags=re.I):
+        if not re.search(r'\bname="nom"', f):
+            continue
+        cases = [x for x in re.findall(r"<(?:input|select|textarea)\b[^>]*>", f, flags=re.I)
+                 if not re.search(r'\btype="(hidden|checkbox|radio|submit|button)"', x, flags=re.I) and not re.search(r'\bname="_gotcha"', x)]
+        noms = [(re.search(r'\bname="([^"]*)"', x) or [None, ""])[1] for x in cases]
+        if ",".join(noms[:3]) != "nom,telephone,email":
+            pb.append(f"{nom} : formulaire d'achat : les 3 premières cases doivent être nom, telephone, email (§ 87), trouvé « {', '.join(noms[:3])} »")
+        bt = re.search(r'<button\b[^>]*type="submit"[^>]*>[\s\S]*?</button>', f, flags=re.I)
+        if not bt or 'data-pc="boutonCommande"' not in bt.group(0):
+            pb.append(f"{nom} : formulaire d'achat : bouton d'envoi sans le texte commun data-pc=\"boutonCommande\" (« Recevoir mon code — rien à payer maintenant », § 87)")
     return pb
 
 

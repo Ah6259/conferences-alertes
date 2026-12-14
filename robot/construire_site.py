@@ -659,7 +659,7 @@ AVIS = """<section class="carte avis" id="avis" aria-labelledby="avis-titre">
       <button type="submit" class="avis-envoyer"><span data-l="fr">Envoyer</span><span data-l="en">Send</span><span data-l="ar">إرسال</span></button>
       <span id="avis-status" role="status" aria-live="polite"></span>
     </div>
-    <p class="avis-mention"><span data-l="fr">Votre avis est envoyé au créateur du site (service Formspree). Rien n&#39;est envoyé sans clic sur « Envoyer ».</span><span data-l="en">Your feedback is sent to the site owner (Formspree service). Nothing is sent until you press “Send”.</span><span data-l="ar">يُرسل رأيك إلى صاحب الموقع (خدمة ⁨Formspree⁩). لا يُرسل أي شيء دون الضغط على «إرسال».</span></p>
+    <p class="avis-mention"><span data-l="fr">Votre avis est envoyé au créateur du site. Rien n&#39;est envoyé sans clic sur « Envoyer ».</span><span data-l="en">Your feedback is sent to the site owner. Nothing is sent until you press “Send”.</span><span data-l="ar">يُرسل رأيك إلى صاحب الموقع. لا يُرسل أي شيء دون الضغط على «إرسال».</span></p>
   </form>
 </section>"""
 
@@ -1200,28 +1200,28 @@ def pages_abonnement(confs, adr, v, etat):
     <p class="avert abo-repris" id="abo-repris" hidden>{L("Vos choix de la page précédente sont déjà cochés plus bas (spécialités) : vérifiez-les, puis remplissez le reste.", "Your choices from the previous page are already ticked below (specialties): check them, then fill in the rest.", "اختياراتك من الصفحة السابقة محدّدة أسفله (التخصصات): تحقّق منها ثم أكمل الباقي.")}</p>
     <label class="abo-etiquette" for="abo-nom">{L("Votre nom", "Your name", "اسمك")}</label>
     <input id="abo-nom" name="nom" required maxlength="100" autocomplete="name">
-    <label class="abo-etiquette" for="abo-etab">{L("Université ou institution", "University or institution", "الجامعة أو المؤسسة")}</label>
-    <input id="abo-etab" name="etablissement" required maxlength="140" autocomplete="organization">
-    <label class="abo-etiquette" for="abo-pays">{L("Pays", "Country", "البلد")}</label>
-    <input id="abo-pays" name="pays" required maxlength="60" autocomplete="country-name">
     <label class="abo-etiquette" for="abo-tel">{L("Téléphone (WhatsApp ou Telegram, avec l'indicatif)", "Phone (WhatsApp or Telegram, with country code)", "الهاتف (واتساب أو تيليغرام، مع رمز البلد)")}</label>
     <input id="abo-tel" name="telephone" required inputmode="tel" maxlength="20" autocomplete="tel" placeholder="+216 24 321 390">
     <label class="abo-etiquette" for="abo-email">{L("E-mail (pour la confirmation)", "E-mail (for confirmation)", "البريد الإلكتروني (للتأكيد)") if gratuit else L("E-mail (pour la confirmation et la facture)", "E-mail (for confirmation and invoice)", "البريد الإلكتروني (للتأكيد والفاتورة)")}</label>
     <input id="abo-email" type="email" name="email" required maxlength="200" autocomplete="email">
+    <label class="abo-etiquette" for="abo-etab">{L("Université ou institution", "University or institution", "الجامعة أو المؤسسة")}</label>
+    <input id="abo-etab" name="etablissement" required maxlength="140" autocomplete="organization">
+    <label class="abo-etiquette" for="abo-pays">{L("Pays", "Country", "البلد")}</label>
+    <input id="abo-pays" name="pays" required maxlength="60" autocomplete="country-name">
+    <details class="abo-plie" id="abo-choix-pli"><summary>{L("Choisir mes spécialités (facultatif : sinon toutes)", "Choose my specialties (optional: otherwise all)", "اختيار تخصصاتي (اختياري: وإلا فالكل)")}</summary>
     <fieldset class="abo-choix" id="abo-specs">
-      <legend>{L("Vos spécialités (une ou plusieurs)", "Your specialties (one or more)", "تخصصاتك (واحد أو أكثر)")}</legend>
+      <legend>{L("Vos spécialités (aucune cochée = toutes)", "Your specialties (none ticked = all)", "تخصصاتك (بدون اختيار = الكل)")}</legend>
       <div class="cases cases-specs">{cases}</div>
     </fieldset>
+    </details>
 {formule}    <label class="case"><input type="checkbox" name="conditions" value="oui" required id="abo-conditions"> <span>{accepte}</span></label>
     <input type="hidden" name="site" value="Radar des conférences">
     <input type="hidden" name="page" value="">
     <input type="hidden" name="_subject" value="Abonnement Alertes Pro — Radar des conférences">
     <input type="text" name="_gotcha" class="abo-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" class="btn-pro">{L("Envoyer mon inscription", "Send my sign-up", "أرسل تسجيلي")}</button>
+    <button type="submit" class="btn-pro">{PC("boutonCommande")}</button>
     <p id="abo-status" role="status" aria-live="polite"></p>
-    <p class="petit">{L("Vos coordonnées servent seulement à l'abonnement : elles ne sont jamais publiées ni vendues (envoi par le service Formspree). Rien n'est envoyé sans clic sur « Envoyer ».",
-                        "Your details are only used for the subscription: they are never published or sold (sent through the Formspree service). Nothing is sent until you press “Send”.",
-                        "تُستعمل بياناتك للاشتراك فقط: لا تُنشر ولا تُباع أبدًا (إرسال عبر خدمة ⁨Formspree⁩). لا يُرسل أي شيء دون الضغط على «أرسل».")}</p>
+    <p class="petit">{PC("donneesForm")}</p>
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
 {bloc_essai_tg(adr['robot'])}{apres_paiement}  </div>

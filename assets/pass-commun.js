@@ -18,7 +18,7 @@
    (jamais la balise fermante écrite ici : certains tests recopient ce fichier DANS la page), où pass-reglages.js appelle  PassCommun.brancher({ … réglage du site … })  (forme du réglage : LISEZMOI.md). */
 (function () {
   "use strict";
-  var VERSION = "2026-12-06b";
+  var VERSION = "2026-12-14a";
   var FORMSPREE = "https://formspree.io/f/mwlpakqj";
   var EMAIL_API = "https://api-email.clicvia.com/inscription";
   var WHATSAPP = "21624321390";
@@ -98,7 +98,20 @@
     "waPaye": { "fr": "J'ai payé {prix} DT, je joins la capture du paiement pour {site}", "ar": "دفعت {prix} {dinars}، وأرفق صورة الوصل لـ{site}",
                 "en": "I paid {prix} DT, here is the payment screenshot for {site}" },
     "waSansPrix": { "fr": "Je joins la capture du paiement pour {site}", "ar": "أرفق صورة الوصل لـ{site}", "en": "Here is the payment screenshot for {site}" },
-    "waCode": { "fr": "code", "ar": "الرمز", "en": "code" }
+    "waCode": { "fr": "code", "ar": "الرمز", "en": "code" },
+    "boutonCommande": { "fr": "Recevoir mon code — rien à payer maintenant", "ar": "استلم رمزي — لا شيء تدفعه الآن", "en": "Get my code — nothing to pay now" },
+    "donneesForm": { "fr": "Votre nom, votre téléphone et votre e-mail servent seulement à vous envoyer votre code : ils ne sont jamais publiés ni vendus.",
+                     "ar": "اسمك وهاتفك وبريدك الإلكتروني تُستعمل فقط لإرسال رمزك: لا تُنشر ولا تُباع أبدًا.",
+                     "en": "Your name, phone and e-mail are only used to send you your code: they are never published or sold." },
+    "provisoirePromesse": { "fr": "Après le paiement, touchez le bouton vert : votre Pass s'ouvre tout de suite, pendant 24 heures, le temps de vérifier votre paiement.",
+                            "ar": "بعد الدفع، اضغط الزر الأخضر: تُفتح باقتك فورًا لمدة 24 ساعة، ريثما نتثبّت من دفعتك.",
+                            "en": "After paying, tap the green button: your Pass opens right away for 24 hours while we check your payment." },
+    "provisoireOuvert": { "fr": "Votre Pass est ouvert jusqu'au {fin}, le temps de vérifier votre paiement. Sans paiement reçu, il se ferme ensuite tout seul.",
+                          "ar": "باقتك مفتوحة حتى {fin} ريثما نتثبّت من دفعتك. بدون وصول الدفع تُغلق بعدها وحدها.",
+                          "en": "Your Pass is open until {fin} while we check your payment. Without payment received, it then closes by itself." },
+    "provisoireDeja": { "fr": "Votre Pass s'ouvrira dès que votre paiement sera vérifié (l'ouverture immédiate de 24 heures a déjà servi sur ce téléphone ce mois-ci).",
+                        "ar": "ستُفتح باقتك بعد التثبّت من دفعتك (الفتح الفوري لمدة 24 ساعة استُعمل على هذا الهاتف هذا الشهر).",
+                        "en": "Your Pass will open once your payment is checked (the immediate 24-hour opening was already used on this phone this month)." }
   }/*PARCOURS-FIN*/;
   // ===== ÉTAPE DE PAIEMENT COMMUNE (30/11/2026, règle § 74 : un seul modèle, amélioré à UN endroit) =====
   // JSON STRICT entre PAIEMENT-DEBUT / PAIEMENT-FIN : balisage (modele, appli, aide, motifCode), style (css, recopié dans assets/style.css de
@@ -328,10 +341,53 @@
     var FORMAT = (R.code && R.code.format) || new RegExp("^[" + echapperRe(alphabet).replace(/-/g, "\\-") + "]{" + longueur + "}$");
     var emailAutoOn = R.emailAuto !== false;
     var gratuit = R.type === "alertes-gratuit";
-    var modeEchec = R.echec || (R.type === "pass-code" ? "reessayer" : "continuer");
+    // § 87 (14/12/2026) : Formspree en panne = on CONTINUE dès que l'e-mail automatique (api-email, Ahmed en copie) porte la commande ;
+    // « reessayer » (rester sur le formulaire) seulement pour un site à code tapé SANS e-mail automatique
+    var modeEchec = R.echec || (emailAutoOn || R.type !== "pass-code" ? "continuer" : "reessayer");
     var etapes = R.etapes || (gratuit ? ["nom", "telephone", "email", "conditions"] : ["nom", "telephone", "email", "formule", "conditions"]);
 
     function langue() { var l = document.documentElement.lang; return langues.indexOf(l) >= 0 ? l : langues[0]; }
+
+    // ===== § 87.1 (14/12/2026) : CHAQUE ÉTAPE COMPTÉE dans GoatCounter (événements « <nom>@<site> », rien de personnel ; nos contrôles
+    // bloquent le compteur, § 45 : sansCompteur) : formulaire-<sorte>-commence (1er champ touché), envoi-<sorte>-<formule> (demande envoyée ;
+    // chaque « envoi-… » compte aussi pour la limite mensuelle de Formspree au tableau de bord), clic-paye (« J'ai payé » touché),
+    // pass-provisoire (Pass ouvert 24 h), pass-ouvert (code activé après le paiement). <sorte> = pass (code tapé) ou alertes (Telegram).
+    var SORTE = R.type === "pass-code" ? "pass" : "alertes";
+    function compter(nom, titre) {
+      try { if (R.site && window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: nom + "@" + R.site, title: titre || nom, event: true }); } catch (x) {}
+    }
+    function morceau(t) { return String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+    PC.compter = compter;
+
+    // ===== § 87.2 (14/12/2026) : PASS OUVERT TOUT DE SUITE PENDANT 24 H dès « J'ai payé » (sites à code tapé qui donnent le crochet
+    // ouvrirProvisoire). Mémoire « pass-provisoire » = { site, code (affiché), debut, fin } en millisecondes, rien de personnel. Le SITE la lit
+    // dans son pass.js : Pass ouvert si site = le sien et 0 < fin - maintenant <= 24 h ; il se ferme donc TOUT SEUL après 24 h. Effacée dès que
+    // le vrai code est activé (Ahmed confirme toujours le paiement comme avant : bouton « paye » du dépôt privé). Une seule ouverture par
+    // commande ; une autre commande non confirmée n'en reçoit pas avant 30 jours (pas de Pass gratuit à répétition). Aucun secret, aucun code
+    // devinable : le contenu de ces Pass est déjà dans la page (limite honnête des sites statiques, déjà écrite dans leur pass.js).
+    var CLE_PROV = "pass-provisoire", DUREE_PROV = 864e5, ATTENTE_PROV = 30 * 864e5;
+    var provOn = R.type === "pass-code" && typeof R.ouvrirProvisoire === "function";
+    function lireProv() {
+      try { var p = JSON.parse(localStorage.getItem(CLE_PROV) || "null"); return p && p.site === R.site && typeof p.code === "string" && p.fin > 0 && p.debut > 0 ? p : null; }
+      catch (e) { return null; }
+    }
+    function provActif(code) { var p = lireProv(), r = p ? p.fin - Date.now() : 0; return !!p && (!code || p.code === code) && r > 0 && r <= DUREE_PROV + 6e4; }
+    function oublierProv(code) { var p = lireProv(); if (p && (!code || p.code === code)) try { localStorage.removeItem(CLE_PROV); } catch (e) {} }
+    function finLue(ms) {
+      var d = new Date(ms), z = function (n) { return (n < 10 ? "0" : "") + n; }, t = z(d.getDate()) + "/" + z(d.getMonth() + 1) + " " + z(d.getHours()) + ":" + z(d.getMinutes());
+      return langue() === "ar" ? "\u2066" + t + "\u2069" : t;
+    }
+    function ouvrirProv(code) {             // -> "ouvert" | "deja" (ouverture immédiate refusée : déjà servie)
+      var p = lireProv(), t = Date.now();
+      if (p && p.code === code) return provActif(code) ? "ouvert" : "deja";
+      if (p && t - p.debut < ATTENTE_PROV) return "deja";
+      p = { site: R.site, code: code, debut: t, fin: t + DUREE_PROV };
+      try { localStorage.setItem(CLE_PROV, JSON.stringify(p)); } catch (e) { return "deja"; }
+      try { R.ouvrirProvisoire({ code: code, fin: p.fin }); } catch (e) {}
+      compter("pass-provisoire", "Pass ouvert 24 h (en attente du paiement)");
+      return "ouvert";
+    }
+    PC.provisoire = { cle: CLE_PROV, duree: DUREE_PROV, lire: lireProv, actif: provActif, oublier: oublierProv };
     function choisir(o) { if (!o) return ""; var l = langue(); return o[l] != null ? o[l] : (o.fr != null ? o.fr : o.en); }
     function texte(cle) { return choisir((!PARCOURS[cle] && R.textes && R.textes[cle]) || TEXTES[cle]); }   // textes communs : jamais remplacés
     function affiche(brut, formule) { return R.code && R.code.affiche ? R.code.affiche(brut, formule) : brut; }
@@ -455,6 +511,7 @@
       var apres = document.getElementById(idApres);
       var attente = document.getElementById(idAttente);
       var enCours = null;                         // commande du formulaire (même code si l'envoi est refait)
+      var courante = null;                        // commande montrée (« Dernière étape » ou bandeau du retour) : « J'ai payé » s'y rapporte
       // classeStatut (facultatif, Immobilier « achat-statut ») : classe de la zone de message gardée devant « err » / « ok »
       function dire(classe, t) {
         if (!statut) return;
@@ -464,13 +521,47 @@
       function champ(n) { return form.querySelector('[name="' + n + '"]'); }
       function val(n) { var x = champ(n); return x ? String(x.value || "").trim() : ""; }
       // état de la commande au retour ; classesEtat (facultatif) : classe CSS de la ligne selon l'état (ex. { attenteImpossible: "err" })
-      function etatCommande(t) {
+      function etatCommande(t, libre) {
         var x = document.querySelectorAll("[data-etat-commande]");
-        for (var i = 0; i < x.length; i++) { x[i].textContent = t ? texte(t) : ""; if (R.classesEtat) x[i].className = (t && R.classesEtat[t]) || ""; }
+        for (var i = 0; i < x.length; i++) { x[i].textContent = libre != null ? libre : t ? texte(t) : ""; if (R.classesEtat) x[i].className = (t && R.classesEtat[t]) || ""; }
       }
-      function fermerAttente() { if (attente) attente.hidden = true; if (apres) apres.hidden = true; form.hidden = false; etatCommande(""); liensSansCommande(); }
+      function fermerAttente() { courante = null; if (attente) attente.hidden = true; if (apres) apres.hidden = true; form.hidden = false; etatCommande(""); liensSansCommande(); }
       if (R.brancher) R.brancher({ form: form, champ: champ, val: val });
       cartesFormules(form);
+      // § 87.1 : formulaire commencé (une fois par page)
+      var commence = false;
+      function debut() { if (commence) return; commence = true; compter("formulaire-" + SORTE + "-commence", "Formulaire commencé (" + SORTE + ")"); }
+      form.addEventListener("input", debut);
+      form.addEventListener("change", debut);
+      // § 87.1 / 87.2 : « J'ai payé » touché (compté) ; Pass ouvert 24 h si le site l'accepte et qu'une commande est montrée
+      var selWa = R.selecteurWa || "a.btn-wa";
+      function direProv(b, t) {
+        var zone = b.parentNode, x = zone && zone.querySelector("[data-pass-provisoire]");
+        if (!x && zone) {
+          x = document.createElement("p"); x.setAttribute("data-pass-provisoire", ""); x.setAttribute("role", "status"); x.className = "pass-provisoire";
+          zone.insertBefore(x, b.nextSibling);
+        }
+        if (x) x.textContent = t;
+      }
+      document.addEventListener("click", function (e) {
+        var b = e.target && e.target.closest ? e.target.closest(selWa) : null;
+        if (!b) return;
+        compter("clic-paye", "« J'ai payé » touché");
+        if (!provOn || !courante) return;
+        var r = ouvrirProv(affiche(courante.code, courante.formule));
+        direProv(b, r === "ouvert" ? texte("provisoireOuvert").replace("{fin}", finLue(lireProv().fin)) : texte("provisoireDeja"));
+      }, true);
+      // promesse sous chaque bouton « J'ai payé » d'une commande (texte commun, seulement si le site ouvre le Pass 24 h)
+      if (provOn) {
+        var bw = document.querySelectorAll(selWa);
+        for (var q = 0; q < bw.length; q++) {
+          var dans = (apres && apres.contains(bw[q])) || (attente && attente.contains(bw[q]));
+          if (!dans || (bw[q].parentNode && bw[q].parentNode.querySelector('[data-pc="provisoirePromesse"]'))) continue;
+          var pp = document.createElement("p"); pp.className = "pass-provisoire-promesse"; pp.setAttribute("data-pc", "provisoirePromesse");
+          pp.textContent = texte("provisoirePromesse");
+          bw[q].parentNode.insertBefore(pp, bw[q].nextSibling);
+        }
+      }
 
       // retour sur la page : la commande en attente est montrée à la place du formulaire
       // attendreRetour (facultatif) : promesse du site à attendre avant (ex. revérification du Pass déjà gardé) ;
@@ -480,6 +571,7 @@
       var cmd = relire();
       if (cmd && R.dejaActif && R.dejaActif(cmd, affiche(cmd.code, cmd.formule))) { oublier(); cmd = null; }
       if (cmd && attente) {
+        courante = cmd;
         remplir(cmd);
         attente.hidden = false; form.hidden = true;
         if (R.apresAuRetour && apres) apres.hidden = false;   // facultatif : la page « Dernière étape » reste montrée sous le bandeau
@@ -490,7 +582,12 @@
           try { essai = R.essayerCode(affiche(cmd.code, cmd.formule), cmd); } catch (e) { essai = null; }
           if (essai && essai.then) essai.then(function (r) {
             var e = r && r.etat;
-            if (e === "ok" || e === "expire") { oublier(); fermerAttente(); if (R.passOuvert) R.passOuvert(r); }
+            var cc = affiche(cmd.code, cmd.formule);
+            if (e === "ok" || e === "expire") {
+              if (e === "ok") compter("pass-ouvert", "Pass ouvert (paiement confirmé)");
+              oublierProv(cc); oublier(); fermerAttente(); if (R.passOuvert) R.passOuvert(r);
+            }
+            else if (provOn && provActif(cc)) etatCommande("", texte("provisoireOuvert").replace("{fin}", finLue(lireProv().fin)));   // § 87.2 : Pass ouvert 24 h
             else etatCommande(e === "inconnu" ? "attentePaiement" : "attenteImpossible");
           }, function () { etatCommande("attenteImpossible"); });
           else etatCommande("attenteImpossible");
@@ -550,7 +647,9 @@
         var nomWa = R.nomWa ? R.nomWa(c) : c.nom;
         var fini = function (robot) {
           if (!robot) memoriser(cmdNouvelle);     // le téléphone se souvient de la commande (rien de personnel)
+          if (!robot) compter("envoi-" + SORTE + "-" + (morceau(c.formule) || (gratuit ? "gratuit" : "sans-formule")), "Demande envoyée (" + SORTE + ")");   // § 87.1
           enCours = null;
+          courante = robot ? null : cmdNouvelle;
           // derniereEtape (facultatif, Immobilier) : le SITE écrit lui-même la page « Dernière étape » (et le retour sur la page) ;
           // x = { code (affiché), brut, formule, nom, robot }
           if (R.derniereEtape) { R.derniereEtape({ code: c.code, brut: c.brut, formule: c.formule, nom: c.nom, robot: !!robot }); return; }
@@ -588,7 +687,8 @@
             fini(false);
           })
           .catch(function () {
-            if (modeEchec === "continuer") { dire("", texte("echecContinuer")); fini(false); }
+            // § 87 : l'e-mail automatique porte déjà la commande ; site à code tapé = « Merci » comme si tout était parti
+            if (modeEchec === "continuer") { if (R.type === "pass-code") dire("ok", texte("merci")); else dire("", texte("echecContinuer")); fini(false); }
             else dire("err", texte("echecReessayer"));
           })
           .then(function () { if (bouton) bouton.disabled = false; });

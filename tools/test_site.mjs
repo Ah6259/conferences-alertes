@@ -626,6 +626,11 @@ check(GRATUIT ? "formulaire GRATUIT : pas de choix de formule" : "formulaire : f
 check("formulaire : Formspree mwlpakqj, nom, institution, pays, téléphone, e-mail, spécialités, formule, conditions",
   fa.getAttribute("action") === "https://formspree.io/f/mwlpakqj" && ["nom", "etablissement", "pays", "telephone", "email", "conditions", ...(GRATUIT ? [] : ["formule"])].every(n => fa.querySelector(`[name="${n}"]`)) &&
   fa.querySelectorAll('input[name="specialites"]').length === fa.getAttribute("data-specs").split(",").length);   // 06/12/2026 : TOUTES les spécialités, même sans conférence aujourd'hui
+// § 87 (14/12/2026) : nom, téléphone, e-mail = 3 premières cases ; spécialités PLIÉES (aucune cochée = toutes) ; bouton commun
+check("§ 87 : nom, téléphone, e-mail en tête (institution, pays ensuite), spécialités dans un <details> FERMÉ, bouton « Recevoir mon code — rien à payer maintenant »",
+  [...fa.querySelectorAll("input:not([type=hidden]):not([type=checkbox]):not([type=radio]), select, textarea")].slice(0, 5).map(x => x.name).join() === "nom,telephone,email,etablissement,pays"
+  && fa.querySelector("details#abo-choix-pli #abo-specs") && !fa.querySelector("details#abo-choix-pli").open
+  && !!fa.querySelector('button[type=submit] [data-pc="boutonCommande"][data-l="fr"]') && texte(fa.querySelector('button[type=submit] [data-l="fr"]')) === "Recevoir mon code — rien à payer maintenant");
 // envoi simulé
 const envois = [], emails = [];   // emails = demandes au service d'e-mail automatique (A.17, 25/11/2026), gardées à part de Formspree
 w.fetch = (u, o) => { if (/api-email\.clicvia\.com/.test(u)) emails.push({ u, o }); else envois.push({ u, o }); return Promise.resolve({ ok: true, status: 200 }); };
@@ -992,8 +997,10 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
 {
   const PAGE = "abonnement/index.html", SITE = "conferences", URL_PAGE = "https://conferences.clicvia.com/abonnement/";
   const ph = lire(PAGE), pr = lire("assets/pass-reglages.js");
-  check(`CE.FORMULAIRES : pass-reglages.js compte « formulaire-alertes-commence@${SITE} » et « envoi-alertes-<formule>@${SITE} » (apresEnvoi)`,
-    pr.includes(`var CE_SITE = "${SITE}"`) && pr.includes('"envoi-alertes-"') && pr.includes('"formulaire-alertes-commence@"') && /apresEnvoi: ceEnvoi,/.test(pr));
+  // § 87 (14/12/2026) : compteur remonté dans le module commun (mêmes noms), retiré du réglage du site
+  check(`CE.FORMULAIRES : le module commun compte « formulaire-alertes-commence@${SITE} » et « envoi-alertes-<formule>@${SITE} »`,
+    lire("assets/pass-commun.js").includes('compter("formulaire-" + SORTE + "-commence"') && lire("assets/pass-commun.js").includes('compter("envoi-" + SORTE + "-"')
+    && !/ceCompter|ceEnvoi/.test(pr) && pr.includes(`site: "${SITE}"`));
   check("CE.FORMULAIRES : la page d'alertes charge pass-reglages.js ET le compteur GoatCounter",
     /assets\/pass-reglages\.js\?v=/.test(ph) && /data-goatcounter="https:\/\/prix-eaux-tunisie\.goatcounter\.com\/count"/.test(ph));
   let J = null; try { ({ JSDOM: J } = await import("jsdom")); } catch (e) {}

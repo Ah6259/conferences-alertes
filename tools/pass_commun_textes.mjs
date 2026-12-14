@@ -140,6 +140,28 @@ export function verifierPage(html, parcours, nom = "page", paiement = null) {
     }
   }
   if (WA_TEXTE.test(html)) pb.push(`${nom} : lien WhatsApp avec un message écrit dans la page (le module l'écrit : href="https://wa.me/21624321390")`);
+  pb.push(...verifierFormulaire(html, nom));
+  return pb;
+}
+// § 87 (14/12/2026) : formulaire d'achat COURT et sans nom technique. Dans une page qui charge le module : aucun nom de service technique
+// dans le texte visible (Formspree, Resend : seulement dans les attributs et la page Confidentialité) ; tout formulaire d'achat (champ « nom »)
+// commence par les 3 cases nom, téléphone, e-mail et son bouton d'envoi porte le texte commun data-pc="boutonCommande".
+export const TECHNIQUES = /\b(formspree|resend)\b/i;
+export function texteVisible(html) {
+  return html.replace(/<!--[\s\S]*?-->/g, " ").replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]*>/g, " ");
+}
+export function verifierFormulaire(html, nom = "page") {
+  const pb = [], m = TECHNIQUES.exec(texteVisible(html));
+  if (m) pb.push(`${nom} : nom technique « ${m[1]} » dans le texte visible (§ 87 : le retirer ; texte commun data-pc="donneesForm")`);
+  for (const f of html.match(/<form\b[\s\S]*?<\/form>/gi) || []) {
+    if (!/\bname="nom"/.test(f)) continue;
+    const cases = [...f.matchAll(/<(input|select|textarea)\b[^>]*>/gi)].map(x => x[0])
+      .filter(x => !/\btype="(hidden|checkbox|radio|submit|button)"/i.test(x) && !/\bname="_gotcha"/.test(x))
+      .map(x => (/\bname="([^"]*)"/.exec(x) || [])[1] || "");
+    if (cases.slice(0, 3).join() !== "nom,telephone,email") pb.push(`${nom} : formulaire d'achat : les 3 premières cases doivent être nom, telephone, email (§ 87), trouvé « ${cases.slice(0, 3).join(", ")} »`);
+    const bt = /<button\b[^>]*type="submit"[^>]*>[\s\S]*?<\/button>/i.exec(f);
+    if (!bt || !/data-pc="boutonCommande"/.test(bt[0])) pb.push(`${nom} : formulaire d'achat : bouton d'envoi sans le texte commun data-pc="boutonCommande" (« Recevoir mon code — rien à payer maintenant », § 87)`);
+  }
   return pb;
 }
 const sansCommentaires = js => js.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:\\])\/\/[^\n]*/g, "$1");

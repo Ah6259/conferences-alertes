@@ -106,7 +106,9 @@ check(`champ caché site = « ${SITE} »`, form?.querySelector("input[type=hidde
 check("champ caché page présent", !!form?.querySelector("input[type=hidden][name=page]"));
 const piege = form?.querySelector("input[name=_gotcha]");
 check("anti-spam : champ piège _gotcha caché (hors écran, tabindex -1)", !!piege && piege.tabIndex === -1 && piege.getAttribute("aria-hidden") === "true");
-check("mention « envoyé au créateur du site (service Formspree) »", /Votre avis est envoyé au créateur du site \(service Formspree\)/.test(sec?.textContent || ""));
+// § 87 (14/12/2026) : plus aucun nom technique visible ; chaque envoi vers Formspree compté (« envoi-avis@<site> », limite 50 / mois)
+check("mention « envoyé au créateur du site » sans nom technique (§ 87)", /Votre avis est envoyé au créateur du site\./.test(sec?.textContent || "") && !/Formspree|Resend/i.test(sec?.textContent || ""));
+check("§ 87 : avis.js compte chaque envoi réussi (envoi-avis@<site>)", /path: "envoi-avis@" \+ String\(location\.hostname\)\.split\("\."\)\[0\]/.test(readFileSync(join(root, "assets", "avis.js"), "utf8")));
 check("bouton Envoyer (type submit)", !!form?.querySelector("button[type=submit]"));
 check("rien n'est envoyé au chargement de la page (aucun appel réseau)", w.appels.length === 0);
 check("placeholder du message en français", /conférence à ajouter/.test(msg?.getAttribute("placeholder") || ""));
