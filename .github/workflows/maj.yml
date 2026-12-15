@@ -5,6 +5,8 @@
 name: maj-conferences
 on:
   schedule:
+  # 15/12/2026 : GitHub lançait ces réveils 10 à 17 h en retard (vers 20h UTC). Le vrai réveil est le Worker Cloudflare gratuit
+  # « reveil-publications » (projets-ahmed, outils communs/reveil-publications/worker.js) ; ce cron ne sert plus qu'en SECOURS.
     - cron: "20 4 * * *"       # 5h20 heure de Tunis, chaque jour
   workflow_dispatch:
 concurrency:
@@ -12,12 +14,33 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: read                # lire si le robot a déjà tourné aujourd'hui (travail « deja »)
   issues: write
 env:
   TZ: Africa/Tunis
   PYTHONIOENCODING: utf-8
 jobs:
+  # Réveil de secours (cron GitHub en retard) : rien à refaire si le robot a déjà réussi aujourd'hui (lancé par le Worker
+  # « reveil-publications » de projets-ahmed). Sortie oui/non ; ~10 s sur un dépôt public (minutes gratuites).
+  deja:
+    runs-on: ubuntu-latest
+    outputs:
+      fait: ${{ steps.v.outputs.fait }}
+    steps:
+      - name: Robot deja passe aujourd'hui
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fait=non
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            n=$(gh run list -R "$GITHUB_REPOSITORY" -w maj.yml -s success --created ">=$(date -u +%Y-%m-%d)" --json databaseId -q 'length' || echo 0)
+            if [ "${n:-0}" -gt 0 ]; then fait=oui; fi
+          fi
+          echo "fait=$fait" | tee -a "$GITHUB_OUTPUT"
   maj:
+    needs: deja
+    if: needs.deja.outputs.fait != 'oui'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
