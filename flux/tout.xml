@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-14T06:00:00Z</updated>
+<updated>2026-12-16T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/esorics-2027/</id>
+<title>ESORICS 2027 — European Symposium on Research in Computer Security</title>
+<link href="https://conferences.clicvia.com/conference/esorics-2027/"/>
+<updated>2026-12-16T06:00:00Z</updated>
+<summary>13–15 Sep 2027 · Vienna, Austria · Deadline: 8 Jan 2027, 20 Apr 2027 · Official: https://www.esorics2027.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/rqi-north-2027/</id>
 <title>RQI-North 2027 — 17th Relativistic Quantum Information-North 2027</title>
@@ -54,7 +61,7 @@
 <title>SSTD 2027 — International Symposium on Spatial and Temporal Data</title>
 <link href="https://conferences.clicvia.com/conference/sstd-2027/"/>
 <updated>2026-12-12T06:00:00Z</updated>
-<summary>1–3 Sep 2027 · Raleigh, United States · Deadline: 13 Dec 2026, 19 Dec 2026, 4 Apr 2027 · Official: https://sstdconf27.github.io/</summary>
+<summary>9–11 Aug 2027 · Raleigh, United States · Deadline: 13 Dec 2026, 19 Dec 2026, 4 Apr 2027 · Official: https://sstdconf27.github.io/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/2027-cau-bsm-focus/</id>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/workshop-on-precision-2027/"/>
 <updated>2026-11-26T06:00:00Z</updated>
 <summary>9–13 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/6th-joint-ictp-trieste-ictp-saifr-cosmology-2027/</id>
-<title>6th Joint ICTP-Trieste/ICTP-SAIFR Cosmology School</title>
-<link href="https://conferences.clicvia.com/conference/6th-joint-ictp-trieste-ictp-saifr-cosmology-2027/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>26 Jul – 6 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
 </entry>
 </feed>

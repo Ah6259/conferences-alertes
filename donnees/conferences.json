@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-14 21:59",
- "derniere_lecture_reussie": "2026-12-14 21:59",
+ "mis_a_jour": "2026-12-16 01:27",
+ "derniere_lecture_reussie": "2026-12-16 01:27",
  "dernier_passage": {
-  "date": "2026-12-14 21:59",
+  "date": "2026-12-16 01:27",
   "reussi": true
  },
  "statut_source": {
@@ -16,8 +16,8 @@
   "ccfddl": {
    "etat": "ok",
    "nombre": 250,
-   "brutes": 2398,
-   "derniere_reussite": "2026-12-14 21:59",
+   "brutes": 2399,
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 12,
    "brutes": 12,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,28 +58,28 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 151,
-   "brutes": 173,
-   "derniere_reussite": "2026-12-14 21:59",
+   "nombre": 147,
+   "brutes": 168,
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   },
   "officiel": {
    "etat": "ok",
-   "nombre": 45,
+   "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-14 21:59",
+   "derniere_reussite": "2026-12-16 01:27",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 473,
+ "nombre": 468,
  "conferences": [
   {
    "id": "indocrypt-2026",
@@ -121,54 +121,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "sigir-ap-2026",
-   "acronyme": "SIGIR-AP",
-   "titre": "International ACM SIGIR Conference on Information Retrieval in the Asia Pacific",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-13",
-   "fin": "2026-12-15",
-   "ville": "",
-   "pays": "SG",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "donnees"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-22",
-     "type": "resume",
-     "libelle": "Abstract · Extended deadlines",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-29",
-     "type": "article",
-     "libelle": "Extended deadlines",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.sigir-ap.org/sigir-ap-2026/",
-   "rang": "",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-23"
   },
   {
    "id": "slt-2026",
@@ -260,115 +212,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "dsu-2026",
-   "acronyme": "DSU 2026",
-   "titre": "Dark Side of the Universe 2026",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-14",
-   "fin": "2026-12-18",
-   "ville": "Bangkok",
-   "pays": "TH",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "astro",
-    "particules"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.global/event/16194/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3161053",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "hkust-ars-2026",
-   "acronyme": "HKUST ARS 2026",
-   "titre": "HKUST Accounting Research Symposium",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-14",
-   "fin": "2026-12-15",
-   "ville": "Hong Kong",
-   "pays": "HK",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "comptabilite"
-   ],
-   "specialites": [
-    "compta-generale"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-09-15",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://acct.hkust.edu.hk/research/research-symposium/2026symposium",
-   "rang": "",
-   "sources": [
-    "officiel"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "2026-10-06",
-   "page_verifiee": "https://acct.hkust.edu.hk/research/research-symposium/2026symposium",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "j-peaks-partnership-workshop-probing-gravity-2026",
-   "acronyme": "",
-   "titre": "J-Peaks Partnership Workshop \"Probing gravity through table-top experiments\"",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-14",
-   "fin": "2026-12-15",
-   "ville": "Tokyo",
-   "pays": "JP",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "astro",
-    "quantique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.oist.jp/conference/gravity-quantum-oist-2026",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3200679",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "middleware-2026",
    "acronyme": "Middleware",
    "titre": "International Middleware Conference",
@@ -426,75 +269,6 @@
     "ccfddl"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "nudm-2026",
-   "acronyme": "NuDM- 2026",
-   "titre": "4th International Conference on Neutrinos and Dark Matter",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-14",
-   "fin": "2026-12-17",
-   "ville": "Aswan",
-   "pays": "EG",
-   "mode": "presentiel",
-   "continent": "afrique",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "particules",
-    "astro"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.cern.ch/event/1609263/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3092451",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "ai4eic-2026",
-   "acronyme": "AI4EIC",
-   "titre": "Artificial Intelligence for the Electron Ion Collider (AI4EIC) 2026",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-15",
-   "fin": "2026-12-18",
-   "ville": "Durham",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "calcul-physique",
-    "particules",
-    "nucleaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.bnl.gov/event/33532/overview",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3201398",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -6646,10 +6420,10 @@
     "vision",
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-09-01",
@@ -9526,8 +9300,8 @@
    "specialites": [
     "systemes"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "resume",
+   "date_limite": "2026-12-22",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
@@ -11823,10 +11597,10 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-15",
@@ -12105,8 +11879,8 @@
    "specialites": [
     "graphisme"
    ],
-   "date_limite": "2026-12-14",
-   "type_limite": "resume",
+   "date_limite": "2026-12-21",
+   "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "UTC",
    "dates_limites": [
@@ -12766,10 +12540,10 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC-12",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-15",
@@ -12807,8 +12581,8 @@
    "specialites": [
     "neurosciences"
    ],
-   "date_limite": "2026-12-14",
-   "type_limite": "resume",
+   "date_limite": "",
+   "type_limite": "",
    "heure_limite": "",
    "fuseau_limite": "",
    "dates_limites": [
@@ -13538,10 +13312,10 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-14",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC-12",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-07",
@@ -14159,10 +13933,10 @@
    "specialites": [
     "info-interdisciplinaire"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-01",
@@ -14472,7 +14246,7 @@
    "fuseau_limite": "",
    "dates_limites": [
     {
-     "date": "2026-10-02",
+     "date": "2026-10-03",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
@@ -16061,6 +15835,68 @@
    "ajoute_le": "2026-10-20"
   },
   {
+   "id": "sstd-2027",
+   "acronyme": "SSTD",
+   "titre": "International Symposium on Spatial and Temporal Data",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-09",
+   "fin": "2027-08-11",
+   "ville": "Raleigh",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "2026-12-19",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2026-12-13",
+     "type": "resume",
+     "libelle": "Abstract · Round 1; Regular research papers; extended from November 29 / Decembe",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2026-12-19",
+     "type": "article",
+     "libelle": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; ",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-04",
+     "type": "resume",
+     "libelle": "Abstract · Round 2; Regular research papers; notification June 2027 (TBD)",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-11",
+     "type": "article",
+     "libelle": "Round 2; Regular research papers; notification June 2027 (TBD)",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://sstdconf27.github.io/",
+   "rang": "CORE B · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-12"
+  },
+  {
    "id": "workshop-on-precision-2027",
    "acronyme": "",
    "titre": "Workshop on Precision Cosmology",
@@ -17272,68 +17108,6 @@
    "ajoute_le": "2026-11-30"
   },
   {
-   "id": "sstd-2027",
-   "acronyme": "SSTD",
-   "titre": "International Symposium on Spatial and Temporal Data",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-09-01",
-   "fin": "2027-09-03",
-   "ville": "Raleigh",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "donnees"
-   ],
-   "date_limite": "2026-12-19",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
-   "dates_limites": [
-    {
-     "date": "2026-12-13",
-     "type": "resume",
-     "libelle": "Abstract · Round 1; Regular research papers; extended from November 29 / Decembe",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-12-19",
-     "type": "article",
-     "libelle": "Round 1; Regular research papers; extended from November 29 / December 6, 2026; ",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2027-04-04",
-     "type": "resume",
-     "libelle": "Abstract · Round 2; Regular research papers; notification June 2027 (TBD)",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2027-04-11",
-     "type": "article",
-     "libelle": "Round 2; Regular research papers; notification June 2027 (TBD)",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://sstdconf27.github.io/",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-12-12"
-  },
-  {
    "id": "intellisys-2027",
    "acronyme": "IntelliSys",
    "titre": "Intelligent Systems Conference",
@@ -17351,10 +17125,10 @@
    "specialites": [
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-15",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-11-01",
@@ -17768,6 +17542,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "esorics-2027",
+   "acronyme": "ESORICS",
+   "titre": "European Symposium on Research in Computer Security",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-13",
+   "fin": "2027-09-15",
+   "ville": "Vienna",
+   "pays": "AT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "securite"
+   ],
+   "date_limite": "2027-01-08",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-01-08",
+     "type": "article",
+     "libelle": "Winter",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-20",
+     "type": "article",
+     "libelle": "Spring",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://www.esorics2027.org/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-16"
   },
   {
    "id": "ijcb-2027",
@@ -18916,7 +18738,7 @@
    "specialites": [
     "info-interdisciplinaire"
    ],
-   "date_limite": "2026-12-15",
+   "date_limite": "2027-01-15",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",

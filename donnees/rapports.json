@@ -5076,15 +5076,14 @@
 },
 "2026-12": {
 "chiffres": {
-"afrique": 1,
-"evenements": 50,
+"afrique": 0,
+"evenements": 47,
 "limites": 57,
 "limites_conferences": 45,
 "par_continent": {
-"afrique": 1,
-"amerique-nord": 9,
+"amerique-nord": 8,
 "amerique-sud": 1,
-"asie": 25,
+"asie": 24,
 "europe": 12,
 "oceanie": 2
 },
@@ -5094,12 +5093,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 10,
+"physique": 7,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 49
+"presentiel": 46
 },
 "par_pays": {
 "AU": 2,
@@ -5108,7 +5107,6 @@
 "CL": 1,
 "CN": 10,
 "DE": 2,
-"EG": 1,
 "ES": 1,
 "FR": 3,
 "HK": 1,
@@ -5122,18 +5120,17 @@
 "PT": 1,
 "SG": 3,
 "SK": 1,
-"TH": 1,
 "TW": 1,
-"US": 8,
+"US": 7,
 "VN": 1
 },
 "par_specialite": {
 "aaoifi-charia": 1,
-"astro": 5,
+"astro": 3,
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 4,
+"calcul-physique": 3,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5146,8 +5143,7 @@
 "instrumentation": 1,
 "matiere-condensee": 1,
 "medecine": 1,
-"nucleaire": 1,
-"particules": 6,
+"particules": 3,
 "physique-theorique": 1,
 "quantique": 1,
 "reseaux": 4,
@@ -5159,9 +5155,9 @@
 },
 "par_type": {
 "atelier": 6,
-"conference": 44
+"conference": 41
 },
-"pays": 24,
+"pays": 22,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -5911,28 +5907,6 @@
 "ville": "Phoenix"
 },
 {
-"acronyme": "DSU 2026",
-"annee": 2026,
-"continent": "asie",
-"debut": "2026-12-14",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-18",
-"id": "dsu-2026",
-"lien": "https://indico.global/event/16194/",
-"limites": [],
-"mode": "presentiel",
-"pays": "TH",
-"specialites": [
-"astro",
-"particules"
-],
-"titre": "Dark Side of the Universe 2026",
-"type": "conference",
-"ville": "Bangkok"
-},
-{
 "acronyme": "HKUST ARS 2026",
 "annee": 2026,
 "continent": "asie",
@@ -5995,51 +5969,6 @@
 "titre": "International Middleware Conference",
 "type": "conference",
 "ville": "Universitat Rovira i Virgili"
-},
-{
-"acronyme": "NuDM- 2026",
-"annee": 2026,
-"continent": "afrique",
-"debut": "2026-12-14",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-17",
-"id": "nudm-2026",
-"lien": "https://indico.cern.ch/event/1609263/",
-"limites": [],
-"mode": "presentiel",
-"pays": "EG",
-"specialites": [
-"particules",
-"astro"
-],
-"titre": "4th International Conference on Neutrinos and Dark Matter",
-"type": "conference",
-"ville": "Aswan"
-},
-{
-"acronyme": "AI4EIC",
-"annee": 2026,
-"continent": "amerique-nord",
-"debut": "2026-12-15",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-18",
-"id": "ai4eic-2026",
-"lien": "https://indico.bnl.gov/event/33532/overview",
-"limites": [],
-"mode": "presentiel",
-"pays": "US",
-"specialites": [
-"calcul-physique",
-"particules",
-"nucleaire"
-],
-"titre": "Artificial Intelligence for the Electron Ion Collider (AI4EIC) 2026",
-"type": "conference",
-"ville": "Durham"
 },
 {
 "acronyme": "MMAsia",
@@ -7272,6 +7201,36 @@
 "ville": "Xiamen"
 },
 {
+"acronyme": "SSTD",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-09",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-11",
+"id": "sstd-2027",
+"lien": "https://sstdconf27.github.io/",
+"limites": [
+{
+"date": "2026-12-13",
+"type": "resume"
+},
+{
+"date": "2026-12-19",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"donnees"
+],
+"titre": "International Symposium on Spatial and Temporal Data",
+"type": "conference",
+"ville": "Raleigh"
+},
+{
 "acronyme": "VLDB",
 "annee": 2027,
 "continent": "europe",
@@ -7300,36 +7259,6 @@
 "titre": "International Conference on Very Large Data Bases",
 "type": "conference",
 "ville": "Athens"
-},
-{
-"acronyme": "SSTD",
-"annee": 2027,
-"continent": "amerique-nord",
-"debut": "2027-09-01",
-"domaines": [
-"informatique"
-],
-"fin": "2027-09-03",
-"id": "sstd-2027",
-"lien": "https://sstdconf27.github.io/",
-"limites": [
-{
-"date": "2026-12-13",
-"type": "resume"
-},
-{
-"date": "2026-12-19",
-"type": "article"
-}
-],
-"mode": "presentiel",
-"pays": "US",
-"specialites": [
-"donnees"
-],
-"titre": "International Symposium on Spatial and Temporal Data",
-"type": "conference",
-"ville": "Raleigh"
 },
 {
 "acronyme": "IntelliSys",
@@ -7463,7 +7392,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-14",
+"derniere_date": "2026-12-16",
 "fini": false,
 "premier_jour": "2026-12-02"
 }
