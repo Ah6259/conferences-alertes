@@ -1125,7 +1125,6 @@ def pages_abonnement(confs, adr, v, etat):
     </fieldset>
 """
         apres_paiement = f"""    <h3>{L("Paiement", "Payment", "الدفع")}</h3>
-    <p>{L("Payez par D17, izi, Flouci ou Wafacash, avec pour motif votre code personnel : vos alertes commencent dès réception du paiement.", "Pay by D17, izi, Flouci or Wafacash, with your personal code as reference: your alerts start as soon as we receive the payment.", "ادفع عبر ⁨D17⁩ أو ⁨izi⁩ أو ⁨Flouci⁩ أو ⁨Wafacash⁩ مع ذكر رمزك الشخصي كسبب للدفع: تبدأ تنبيهاتك فور استلام الدفع.")}</p>
     {liste_paiements("abo-etranger-apres", avec_code=True)}
     {lien_preuve("abo-preuve-apres")}
     <p class="petit filet">{FILET}</p>
