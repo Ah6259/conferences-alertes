@@ -1391,11 +1391,12 @@ def construire(donnees, sortie, jour):
                                         for x in limites_soumission(c)))
 
     # ---- accueil
+    # 16/12/2026 TITRES.COURTS (§ 93) : titre en 2 lignes voulues, phrase dessous ≤ 14 mots (<title> SEO inchangé)
     hero = f"""{credit_photos()}
-    <h1>{L("Conférences scientifiques à venir : dates limites et alertes", "Upcoming academic conferences: deadlines &amp; alerts", "المؤتمرات العلمية القادمة: آجال الإرسال والتنبيهات")}</h1>
-    <p class="intro">{L("Pour les enseignants-chercheurs du monde entier : les conférences des 18 prochains mois, par domaine et spécialité — dont la comptabilité, la finance et la finance islamique — avec la date limite de soumission et le lien officiel. Sources vérifiées, organisateurs douteux écartés. Gratuit, sans inscription.",
-                        "For professors and researchers worldwide: conferences of the next 18 months, by field and specialty — including accounting, finance and Islamic finance — with the submission deadline and the official link. Checked sources, dubious organisers filtered out. Free, no sign-up.",
-                        "للأساتذة والباحثين في كل العالم: مؤتمرات الأشهر الـ⁦18⁩ القادمة حسب المجال والتخصص، ومنها المحاسبة والمالية والتمويل الإسلامي، مع آخر أجل للإرسال والرابط الرسمي. مصادر موثوقة واستبعاد المنظمين المشبوهين. مجاني ودون تسجيل.")}</p>
+    <h1>{L("Conférences scientifiques à venir,<br>dates limites et alertes", "Upcoming academic conferences:<br>deadlines &amp; alerts", "المؤتمرات العلمية القادمة:<br>آجال الإرسال والتنبيهات")}</h1>
+    <p class="intro">{L("Conférences des 18 prochains mois, dont comptabilité, finance et finance islamique. Gratuit.",
+                        "Conferences of the next 18 months, including accounting, finance and Islamic finance. Free.",
+                        "مؤتمرات الأشهر الـ⁦18⁩ القادمة، ومنها المحاسبة والمالية والتمويل الإسلامي. مجاني.")}</p>
 {bouton_pro_accueil()}"""
     faq = [
         ("How do I find upcoming conferences in my field?",

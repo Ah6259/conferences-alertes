@@ -145,8 +145,8 @@ check("en-tête : bouton doré « Alertes Pro » sur la page", d.querySelector("
   await new Promise(r => setTimeout(r, 10));
   check("Partager avec navigator.share : menu du téléphone (page vidéo + adresse du site, aucun fichier)", partages.length === 1 && partages[0].url === URL_SITE + "video/" + q && partages[0].text.includes(URL_SITE) && !partages[0].files && ouverts.length === 1);
 }
-check("accueil : « Gratuit, sans inscription » dit dès le premier écran (FR, EN, AR)",
-  /Gratuit, sans inscription/.test(texte(d.querySelector('.intro [data-l="fr"]'))) && /Free, no sign-up/.test(texte(d.querySelector('.intro [data-l="en"]'))) && /مجاني/.test(texte(d.querySelector('.intro [data-l="ar"]'))));
+check("accueil : « Gratuit » dit dès le premier écran, phrase courte (FR, EN, AR ; TITRES.COURTS § 93 du 16/12/2026)",
+  /Gratuit\./.test(texte(d.querySelector('.intro [data-l="fr"]'))) && texte(d.querySelector('.intro [data-l="fr"]')).split(/\s+/).length <= 14 && /Free\./.test(texte(d.querySelector('.intro [data-l="en"]'))) && /مجاني/.test(texte(d.querySelector('.intro [data-l="ar"]'))));
 check("accueil : alertes gratuites RSS (bouton) sans données personnelles", !!d.querySelector('.btn-rss[href^="flux/"]'));
 check("pastille « Mis à jour le … »", /\d\d\/\d\d\/\d{4}/.test(texte(d.querySelector(".maj"))));
 // 02/12/2026 (leçon d'Appels d'offres) : données de 2 jours ou plus après une lecture ratée (bandeau_visible) = avertissement daté attendu
@@ -314,7 +314,7 @@ for (const u of urls) {
       (/^rapports\/\d{4}-\d{2}\//.test(chemin) ? h.includes(`property="og:image" content="${u}apercu-`) : h.includes(`property="og:image" content="${URL_SITE}${chemin === "video/index.html" ? "assets/video/apercu-video.jpg" : "assets/og-image-v1.jpg"}"`)) && h.includes('<meta property="og:image:type" content="image/jpeg">') && /name="viewport"/.test(h))) {
     ok.seo = false; console.log("   SEO incomplet : " + chemin); }
   if (!(h.match(/\?v=([0-9a-f]+)/g) || []).every(x => x === "?v=" + v) || !/\?v=/.test(h)) { ok.v = false; console.log("   ?v= périmé : " + chemin); }
-  if (!/<h1>(<span data-l="fr">[^<]+<\/span><span data-l="en">[^<]+<\/span><span data-l="ar">.+?<\/span>)<\/h1>/.test(h) && !(chemin === "video/index.html" && /<h1 data-ven="[^"]+" data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { ok.h1 = false; console.log("   h1 FR+EN+AR : " + chemin); }
+  if (!/<h1>(<span data-l="fr">[^<]+(?:<br>[^<]+)?<\/span><span data-l="en">[^<]+(?:<br>[^<]+)?<\/span><span data-l="ar">.+?<\/span>)<\/h1>/.test(h) && !(chemin === "video/index.html" && /<h1 data-ven="[^"]+" data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { ok.h1 = false; console.log("   h1 FR+EN+AR : " + chemin); }
   if (!/INSPIRE-HEP/.test(h) || !/MIT/.test(h)) ok.src = false;
   // page vidéo : textes traduits par attributs data-vfr / data-ven / data-var (tools/page_video.mjs)
   const nFr = (h.match(/data-l="fr"|data-vfr=/g) || []).length, nEn = (h.match(/data-l="en"|data-ven=/g) || []).length, nAr = (h.match(/data-l="ar"|data-var=/g) || []).length;
