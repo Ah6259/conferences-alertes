@@ -1224,10 +1224,7 @@ def pages_abonnement(confs, adr, v, etat):
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
 {bloc_essai_tg(adr['robot'])}{apres_paiement}  </div>
-</section>
-<p class="avert">{L("La consultation du site reste <b>gratuite, sans inscription</b>, et les flux RSS par domaine restent gratuits. L'abonnement ajoute seulement l'alerte personnalisée sur Telegram.",
-                    "Browsing the site stays <b>free, without sign-up</b>, and the RSS feeds by field stay free. The subscription only adds the personalised Telegram alert.",
-                    "تصفح الموقع يبقى <b>مجانيًا ودون تسجيل</b>، وخلاصات ⁨RSS⁩ حسب المجال تبقى مجانية. الاشتراك يضيف فقط التنبيه الشخصي على تيليغرام.")}</p>"""
+</section>"""
     prix_titre = "free" if gratuit else f"{pm} TND / month"
     titre = f"Pro Alerts: conferences of your specialty on Telegram — {prix_titre} · Alertes Pro | Conference Radar"
     desc = (f"Receive every morning on Telegram the new academic conferences of your specialties and deadline reminders. "
