@@ -1393,7 +1393,7 @@ def construire(donnees, sortie, jour):
     # ---- accueil
     # 16/12/2026 TITRES.COURTS (§ 93) : titre en 2 lignes voulues, phrase dessous ≤ 14 mots (<title> SEO inchangé)
     hero = f"""{credit_photos()}
-    <h1>{L("Conférences scientifiques à venir,<br>dates limites et alertes", "Upcoming academic conferences:<br>deadlines &amp; alerts", "المؤتمرات العلمية القادمة:<br>آجال الإرسال والتنبيهات")}</h1>
+    <h1>{L("Conférences scientifiques,<br>dates limites et alertes", "Academic conferences:<br>deadlines &amp; alerts", "المؤتمرات العلمية القادمة:<br>آجال الإرسال والتنبيهات")}</h1>
     <p class="intro">{L("Conférences des 18 prochains mois, dont comptabilité, finance et finance islamique. Gratuit.",
                         "Conferences of the next 18 months, including accounting, finance and Islamic finance. Free.",
                         "مؤتمرات الأشهر الـ⁦18⁩ القادمة، ومنها المحاسبة والمالية والتمويل الإسلامي. مجاني.")}</p>
