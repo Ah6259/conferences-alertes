@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-16T06:00:00Z</updated>
+<updated>2026-12-17T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/medex-27-2027/</id>
+<title>MEDEX'27 2027 — Matrix Elements for the Double-beta-decay EXperiments (MEDEX'27)</title>
+<link href="https://conferences.clicvia.com/conference/medex-27-2027/"/>
+<updated>2026-12-17T06:00:00Z</updated>
+<summary>12–16 Jul 2027 · Prague, Czech Republic · Deadline: see official website · Official: https://medex27.utef.cvut.cz/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/hep-in-the-era-of-advanced-ai-show-and-2027/</id>
+<title>HEP in the Era of Advanced AI: Show and Tell</title>
+<link href="https://conferences.clicvia.com/conference/hep-in-the-era-of-advanced-ai-show-and-2027/"/>
+<updated>2026-12-17T06:00:00Z</updated>
+<summary>28–30 Jan 2027 · Pittsburgh, United States · Deadline: see official website · Official: https://indico.global/event/19559/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/esorics-2027/</id>
 <title>ESORICS 2027 — European Symposium on Research in Computer Security</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/quantum-computing-in-light-matter-interfaces-2027/"/>
 <updated>2026-11-26T06:00:00Z</updated>
 <summary>14–16 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/exploring-new-physics-with-cosmic-2027/</id>
-<title>Exploring New Physics with Cosmic Messengers</title>
-<link href="https://conferences.clicvia.com/conference/exploring-new-physics-with-cosmic-2027/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>9–13 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/workshop-on-precision-2027/</id>
-<title>Workshop on Precision Cosmology</title>
-<link href="https://conferences.clicvia.com/conference/workshop-on-precision-2027/"/>
-<updated>2026-11-26T06:00:00Z</updated>
-<summary>9–13 Aug 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/2027-activities/</summary>
 </entry>
 </feed>

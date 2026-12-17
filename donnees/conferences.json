@@ -1,23 +1,23 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-16 01:27",
- "derniere_lecture_reussie": "2026-12-16 01:27",
+ "mis_a_jour": "2026-12-17 12:06",
+ "derniere_lecture_reussie": "2026-12-17 12:06",
  "dernier_passage": {
-  "date": "2026-12-16 01:27",
+  "date": "2026-12-17 12:06",
   "reussi": true
  },
  "statut_source": {
-  "etat": "ok",
-  "raison": "",
-  "depuis": ""
+  "etat": "panne",
+  "raison": "source(s) en panne : Neuro Deadlines (HTTP Error 404: Not Found)",
+  "depuis": "2026-12-17"
  },
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 250,
+   "nombre": 248,
    "brutes": 2399,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:00",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:00",
    "raison": "",
    "depuis": ""
   },
@@ -33,23 +33,23 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:00",
    "raison": "",
    "depuis": ""
   },
   "neuro": {
-   "etat": "ok",
+   "etat": "panne",
    "nombre": 12,
-   "brutes": 12,
+   "brutes": 0,
    "derniere_reussite": "2026-12-16 01:27",
-   "raison": "",
-   "depuis": ""
+   "raison": "HTTP Error 404: Not Found",
+   "depuis": "2026-12-17"
   },
   "bio": {
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:06",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:06",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 147,
+   "nombre": 148,
    "brutes": 168,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:06",
    "raison": "",
    "depuis": ""
   },
@@ -74,102 +74,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-16 01:27",
+   "derniere_reussite": "2026-12-17 12:06",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 468,
+ "nombre": 467,
  "conferences": [
-  {
-   "id": "indocrypt-2026",
-   "acronyme": "INDOCRYPT",
-   "titre": "International Conference on Cryptology in India",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-13",
-   "fin": "2026-12-16",
-   "ville": "Bengaluru",
-   "pays": "IN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "securite"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-27",
-     "type": "article",
-     "libelle": "Extended submission deadline",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://indocrypt2026.cdacb.in/",
-   "rang": "",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "slt-2026",
-   "acronyme": "SLT",
-   "titre": "IEEE Spoken Language Technology (SLT) Workshop",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-13",
-   "fin": "2026-12-16",
-   "ville": "Palermo",
-   "pays": "IT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "graphisme"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-06-24",
-     "type": "resume",
-     "libelle": "Abstract · Abstract registration / full paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-07-01",
-     "type": "article",
-     "libelle": "Abstract registration / full paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://attend.ieee.org/slt-2026/",
-   "rang": "CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "bigdata-2026",
    "acronyme": "BigData",
@@ -400,41 +311,6 @@
     "robo"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "sm-ft-2026",
-   "acronyme": "SM&FT 2026",
-   "titre": "SM&FT 2026 – The XX Workshop on Statistical Mechanics and Nonperturbative Field Theory — Frontiers in Computational Physics",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-16",
-   "fin": "2026-12-18",
-   "ville": "Bari",
-   "pays": "IT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "calcul-physique",
-    "matiere-condensee",
-    "astro"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://agenda.infn.it/event/49926",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3167729",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -2147,6 +2023,39 @@
    "verifie_le": "2026-10-06",
    "page_verifiee": "https://www.finmore.unimore.it/",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "hep-in-the-era-of-advanced-ai-show-and-2027",
+   "acronyme": "",
+   "titre": "HEP in the Era of Advanced AI: Show and Tell",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-01-28",
+   "fin": "2027-01-30",
+   "ville": "Pittsburgh",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.global/event/19559/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3243465",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-17"
   },
   {
    "id": "massive-precision-bottom-and-charm-at-2027",
@@ -6420,10 +6329,10 @@
     "vision",
     "ia-apprentissage"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
+   "date_limite": "2027-01-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
    "dates_limites": [
     {
      "date": "2026-09-01",
@@ -6433,9 +6342,16 @@
      "fuseau": "AoE"
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-01",
      "type": "article",
      "libelle": "Round 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-15",
+     "type": "article",
+     "libelle": "Late Breaking Round",
      "heure": "23:59",
      "fuseau": "AoE"
     }
@@ -14395,6 +14311,40 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "medex-27-2027",
+   "acronyme": "MEDEX'27",
+   "titre": "Matrix Elements for the Double-beta-decay EXperiments (MEDEX'27)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-12",
+   "fin": "2027-07-16",
+   "ville": "Prague",
+   "pays": "CZ",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "nucleaire",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://medex27.utef.cvut.cz/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3243352",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-17"
   },
   {
    "id": "compsac-2027",

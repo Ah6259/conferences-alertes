@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-16T06:00:00Z</updated>
+<updated>2026-12-17T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/medex-27-2027/</id>
+<title>MEDEX'27 2027 — Matrix Elements for the Double-beta-decay EXperiments (MEDEX'27)</title>
+<link href="https://conferences.clicvia.com/conference/medex-27-2027/"/>
+<updated>2026-12-17T06:00:00Z</updated>
+<summary>12–16 Jul 2027 · Prague, Czech Republic · Deadline: see official website · Official: https://medex27.utef.cvut.cz/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/hep-in-the-era-of-advanced-ai-show-and-2027/</id>
+<title>HEP in the Era of Advanced AI: Show and Tell</title>
+<link href="https://conferences.clicvia.com/conference/hep-in-the-era-of-advanced-ai-show-and-2027/"/>
+<updated>2026-12-17T06:00:00Z</updated>
+<summary>28–30 Jan 2027 · Pittsburgh, United States · Deadline: see official website · Official: https://indico.global/event/19559/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/sm-lhc-2027/</id>
 <title>SM@LHC 2027 — Standard Model at the LHC 2027</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-strings-symmetries-and-2027/"/>
 <updated>2026-10-20T06:00:00Z</updated>
 <summary>31 May – 4 Jun 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/481/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-topical-workshop-from-isotope-shift-to-2027/</id>
-<title>MITP Topical Workshop: "From Isotope Shift to Nuclear Clock Spectroscopy"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-from-isotope-shift-to-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>3–7 May 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/478/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-topical-workshop-loop-integrals-for-2027/</id>
-<title>MITP Topical Workshop: "Loop Integrals for Practitioners"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-loop-integrals-for-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>15–19 Mar 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/476/</summary>
 </entry>
 </feed>

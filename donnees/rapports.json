@@ -5077,14 +5077,14 @@
 "2026-12": {
 "chiffres": {
 "afrique": 0,
-"evenements": 47,
+"evenements": 46,
 "limites": 57,
 "limites_conferences": 45,
 "par_continent": {
 "amerique-nord": 8,
 "amerique-sud": 1,
 "asie": 24,
-"europe": 12,
+"europe": 11,
 "oceanie": 2
 },
 "par_domaine": {
@@ -5093,12 +5093,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 7,
+"physique": 6,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 46
+"presentiel": 45
 },
 "par_pays": {
 "AU": 2,
@@ -5112,7 +5112,7 @@
 "HK": 1,
 "ID": 1,
 "IN": 1,
-"IT": 2,
+"IT": 1,
 "JP": 3,
 "MY": 2,
 "NL": 1,
@@ -5126,11 +5126,11 @@
 },
 "par_specialite": {
 "aaoifi-charia": 1,
-"astro": 3,
+"astro": 2,
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
-"calcul-physique": 3,
+"calcul-physique": 2,
 "compta-financiere": 1,
 "compta-generale": 3,
 "donnees": 1,
@@ -5141,7 +5141,6 @@
 "ihm": 1,
 "info-interdisciplinaire": 4,
 "instrumentation": 1,
-"matiere-condensee": 1,
 "medecine": 1,
 "particules": 3,
 "physique-theorique": 1,
@@ -5154,7 +5153,7 @@
 "vision": 1
 },
 "par_type": {
-"atelier": 6,
+"atelier": 5,
 "conference": 41
 },
 "pays": 22,
@@ -6035,29 +6034,6 @@
 "ville": "Tengchong"
 },
 {
-"acronyme": "SM&FT 2026",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-12-16",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-18",
-"id": "sm-ft-2026",
-"lien": "https://agenda.infn.it/event/49926",
-"limites": [],
-"mode": "presentiel",
-"pays": "IT",
-"specialites": [
-"calcul-physique",
-"matiere-condensee",
-"astro"
-],
-"titre": "SM&FT 2026 – The XX Workshop on Statistical Mechanics and Nonperturbative Field Theory — Frontiers in Computational Physics",
-"type": "atelier",
-"ville": "Bari"
-},
-{
 "acronyme": "",
 "annee": 2026,
 "continent": "europe",
@@ -6282,7 +6258,7 @@
 "lien": "https://saiconference.com/CVC",
 "limites": [
 {
-"date": "2026-12-15",
+"date": "2026-12-01",
 "type": "article"
 }
 ],
@@ -7392,7 +7368,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-16",
+"derniere_date": "2026-12-17",
 "fini": false,
 "premier_jour": "2026-12-02"
 }
