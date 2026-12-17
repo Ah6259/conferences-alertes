@@ -185,8 +185,8 @@ PHOTOS = [{
 COMPTEUR = "https://prix-eaux-tunisie.goatcounter.com"
 FORMSPREE = "https://formspree.io"
 EMAIL_API = "https://api-email.clicvia.com"   # e-mail automatique au visiteur (A.17, 25/11/2026)
-CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-       f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE} {EMAIL_API}; "
+CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; "
+       f"font-src 'self'; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE} {EMAIL_API}; "
        f"form-action 'self' https://docs.google.com {FORMSPREE}; frame-src 'none'; object-src 'none'; base-uri 'self'")
 
 # ------------------------------------------------------------ Alertes Pro (abonnement payant, comme le site Appels d'offres)
@@ -700,6 +700,49 @@ def fiche_maigre(c):
 CATEGORIES = ("specialite/", "pays/", "mois/", "continent/", "domaine/")   # page de catégorie avec moins de 2 conférences = maigre (B.1)
 
 
+# ---- clicvia-ds (§ 91, lot 2 du 17/12/2026) : design system COMMUN de tous les sites Clicvia (outils communs/design-system/ de
+# projets-ahmed, copié TEL QUEL dans assets/clicvia-ds/ par synchroniser.py, jamais modifié ici). Police hébergée dans le site
+# (plus de Google Fonts : page + CSP font-src 'self'), module chargé AVANT style.css (même ?v=), <html class="ds">, pied signé Clicvia.
+# Une page arabe précharge Noto Kufi Arabic au lieu de Figtree.
+def tete_ds(racine, v, police="figtree-latin"):
+    return (f'<!-- clicvia-ds (§ 91) : design system commun de tous les sites Clicvia, police hébergée dans le site -->\n'
+            f'<link rel="preload" href="{racine}assets/clicvia-ds/fonts/{police}.woff2" as="font" type="font/woff2" crossorigin>\n'
+            f'<link rel="stylesheet" href="{racine}assets/clicvia-ds/clicvia-ds.css?v={v}">')
+
+
+def brancher_ds(h):
+    """Page DÉJÀ sur le disque (ancienne page jamais refaite) : même en-tête clicvia-ds que les pages du jour (idempotent)."""
+    m = re.search(r'<link rel="stylesheet" href="([^"]*)assets/style\.css\?v=([0-9a-f]+)">', h)
+    if not m:
+        return h
+    if "clicvia-ds.css" not in h:
+        t = tete_ds(m.group(1), m.group(2), "noto-kufi-arabic" if re.search(r'<html lang="ar"', h) else "figtree-latin")
+        h = h.replace(m.group(0), t + "\n" + m.group(0), 1)
+    h = re.sub(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">(<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>)?\n?', "", h)
+    h = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">\n?', "", h)
+    h = h.replace(" https://fonts.googleapis.com", "").replace(" https://fonts.gstatic.com", "")
+    h = re.sub(r"<html ([^>]*)>", lambda x: x.group(0) if 'class="ds"' in x.group(1) else f'<html {x.group(1)} class="ds">', h, count=1)
+    if 'name="color-scheme"' not in h:
+        h = re.sub(r'<meta name="theme-color" content="(#[0-9A-Fa-f]{6})">',
+                   lambda x: f'<meta name="color-scheme" content="light dark">\n<meta name="theme-color" content="{x.group(1)}" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0A111A" media="(prefers-color-scheme: dark)">', h, count=1)
+    return h.replace('<footer id="pied">', '<footer id="pied" class="ds-pied">', 1)
+
+
+def brancher_ds_disque(racine):
+    """Toutes les pages du disque (anciennes pages comprises) : clicvia-ds. Renvoie le nombre de pages changées."""
+    n = 0
+    for dossier, sous, fichiers in os.walk(racine):
+        sous[:] = [x for x in sous if x not in ("node_modules", ".git", "donnees", "tools", "robot")]
+        for f in fichiers:
+            if f.endswith(".html"):
+                c = os.path.join(dossier, f)
+                h0 = open(c, encoding="utf-8").read()
+                h = brancher_ds(h0)
+                if h != h0:
+                    open(c, "w", encoding="utf-8", newline="\n").write(h)
+                    n += 1
+    return n
+
 def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", classe_hero="", scripts=(), alternates=True, og_image=None, og_type="website",
          indexer=True, og_titre=None):
     titre, description = titre_seo(titre), desc_seo(description)
@@ -709,7 +752,7 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
     # jour où elle aura sa propre adresse (fr/, ar/ : chantier « une adresse par langue », tools/pages_langues.py des Mosquées).
     alt = ""
     return f"""<!doctype html>
-<html lang="en" dir="ltr" translate="no" data-racine="{racine}">
+<html lang="en" dir="ltr" translate="no" data-racine="{racine}" class="ds">
 <head>
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
@@ -728,7 +771,8 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
 <meta name="apple-mobile-web-app-title" content="Conferences">
 <link rel="manifest" href="{racine}manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="Conference Radar — all" href="{racine}flux/tout.xml">
-<meta name="theme-color" content="#3B2F96">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3B2F96" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0A111A" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="{E(og_titre or titre.split(' | ')[0])}">
 <meta property="og:description" content="{E(description)}">
 <meta property="og:url" content="{canon}">
@@ -738,8 +782,7 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
 <meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+{tete_ds(racine, v)}
 <link rel="stylesheet" href="{racine}assets/style.css?v={v}">
 {jsonld}<script src="{racine}assets/textes.js?v={v}"></script>
 <script src="{racine}assets/page.js?v={v}"></script>
@@ -760,7 +803,7 @@ def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", 
 <div class="alerte-panne{' on' if etat['panne'] else ''}" id="alerte-panne" role="status">{E(etat['message'])}</div>
 {contenu}
 </main>
-<footer id="pied"><div class="wrap"><p>Sources : CCF Deadlines, AI Deadlines, HCI Deadlines, Neuro Deadlines, Bioinformatics Conferences, RoboDDL (MIT) · INSPIRE-HEP (CC0) · official organiser pages · © 2026 Radar des conférences / Conference Radar — tous droits réservés.</p>
+<footer id="pied" class="ds-pied"><div class="wrap"><p>Sources : CCF Deadlines, AI Deadlines, HCI Deadlines, Neuro Deadlines, Bioinformatics Conferences, RoboDDL (MIT) · INSPIRE-HEP (CC0) · official organiser pages · © 2026 Radar des conférences / Conference Radar — tous droits réservés.</p>
 <p>{L('<a href="https://clicvia.com/confidentialite/" rel="noopener">Confidentialité</a> · <a href="https://clicvia.com/conditions/" rel="noopener">Conditions d&#39;utilisation</a>', '<a href="https://clicvia.com/en/confidentialite/" rel="noopener">Privacy</a> · <a href="https://clicvia.com/en/conditions/" rel="noopener">Terms of use</a>', '<a href="https://clicvia.com/ar/confidentialite/" rel="noopener">الخصوصية</a> · <a href="https://clicvia.com/ar/conditions/" rel="noopener">شروط الاستعمال</a>')}</p></div></footer>
 <script data-goatcounter="{COMPTEUR}/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
@@ -1301,7 +1344,7 @@ def pages_abonnement(confs, adr, v, etat):
 # ------------------------------------------------------------ construction
 def version_assets(sortie):
     h = hashlib.sha1()
-    for f in ("style.css", "textes.js", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"):
+    for f in ("clicvia-ds/clicvia-ds.css", "style.css", "textes.js", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"):
         p = os.path.join(sortie, "assets", f)
         if os.path.exists(p):
             with open(p, "rb") as fh:
@@ -1806,6 +1849,7 @@ def construire(donnees, sortie, jour):
     # plan du site (25/11/2026, plan Google) : B.1 une page en noindex n'y est jamais ; B.2 date = dernier VRAI changement de chaque
     # page (robot/lastmod.py, mémoire donnees/lastmod.json : empreinte sans dates, heure, ?v=, compte à rebours ni bandeau de panne),
     # jamais « aujourd'hui » pour tout ; un rapport du mois garde la date de ses chiffres
+    brancher_ds_disque(sortie)   # clicvia-ds (§ 91) : anciennes pages du disque comprises
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import lastmod as LM
     noindex = lambda c: re.search(r'<meta name="robots" content="[^"]*noindex', open(os.path.join(sortie, c + "index.html"), encoding="utf-8").read())
