@@ -26,7 +26,7 @@ _DATES = [
 ]
 
 
-VERSION = 2   # à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
+VERSION = 3   # 3 = compteurs « N à venir » ignorés (Conférences, 18/12/2026) ; à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
 
 
 def empreinte(html, ignorer=()):

@@ -1879,7 +1879,10 @@ def construire(donnees, sortie, jour):
     noindex = lambda c: re.search(r'<meta name="robots" content="[^"]*noindex', open(os.path.join(sortie, c + "index.html"), encoding="utf-8").read())
     chemins_sm = [c for c in [c for c, _ in pages] + list(videos) if os.path.exists(os.path.join(sortie, c + "index.html")) and not noindex(c)]
     ignorer = [re.compile(r'<small class="reste">.*?</small>', re.S), re.compile(r'data-panne="\d"'), re.compile(r'data-maj(?:-texte)?="[^"]*"'),
-               re.compile(r'<div class="alerte-panne[^"]*" id="alerte-panne"[^>]*>.*?</div>', re.S)]
+               re.compile(r'<div class="alerte-panne[^"]*" id="alerte-panne"[^>]*>.*?</div>', re.S),
+               # GOOGLE.SORTI (18/12/2026) : les compteurs « N à venir » des tuiles de domaines, répétés sur TOUTES les pages, changeaient
+               # l'empreinte chaque jour -> 93 adresses sur 111 datées « aujourd'hui » chaque nuit (lastmod de nouveau ignoré par Google)
+               re.compile(r'(?:\u2066)?\d+(?:\u2069)?\s(?:à venir|upcoming|قادم)')]
     # PLAN DU SITE RÉDUIT (VIS.3 point 2, 27/11/2026 ; « fais tout le plan » d'Ahmed du 26/11 ; règle commune § 72) : Google ne prenait
     # que 3 pages de nos sites ; ici l'accueil était « explorée, non indexée » sur 439 adresses. Le plan garde les pages principales, les
     # catégories (domaines, spécialités, continents, pays, mois) et le DERNIER rapport du mois ; les fiches des conférences (vie courte,

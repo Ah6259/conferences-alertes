@@ -297,3 +297,13 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
 
 ## 06/12/2026 — messages Telegram MUETS (règle commune § 78, Ahmed : « ne pas déranger les visiteurs avec les alarmes »)
 - Tout message d'un robot vers le canal / groupe Telegram part avec `disable_notification` (le message arrive sans sonnerie) ; test qui le vérifie (tools/test_pannes.py).
+
+## 18/12/2026 — GOOGLE.SORTI (défaut « google-sorti-conferences ») : enquête + lastmod vraiment honnête
+- Enquête : 205 affichages Google du 21/10 au 17/11, 0 du 18/11 au 15/12 ; accueil « Explorée, actuellement non indexée », pas revu par
+  Google depuis le 12/10. AUCUN blocage technique : 200 pour Googlebot, canonical = la page, pas de noindex, robots.txt ouvert, plan du
+  site 111 adresses (§ 72 point 4) toutes en 200, ancienne adresse github.io en 301, Cloudflare (orange depuis le 17/12, sans limite de
+  vitesse) postérieur à la chute. Même chute que le domaine entier (rapport du 26/11 : 18 pages indexées sur 8 810).
+- Seul défaut du générateur trouvé : le lastmod « honnête » (B.2) ne l'était pas : les compteurs « N à venir » des tuiles de domaines,
+  répétés sur toutes les pages, changeaient l'empreinte chaque nuit -> 93 adresses sur 111 datées « aujourd'hui » chaque jour (Google
+  ignore alors le lastmod). Réparé : compteurs ignorés dans l'empreinte (`robot/construire_site.py`), `robot/lastmod.py` VERSION 3
+  (mémoire refaite depuis git). Tests : test_site 271/271, test_sw, test_avis, test_pannes verts.
