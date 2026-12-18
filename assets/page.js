@@ -168,6 +168,20 @@ if ("serviceWorker" in navigator && location.protocol === "https:") {
   });
 })();
 
+/* Clics vers nos autres sites (18/12/2026, règle commune § 90 : navigation, jamais une visite) : tout lien data-lien="<départ>-<arrivée>"
+   (lien vers FATMA Research Data des pages comptabilité / finance / finance islamique) est compté comme ÉVÉNEMENT
+   « /conferences-alertes/lien-site/<nom> » (lu par le robot commun liens-entre-sites). Rien si GoatCounter est absent ; le lien s'ouvre toujours. */
+(function () {
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[data-lien]");
+    if (!a) return;
+    var nom = (a.getAttribute("data-lien") || "").replace(/[^a-z-]/g, "");
+    if (!nom) return;
+    try { if (window.goatcounter && typeof window.goatcounter.count === "function")
+      window.goatcounter.count({ path: "/conferences-alertes/lien-site/" + nom, title: "Lien vers un autre site Clicvia (" + nom + ")", event: true }); } catch (x) {}
+  });
+})();
+
 /* >>> vidéo de présentation : page video/ partagée par le bouton « Partager » (outil vidéos d'Ahmed) */
 /* Adresse du site (11 octobre 2026) : conferences.clicvia.com (racine « / ») ; l'ancienne adresse ah6259.github.io/conferences-alertes/ redirige
    vers elle. BASE_SITE = dossier du site selon l'adresse ; GoatCounter garde le préfixe /conferences-alertes (compteur commun). */

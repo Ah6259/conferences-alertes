@@ -1,7 +1,7 @@
 {
  "_version": 2,
  "a-propos/index.html": {
-  "empreinte": "9b1cf7dbf2e5c1b9",
+  "empreinte": "61ca66a489cceaf8",
   "date": "2026-12-18"
  },
  "abonnement/conditions/index.html": {
@@ -41,15 +41,15 @@
   "date": "2026-12-18"
  },
  "domaine/comptabilite/index.html": {
-  "empreinte": "99108f34bf53f9d7",
+  "empreinte": "907acb0604b3e42c",
   "date": "2026-12-18"
  },
  "domaine/finance-islamique/index.html": {
-  "empreinte": "58c03dae811232ad",
+  "empreinte": "ff6096a298cabe08",
   "date": "2026-12-18"
  },
  "domaine/finance/index.html": {
-  "empreinte": "8395bba97fe168fa",
+  "empreinte": "d4cfc20b86fb7be0",
   "date": "2026-12-18"
  },
  "domaine/informatique/index.html": {
@@ -277,16 +277,16 @@
   "date": "2026-12-18"
  },
  "specialite/audit/index.html": {
-  "empreinte": "ae2bfe6ed66b0582",
-  "date": "2026-12-17"
+  "empreinte": "d8e50489d74e2be9",
+  "date": "2026-12-18"
  },
  "specialite/banque-islamique/index.html": {
-  "empreinte": "793e18c60df3963a",
-  "date": "2026-12-17"
+  "empreinte": "0f7d195b16cdf856",
+  "date": "2026-12-18"
  },
  "specialite/banque/index.html": {
-  "empreinte": "47e9148e5147a660",
-  "date": "2026-12-17"
+  "empreinte": "cfbb1621ce58c00b",
+  "date": "2026-12-18"
  },
  "specialite/bioinformatique/index.html": {
   "empreinte": "704b1c606855114e",
@@ -301,12 +301,12 @@
   "date": "2026-12-17"
  },
  "specialite/compta-financiere/index.html": {
-  "empreinte": "40b348b041e57c7f",
-  "date": "2026-12-17"
+  "empreinte": "d8b1d41be05fa3e7",
+  "date": "2026-12-18"
  },
  "specialite/compta-generale/index.html": {
-  "empreinte": "326f05e3c0fa6fd6",
-  "date": "2026-12-17"
+  "empreinte": "b1da34f66fab695e",
+  "date": "2026-12-18"
  },
  "specialite/compta-gestion/index.html": {
   "empreinte": "99684d1d41f7b6d7",
@@ -317,8 +317,8 @@
   "date": "2026-12-18"
  },
  "specialite/economie-islamique/index.html": {
-  "empreinte": "faf4c86dd628d3ff",
-  "date": "2026-12-17"
+  "empreinte": "9a164bde49ab6bb6",
+  "date": "2026-12-18"
  },
  "specialite/fabrication/index.html": {
   "empreinte": "dd202aad3d57e487",
@@ -345,8 +345,8 @@
   "date": "2026-12-17"
  },
  "specialite/gouvernance/index.html": {
-  "empreinte": "9637f0b9983e78bf",
-  "date": "2026-12-17"
+  "empreinte": "90ab1eb7a0672985",
+  "date": "2026-12-18"
  },
  "specialite/graphisme/index.html": {
   "empreinte": "843df231556ed4f3",
@@ -421,8 +421,8 @@
   "date": "2026-12-18"
  },
  "specialite/sukuk/index.html": {
-  "empreinte": "8367ecf78c7fb365",
-  "date": "2026-12-17"
+  "empreinte": "d090fb6f80109b8d",
+  "date": "2026-12-18"
  },
  "specialite/systemes/index.html": {
   "empreinte": "abfabee7629815b6",
@@ -437,8 +437,8 @@
   "date": "2026-12-18"
  },
  "specialite/zakat-waqf/index.html": {
-  "empreinte": "cdd1fad2df6bcb88",
-  "date": "2026-12-17"
+  "empreinte": "ee24d6f06ff239a0",
+  "date": "2026-12-18"
  },
  "video/index.html": {
   "empreinte": "cd8a46849564b5b8",

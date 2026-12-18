@@ -624,6 +624,25 @@ def encadre_domaine(d, sel):
                        "abonnement-domaine", domaine=d, n=len(sel))
 
 
+# 18/12/2026 (décision D-021 d'Ahmed, outil commun liens-entre-sites, thème conf -> data) : lien COURT vers la base de données de
+# recherche FATMA Research Data (data.clicvia.com), SEULEMENT sur les pages des domaines et spécialités où elle sert (comptabilité,
+# finance, banque, audit, gouvernance, finance islamique) ; jamais ailleurs. § 73.7 : ce site n'existe qu'en anglais = son adresse
+# unique dans les trois langues, le texte français et arabe le dit. Clic compté « lien-site/conferences-data » (§ 90, assets/page.js).
+URL_DATA = "https://data.clicvia.com/"
+DOMAINES_DATA = {"comptabilite", "finance", "finance-islamique"}
+SPECS_DATA = {"compta-generale", "compta-financiere", "audit", "gouvernance", "banque", "economie-islamique", "banque-islamique",
+              "sukuk", "takaful", "zakat-waqf", "aaoifi-charia"}
+
+
+def lien_donnees():
+    return (f'<p class="carte lien-donnees" id="lien-donnees">📊 '
+            f'<a href="{URL_DATA}" rel="noopener" data-lien="conferences-data">'
+            f'{L("Données pour vos recherches : FATMA Research Data", "Data for your research: FATMA Research Data", "بيانات لبحوثكم: ⁨FATMA Research Data⁩")}</a> '
+            f'{L("— base gratuite des banques islamiques (états financiers, audit, gouvernance charia, ESG), en Excel et Stata. Site en anglais.",
+                 "— free database of Islamic banks (financial statements, audit, Sharia governance, ESG), in Excel and Stata.",
+                 "— قاعدة مجانية للبنوك الإسلامية (القوائم المالية، التدقيق، الحوكمة الشرعية، المؤشرات البيئية والاجتماعية) بصيغتي ⁨Excel⁩ و⁨Stata⁩. الموقع بالإنجليزية.")}</p>')
+
+
 def encadre_lieu(n3, sel, clic, mois=False):
     a, b, c = n_conf(len(sel))
     if mois:
@@ -1522,7 +1541,8 @@ def construire(donnees, sortie, jour):
     <p class="intro">{L(f"{len(sel)} conférences à venir, avec leur date limite de soumission et leur lien officiel.", f"{len(sel)} upcoming conferences, with their submission deadline and official link.", f"{ISO(len(sel))} مؤتمر قادم مع آخر أجل للإرسال والرابط الرسمي.")}</p>"""
         avant = (f'<section class="carte"><h2>{L("Spécialités", "Specialties", "التخصصات")}</h2>{grille(paires_specs(sel, d), "../../", "specialite", "grille-specs")}</section>'
                  f'{boutons_alertes(adr, [d], "../../")}{encadre_domaine(d, sel)}')
-        apres = f'<h2 class="titre-section">{L("Autres domaines", "Other fields", "مجالات أخرى")}</h2>{tuiles_domaines(vis, "../../", d)}'
+        apres = ((lien_donnees() if d in DOMAINES_DATA else "")
+                 + f'<h2 class="titre-section">{L("Autres domaines", "Other fields", "مجالات أخرى")}</h2>{tuiles_domaines(vis, "../../", d)}')
         titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, deadlines | Conference Radar"  # BING.TITRES : une langue (§ 73)
         desc = f"Upcoming {n3[1].lower()} conferences with submission deadlines and official links. Free alerts."
         pages.append(page_liste(f"domaine/{d}/", "../../", titre, desc, hero, sel, jour, v, etat, sans=("domaine",), avant=avant, apres=apres))
@@ -1537,7 +1557,8 @@ def construire(donnees, sortie, jour):
     {dessin(s[1], "hero-ic")}
     <h1>{LL(n3)}</h1>
     <p class="intro">{L(f"{len(sel)} conférences à venir dans cette spécialité, avec leur date limite de soumission.", f"{len(sel)} upcoming conferences in this specialty, with their submission deadline.", f"{ISO(len(sel))} مؤتمر قادم في هذا التخصص مع آخر أجل للإرسال.")}</p>"""
-        apres = f'<h2 class="titre-section">{L("Autres spécialités du domaine", "Other specialties in this field", "تخصصات أخرى في المجال")}</h2>{grille(paires_specs(vis, s[1]), "../../", "specialite", "grille-specs", s[0])}'
+        apres = ((lien_donnees() if s[0] in SPECS_DATA else "")
+                 + f'<h2 class="titre-section">{L("Autres spécialités du domaine", "Other specialties in this field", "تخصصات أخرى في المجال")}</h2>{grille(paires_specs(vis, s[1]), "../../", "specialite", "grille-specs", s[0])}')
         avant = f'<p class="alertes-btn"><a class="btn-alerte btn-rss" href="../../flux/specialite-{s[0]}.xml">{ICONE_RSS}{L("Flux RSS gratuit de cette spécialité", "Free RSS feed for this specialty", "خلاصة ⁨RSS⁩ مجانية لهذا التخصص")}</a></p>' + encadre_specialite(s[0], sel)
         titre = f"{n3[1]} conferences {ANS}: {len(sel)} upcoming, CFP deadlines | Conference Radar"
         desc = f"Upcoming {n3[1]} conferences and calls for papers with deadlines and official links. Free alerts."
@@ -1665,6 +1686,9 @@ def construire(donnees, sortie, jour):
         ("<b>Encadré « Recevoir ces alertes »</b> sur les pages par spécialité, domaine, continent, pays et mois : il reprend le nombre de conférences de la page ; depuis une spécialité ou un domaine, le bouton ouvre les Alertes Pro avec ce choix déjà coché.",
          "<b>“Get these alerts” box</b> on the pages by specialty, field, continent, country and month: it shows the page's number of conferences; from a specialty or a field, the button opens Pro Alerts with that choice already ticked.",
          "<b>إطار «تلقَّ هذه التنبيهات»</b> في صفحات التخصص والمجال والقارة والبلد والشهر: يذكر عدد مؤتمرات الصفحة؛ ومن صفحة تخصص أو مجال يفتح الزر تنبيهات Pro مع هذا الاختيار محدّدًا مسبقًا."),
+        ("<b>Données pour vos recherches</b> : sur les pages de la comptabilité, de la finance, de la banque, de l'audit, de la gouvernance et de la finance islamique, un lien vers FATMA Research Data (data.clicvia.com), base de données gratuite des banques islamiques, du même éditeur (site en anglais).",
+         "<b>Data for your research</b>: on the accounting, finance, banking, audit, governance and Islamic finance pages, a link to FATMA Research Data (data.clicvia.com), a free database of Islamic banks from the same publisher.",
+         "<b>بيانات لبحوثكم</b>: في صفحات المحاسبة والمالية والبنوك والتدقيق والحوكمة والمالية الإسلامية، رابط نحو ⁨FATMA Research Data⁩ (⁨data.clicvia.com⁩)، قاعدة بيانات مجانية للبنوك الإسلامية من الناشر نفسه (الموقع بالإنجليزية)."),
         ("<b>Alertes Pro</b> sur Telegram : voir plus bas.", "<b>Pro Alerts</b> on Telegram: see below.", "<b>تنبيهات Pro</b> على تيليغرام: انظر أسفله."),
         ("<b>Choisir ses spécialités</b> (inscription aux Alertes Pro) : un domaine par partie repliée, des pastilles à cocher, une case « Tout le domaine », une recherche (par exemple « CATIA » ou « usinage ») et le nombre de spécialités choisies. Toutes les spécialités sont proposées, même sans conférence aujourd'hui : vous recevez la première dès qu'elle arrive.",
          "<b>Choosing your specialties</b> (Pro Alerts sign-up): one folded section per field, tick-box chips, a “Whole field” box, a search (for example “CATIA” or “machining”) and the number of specialties chosen. Every specialty is offered, even without a conference today: you get the first one as soon as it arrives.",
