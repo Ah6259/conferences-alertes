@@ -912,24 +912,24 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
       /<b>Choisir ses spécialités<\/b>[^<]*Tout le domaine[\s\S]*<b>Choosing your specialties<\/b>[\s\S]*<b>اختيار التخصصات<\/b>/],
     ["génie mécanique, fabrication / usinage, CAO / FAO (06/12/2026)", /"genie-mecanique"/.test(lire("robot/classement.py")),
       /<b>Génie mécanique, fabrication \/ usinage et CAO \/ FAO<\/b>[\s\S]*<b>Mechanical engineering, manufacturing/],
-    ["lien « Données pour vos recherches » vers FATMA Research Data (18/12/2026)", /id="lien-donnees"/.test(lire("specialite/banque-islamique/index.html")),
-      /<b>Données pour vos recherches<\/b>[^<]*FATMA Research Data[\s\S]*<b>Data for your research<\/b>[\s\S]*<b>بيانات لبحوثكم<\/b>/],
+    ["lien « Données pour vos recherches » vers Islamic Finance Research Data (18/12/2026)", /id="lien-donnees"/.test(lire("specialite/banque-islamique/index.html")),
+      /<b>Données pour vos recherches<\/b>[^<]*Islamic Finance Research Data[\s\S]*<b>Data for your research<\/b>[\s\S]*<b>بيانات لبحوثكم<\/b>/],
     ["éditeur Clicvia (données pour Google, 22/11/2026)", /clicvia\.com\/#organisation/.test(acc2), /Publié par <a href="https:\/\/clicvia\.com\/"/]];
   const manque = FONCTIONS.filter(([, sur, re]) => sur && !re.test(apx)).map(([n]) => n);
   check(`page « Comment fonctionne le site ? » à jour : chaque fonction du site y est expliquée (${FONCTIONS.length} fonctions)` + (manque.length ? " — manque : " + manque.join(", ") : ""),
     manque.length === 0);
-  // 18/12/2026 (D-021, outil commun liens-entre-sites) : lien vers FATMA Research Data SEULEMENT sur les pages où il sert ; § 73.7 : site
+  // 18/12/2026 (D-021, outil commun liens-entre-sites) : lien vers Islamic Finance Research Data SEULEMENT sur les pages où il sert ; § 73.7 : site
   // en anglais seulement = son adresse unique (jamais ?lang= ni /fr/), texte FR et AR qui le dit ; clic compté lien-site/ (§ 90)
   {
     const avec = ["specialite/banque-islamique", "specialite/audit", "domaine/finance-islamique", "domaine/comptabilite"].filter(p => existsSync(join(root, p, "index.html")));
     const sans = ["specialite/ia-apprentissage", "domaine/informatique", "domaine/physique", "specialite/fiscalite", "specialite/fintech"].filter(p => existsSync(join(root, p, "index.html")));
     const bloc = p => (lire(p + "/index.html").match(/<p class="carte lien-donnees"[\s\S]*?<\/p>/) || [""])[0];
     const bon = b => /href="https:\/\/data\.clicvia\.com\/"/.test(b) && /data-lien="conferences-data"/.test(b) && /Site en anglais/.test(b) && /الموقع بالإنجليزية/.test(b);
-    check(`§ 73.7 : lien FATMA Research Data sur les pages comptabilité / finance islamique (${avec.length}), adresse unique, « site en anglais » en FR et AR`,
+    check(`§ 73.7 : lien Islamic Finance Research Data sur les pages comptabilité / finance islamique (${avec.length}), adresse unique, « site en anglais » en FR et AR`,
       avec.length >= 2 && avec.every(p => bon(bloc(p))));
-    check(`lien FATMA Research Data ABSENT des pages sans rapport (${sans.length} : informatique, physique, fiscalité, fintech…)`,
+    check(`lien Islamic Finance Research Data ABSENT des pages sans rapport (${sans.length} : informatique, physique, fiscalité, fintech…)`,
       sans.length >= 2 && sans.every(p => !/data\.clicvia\.com/.test(lire(p + "/index.html"))));
-    check("clic vers FATMA Research Data compté (événement /conferences-alertes/lien-site/<nom>, § 90)", /a\[data-lien\]/.test(js) && /\/conferences-alertes\/lien-site\//.test(js));
+    check("clic vers Islamic Finance Research Data compté (événement /conferences-alertes/lien-site/<nom>, § 90)", /a\[data-lien\]/.test(js) && /\/conferences-alertes\/lien-site\//.test(js));
   }
   check("page « Comment fonctionne le site ? » : titre h1 (FR, EN, AR), lien dans le pied de page (page.js) et sur l'accueil, dans le plan du site",
     /<h1><span data-l="fr">Comment fonctionne le site \?<\/span><span data-l="en">How does the site work\?<\/span><span data-l="ar">كيف يعمل الموقع؟<\/span><\/h1>/.test(apx)

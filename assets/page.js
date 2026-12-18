@@ -169,7 +169,7 @@ if ("serviceWorker" in navigator && location.protocol === "https:") {
 })();
 
 /* Clics vers nos autres sites (18/12/2026, règle commune § 90 : navigation, jamais une visite) : tout lien data-lien="<départ>-<arrivée>"
-   (lien vers FATMA Research Data des pages comptabilité / finance / finance islamique) est compté comme ÉVÉNEMENT
+   (lien vers Islamic Finance Research Data des pages comptabilité / finance / finance islamique) est compté comme ÉVÉNEMENT
    « /conferences-alertes/lien-site/<nom> » (lu par le robot commun liens-entre-sites). Rien si GoatCounter est absent ; le lien s'ouvre toujours. */
 (function () {
   document.addEventListener("click", function (e) {
