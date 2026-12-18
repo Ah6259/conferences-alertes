@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-17 12:06",
- "derniere_lecture_reussie": "2026-12-17 12:06",
+ "mis_a_jour": "2026-12-18 11:43",
+ "derniere_lecture_reussie": "2026-12-18 11:43",
  "dernier_passage": {
-  "date": "2026-12-17 12:06",
+  "date": "2026-12-18 11:43",
   "reussi": true
  },
  "statut_source": {
@@ -16,8 +16,8 @@
   "ccfddl": {
    "etat": "ok",
    "nombre": 248,
-   "brutes": 2399,
-   "derniere_reussite": "2026-12-17 12:00",
+   "brutes": 2400,
+   "derniere_reussite": "2026-12-18 11:37",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-17 12:00",
+   "derniere_reussite": "2026-12-18 11:37",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-17 12:00",
+   "derniere_reussite": "2026-12-18 11:37",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-17 12:06",
+   "derniere_reussite": "2026-12-18 11:43",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-17 12:06",
+   "derniere_reussite": "2026-12-18 11:43",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 148,
-   "brutes": 168,
-   "derniere_reussite": "2026-12-17 12:06",
+   "nombre": 149,
+   "brutes": 169,
+   "derniere_reussite": "2026-12-18 11:43",
    "raison": "",
    "depuis": ""
   },
@@ -74,54 +74,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-17 12:06",
+   "derniere_reussite": "2026-12-18 11:43",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 467,
+ "nombre": 468,
  "conferences": [
-  {
-   "id": "bigdata-2026",
-   "acronyme": "BigData",
-   "titre": "IEEE International Conference on Big Data",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-14",
-   "fin": "2026-12-17",
-   "ville": "Phoenix",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "info-interdisciplinaire"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-21",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://bigdataieee.org/BigData2026/",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "middleware-2026",
    "acronyme": "Middleware",
@@ -311,41 +270,6 @@
     "robo"
    ],
    "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "xix-black-holes-2026",
-   "acronyme": "",
-   "titre": "XIX Black Holes Workshop",
-   "annee": 2026,
-   "type": "atelier",
-   "debut": "2026-12-17",
-   "fin": "2026-12-18",
-   "ville": "Braga",
-   "pays": "PT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "physique"
-   ],
-   "specialites": [
-    "astro",
-    "particules",
-    "physique-theorique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://indico.lip.pt/event/2241/",
-   "rang": "",
-   "sources": [
-    "inspire"
-   ],
-   "identifiant_source": "inspire-3204312",
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
@@ -3092,6 +3016,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-12-02"
+  },
+  {
+   "id": "sgws-fw27-2027",
+   "acronyme": "SGWS-FW27",
+   "titre": "1st Sardinian Gravitational Wave Science Focus Week (SGWS-FW27) — International PhD School & Scientific Workshop",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-02-22",
+   "fin": "2027-02-26",
+   "ville": "Cagliari",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "calcul-physique",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://sgwscommunity.pythonanywhere.com/events/focus-week-2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3243885",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-18"
   },
   {
    "id": "tropical-methods-in-quantum-field-2027",
@@ -7381,6 +7340,41 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "asapp2027",
+   "acronyme": "ASAPP2027",
+   "titre": "Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-03",
+   "fin": "2027-05-07",
+   "ville": "Otranto",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules",
+    "instrumentation"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.cern.ch/e/asapp2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3244733",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-18"
+  },
+  {
    "id": "claf-ctp-saifr-latin-american-school-on-neutrino-2027",
    "acronyme": "",
    "titre": "CLAF/CTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
@@ -9085,10 +9079,10 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-17",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-10",
@@ -10614,7 +10608,7 @@
   },
   {
    "id": "icwip-2027",
-   "acronyme": "ICWIP",
+   "acronyme": "ICWIP 2027",
    "titre": "9th International Conference on Women in Physics",
    "annee": 2027,
    "type": "conference",
@@ -19940,6 +19934,96 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-29"
+  },
+  {
+   "id": "sigmod-2028",
+   "acronyme": "SIGMOD",
+   "titre": "ACM Conference on Management of Data",
+   "annee": 2028,
+   "type": "conference",
+   "debut": "2028-06-17",
+   "fin": "2028-06-23",
+   "ville": "Seoul",
+   "pays": "KR",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "2027-01-10",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-01-10",
+     "type": "resume",
+     "libelle": "Abstract · round 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-17",
+     "type": "article",
+     "libelle": "round 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-10",
+     "type": "resume",
+     "libelle": "Abstract · round 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-17",
+     "type": "article",
+     "libelle": "round 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-07-10",
+     "type": "resume",
+     "libelle": "Abstract · round 3",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-07-17",
+     "type": "article",
+     "libelle": "round 3",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-10-10",
+     "type": "resume",
+     "libelle": "Abstract · round 4",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-10-17",
+     "type": "article",
+     "libelle": "round 4",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://2028.sigmod.org/",
+   "rang": "CORE A* · CCF A",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-18"
   }
  ]
 }

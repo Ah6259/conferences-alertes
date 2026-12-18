@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-17T06:00:00Z</updated>
+<updated>2026-12-18T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/asapp2027/</id>
+<title>ASAPP2027 — Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)</title>
+<link href="https://conferences.clicvia.com/conference/asapp2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>3–7 May 2027 · Otranto, Italy · Deadline: see official website · Official: https://indico.cern.ch/e/asapp2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sgws-fw27-2027/</id>
+<title>SGWS-FW27 2027 — 1st Sardinian Gravitational Wave Science Focus Week (SGWS-FW27) — International PhD School &amp; Scientific Workshop</title>
+<link href="https://conferences.clicvia.com/conference/sgws-fw27-2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>22–26 Feb 2027 · Cagliari, Italy · Deadline: see official website · Official: https://sgwscommunity.pythonanywhere.com/events/focus-week-2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/medex-27-2027/</id>
 <title>MEDEX'27 2027 — Matrix Elements for the Double-beta-decay EXperiments (MEDEX'27)</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/qis-hep-2027/"/>
 <updated>2026-11-10T06:00:00Z</updated>
 <summary>20–22 Jan 2027 · Upton, United States · Deadline: see official website · Official: https://www.bnl.gov/qpc27/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/18th-vienna-conference-on-instrumentation-2028/</id>
-<title>18th Vienna Conference on Instrumentation — VCI2028</title>
-<link href="https://conferences.clicvia.com/conference/18th-vienna-conference-on-instrumentation-2028/"/>
-<updated>2026-11-09T06:00:00Z</updated>
-<summary>21–25 Feb 2028 · Vienna, Austria · Deadline: see official website · Official: https://indico.cern.ch/e/vci2028</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/qsm-2027/</id>
-<title>QSM 2027 — Quantum Sensing and Metrology</title>
-<link href="https://conferences.clicvia.com/conference/qsm-2027/"/>
-<updated>2026-11-09T06:00:00Z</updated>
-<summary>11–15 Jun 2027 · Ottawa, Canada · Deadline: see official website · Official: https://www.optica.org/events/congress/optica_imagesense_congress/program/quantum_sensing_and_metrology_(qsm)/</summary>
 </entry>
 </feed>

@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-17T06:00:00Z</updated>
+<updated>2026-12-18T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/asapp2027/</id>
+<title>ASAPP2027 — Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)</title>
+<link href="https://conferences.clicvia.com/conference/asapp2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>3–7 May 2027 · Otranto, Italy · Deadline: see official website · Official: https://indico.cern.ch/e/asapp2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sgws-fw27-2027/</id>
+<title>SGWS-FW27 2027 — 1st Sardinian Gravitational Wave Science Focus Week (SGWS-FW27) — International PhD School &amp; Scientific Workshop</title>
+<link href="https://conferences.clicvia.com/conference/sgws-fw27-2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>22–26 Feb 2027 · Cagliari, Italy · Deadline: see official website · Official: https://sgwscommunity.pythonanywhere.com/events/focus-week-2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/medex-27-2027/</id>
 <title>MEDEX'27 2027 — Matrix Elements for the Double-beta-decay EXperiments (MEDEX'27)</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mitp-scientific-program-non-equilibrium-systems-2027/"/>
 <updated>2026-10-20T06:00:00Z</updated>
 <summary>19 Jul – 6 Aug 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/489/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-scientific-program-foundations-and-2027/</id>
-<title>MITP Scientific Program: "Foundations and Applications of Generalized Symmetries"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-scientific-program-foundations-and-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>28 Jun – 16 Jul 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/484/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-topical-workshop-strings-symmetries-and-2027/</id>
-<title>MITP Topical Workshop: "Strings, Symmetries, and Singularities"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-strings-symmetries-and-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>31 May – 4 Jun 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/481/</summary>
 </entry>
 </feed>

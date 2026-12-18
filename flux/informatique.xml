@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-17T06:00:00Z</updated>
+<updated>2026-12-18T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/sigmod-2028/</id>
+<title>SIGMOD 2028 — ACM Conference on Management of Data</title>
+<link href="https://conferences.clicvia.com/conference/sigmod-2028/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>17–23 Jun 2028 · Seoul, South Korea · Deadline: 10 Jan 2027, 17 Jan 2027, 10 Apr 2027 · Official: https://2028.sigmod.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/esorics-2027/</id>
 <title>ESORICS 2027 — European Symposium on Research in Computer Security</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/eswc-2027/"/>
 <updated>2026-10-12T06:00:00Z</updated>
 <summary>23–27 May 2027 · Limassol, Cyprus · Deadline: 10 Dec 2026, 17 Dec 2026 · Official: https://2027.eswc-conferences.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/kr-2027/</id>
-<title>KR 2027 — International Conference on Principles of Knowledge Representation and Reasoning</title>
-<link href="https://conferences.clicvia.com/conference/kr-2027/"/>
-<updated>2026-10-11T06:00:00Z</updated>
-<summary>21–24 Sep 2027 · Buenos Aires, Argentina · Deadline: 23 Apr 2027, 28 Apr 2027 · Official: https://kr.org/KR2027/</summary>
 </entry>
 </feed>

@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-17T06:00:00Z</updated>
+<updated>2026-12-18T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/asapp2027/</id>
+<title>ASAPP2027 — Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)</title>
+<link href="https://conferences.clicvia.com/conference/asapp2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>3–7 May 2027 · Otranto, Italy · Deadline: see official website · Official: https://indico.cern.ch/e/asapp2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/sgws-fw27-2027/</id>
+<title>SGWS-FW27 2027 — 1st Sardinian Gravitational Wave Science Focus Week (SGWS-FW27) — International PhD School &amp; Scientific Workshop</title>
+<link href="https://conferences.clicvia.com/conference/sgws-fw27-2027/"/>
+<updated>2026-12-18T06:00:00Z</updated>
+<summary>22–26 Feb 2027 · Cagliari, Italy · Deadline: see official website · Official: https://sgwscommunity.pythonanywhere.com/events/focus-week-2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/rqi-north-2027/</id>
 <title>RQI-North 2027 — 17th Relativistic Quantum Information-North 2027</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/gravity-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>15–19 Feb 2027 · Tokyo, Japan · Deadline: see official website · Official: https://www.resceu.s.u-tokyo.ac.jp/symposium/gravity2027/index.html</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/joint-phystat-terascale-school-of-statistics-2027/</id>
-<title>Joint PhyStat &amp; Terascale School of Statistics 2027</title>
-<link href="https://conferences.clicvia.com/conference/joint-phystat-terascale-school-of-statistics-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>8–16 Feb 2027 · Hamburg, Germany · Deadline: see official website · Official: https://indico.cern.ch/event/1711200/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/rose-relational-observables-and-spacetime-2027/</id>
-<title>ROSE — Relational Observables and Spacetime Emergence</title>
-<link href="https://conferences.clicvia.com/conference/rose-relational-observables-and-spacetime-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>8–12 Feb 2027 · Heidelberg University, Germany · Deadline: see official website · Official: https://indico.global/event/18135/</summary>
 </entry>
 </feed>

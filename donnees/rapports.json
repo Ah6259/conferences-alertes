@@ -5077,14 +5077,14 @@
 "2026-12": {
 "chiffres": {
 "afrique": 0,
-"evenements": 46,
+"evenements": 45,
 "limites": 57,
 "limites_conferences": 45,
 "par_continent": {
 "amerique-nord": 8,
 "amerique-sud": 1,
 "asie": 24,
-"europe": 11,
+"europe": 10,
 "oceanie": 2
 },
 "par_domaine": {
@@ -5093,12 +5093,12 @@
 "finance-islamique": 1,
 "informatique": 31,
 "ingenierie": 3,
-"physique": 6,
+"physique": 5,
 "vie-sante": 2
 },
 "par_mode": {
 "hybride": 1,
-"presentiel": 45
+"presentiel": 44
 },
 "par_pays": {
 "AU": 2,
@@ -5117,7 +5117,6 @@
 "MY": 2,
 "NL": 1,
 "PL": 1,
-"PT": 1,
 "SG": 3,
 "SK": 1,
 "TW": 1,
@@ -5126,7 +5125,7 @@
 },
 "par_specialite": {
 "aaoifi-charia": 1,
-"astro": 2,
+"astro": 1,
 "audit": 1,
 "banque": 1,
 "bioinformatique": 2,
@@ -5142,8 +5141,7 @@
 "info-interdisciplinaire": 4,
 "instrumentation": 1,
 "medecine": 1,
-"particules": 3,
-"physique-theorique": 1,
+"particules": 2,
 "quantique": 1,
 "reseaux": 4,
 "robotique": 3,
@@ -5153,10 +5151,10 @@
 "vision": 1
 },
 "par_type": {
-"atelier": 5,
+"atelier": 4,
 "conference": 41
 },
-"pays": 22,
+"pays": 21,
 "themes_site": 6,
 "tunisie": 0
 },
@@ -6032,29 +6030,6 @@
 "titre": "IEEE International Conference on Robotics and Biomimetics",
 "type": "conference",
 "ville": "Tengchong"
-},
-{
-"acronyme": "",
-"annee": 2026,
-"continent": "europe",
-"debut": "2026-12-17",
-"domaines": [
-"physique"
-],
-"fin": "2026-12-18",
-"id": "xix-black-holes-2026",
-"lien": "https://indico.lip.pt/event/2241/",
-"limites": [],
-"mode": "presentiel",
-"pays": "PT",
-"specialites": [
-"astro",
-"particules",
-"physique-theorique"
-],
-"titre": "XIX Black Holes Workshop",
-"type": "atelier",
-"ville": "Braga"
 },
 {
 "acronyme": "ICVRV",
