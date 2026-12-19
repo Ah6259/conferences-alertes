@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-18 11:43",
- "derniere_lecture_reussie": "2026-12-18 11:43",
+ "mis_a_jour": "2026-12-19 11:12",
+ "derniere_lecture_reussie": "2026-12-19 11:12",
  "dernier_passage": {
-  "date": "2026-12-18 11:43",
+  "date": "2026-12-19 11:12",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 248,
-   "brutes": 2400,
-   "derniere_reussite": "2026-12-18 11:37",
+   "nombre": 246,
+   "brutes": 2401,
+   "derniere_reussite": "2026-12-19 11:06",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-18 11:37",
+   "derniere_reussite": "2026-12-19 11:06",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-18 11:37",
+   "derniere_reussite": "2026-12-19 11:06",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-18 11:43",
+   "derniere_reussite": "2026-12-19 11:12",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-18 11:43",
+   "derniere_reussite": "2026-12-19 11:12",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 149,
-   "brutes": 169,
-   "derniere_reussite": "2026-12-18 11:43",
+   "nombre": 152,
+   "brutes": 174,
+   "derniere_reussite": "2026-12-19 11:12",
    "raison": "",
    "depuis": ""
   },
@@ -74,165 +74,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-18 11:43",
+   "derniere_reussite": "2026-12-19 11:12",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 468,
+ "nombre": 469,
  "conferences": [
-  {
-   "id": "middleware-2026",
-   "acronyme": "Middleware",
-   "titre": "International Middleware Conference",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-14",
-   "fin": "2026-12-18",
-   "ville": "Universitat Rovira i Virgili",
-   "pays": "ES",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "genie-logiciel"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2025-12-09",
-     "type": "resume",
-     "libelle": "Abstract · Round 1",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2025-12-12",
-     "type": "article",
-     "libelle": "Round 1",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-05-29",
-     "type": "resume",
-     "libelle": "Abstract · Round 2",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-06-05",
-     "type": "article",
-     "libelle": "Round 2",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://middleware-conf.github.io/2026/",
-   "rang": "CORE A · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "mmasia-2026",
-   "acronyme": "MMAsia",
-   "titre": "ACM Multimedia Asia",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-15",
-   "fin": "2026-12-18",
-   "ville": "VinUniversity",
-   "pays": "VN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "graphisme"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-14",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.mmasia2026.org/",
-   "rang": "CORE C · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "accv-2026",
-   "acronyme": "ACCV",
-   "titre": "Asian Conference on Computer Vision",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-16",
-   "fin": "2026-12-18",
-   "ville": "Osaka",
-   "pays": "JP",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "vision",
-    "ia-apprentissage"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-07-03",
-     "type": "resume",
-     "libelle": "Abstract",
-     "heure": "23:59",
-     "fuseau": "UTC+0"
-    },
-    {
-     "date": "2026-07-05",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "UTC+0"
-    }
-   ],
-   "lien": "https://accv2026.org/",
-   "rang": "CORE B · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "robio-2026",
    "acronyme": "ROBIO",
@@ -2079,6 +1927,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-12"
+  },
+  {
+   "id": "stl2027",
+   "acronyme": "STL2027",
+   "titre": "Strong gravity à la Lyonnaise",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-02-03",
+   "fin": "2027-02-05",
+   "ville": "Lyon",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.in2p3.fr/e/bhgw",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3244818",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-19"
   },
   {
    "id": "5th-iagrg-school-on-gravitation-and-2027",
@@ -7409,6 +7290,39 @@
    "ajoute_le": "2026-11-26"
   },
   {
+   "id": "claf-ictp-saifr-latin-american-school-on-neutrino-2027",
+   "acronyme": "",
+   "titre": "CLAF/ICTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-05-03",
+   "fin": "2027-05-14",
+   "ville": "São Paulo",
+   "pays": "BR",
+   "mode": "presentiel",
+   "continent": "amerique-sud",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.ictp-saifr.org/claf-saifr-lasnpa2027/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3245533",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-19"
+  },
+  {
    "id": "mitp-topical-workshop-from-isotope-shift-to-2027",
    "acronyme": "",
    "titre": "MITP Topical Workshop: \"From Isotope Shift to Nuclear Clock Spectroscopy\"",
@@ -7869,10 +7783,10 @@
    "specialites": [
     "genie-logiciel"
    ],
-   "date_limite": "2026-12-18",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "AoE",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-11",
@@ -14888,6 +14802,41 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "xqcd-2027",
+   "acronyme": "XQCD 2027",
+   "titre": "The 23rd International Conference on QCD in Extreme Conditions (XQCD 2027)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-20",
+   "fin": "2027-07-23",
+   "ville": "Bielefeld",
+   "pays": "DE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "nucleaire",
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.physik.uni-bielefeld.de/event/407/overview",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3244819",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-19"
+  },
+  {
    "id": "cav-2027",
    "acronyme": "CAV",
    "titre": "International Conference on Computer-Aided Verification",
@@ -19934,6 +19883,68 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-29"
+  },
+  {
+   "id": "pods-2028",
+   "acronyme": "PODS",
+   "titre": "ACM Symposium on Principles of Database Systems",
+   "annee": 2028,
+   "type": "conference",
+   "debut": "2028-06-17",
+   "fin": "2028-06-23",
+   "ville": "Seoul",
+   "pays": "KR",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "2027-05-26",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-05-26",
+     "type": "resume",
+     "libelle": "Abstract · First Submission Cycle",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-06-02",
+     "type": "article",
+     "libelle": "First Submission Cycle",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-12-01",
+     "type": "resume",
+     "libelle": "Abstract · Second Submission Cycle",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-12-08",
+     "type": "article",
+     "libelle": "Second Submission Cycle",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://2028.sigmod.org/calls/pods-research/",
+   "rang": "CORE A* · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-19"
   },
   {
    "id": "sigmod-2028",

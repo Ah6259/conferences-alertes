@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-18T06:00:00Z</updated>
+<updated>2026-12-19T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/xqcd-2027/</id>
+<title>XQCD 2027 — The 23rd International Conference on QCD in Extreme Conditions (XQCD 2027)</title>
+<link href="https://conferences.clicvia.com/conference/xqcd-2027/"/>
+<updated>2026-12-19T06:00:00Z</updated>
+<summary>20–23 Jul 2027 · Bielefeld, Germany · Deadline: see official website · Official: https://indico.physik.uni-bielefeld.de/event/407/overview</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/asapp2027/</id>
 <title>ASAPP2027 — Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-the-emerging-nanohertz-2027/"/>
 <updated>2026-10-20T06:00:00Z</updated>
 <summary>9–13 Aug 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/491/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-scientific-program-non-equilibrium-systems-2027/</id>
-<title>MITP Scientific program: "Non-equilibrium Systems in Cosmology and Astroparticle Physics: Methods and Applications"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-scientific-program-non-equilibrium-systems-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>19 Jul – 6 Aug 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/489/</summary>
 </entry>
 </feed>

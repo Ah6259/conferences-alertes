@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-18T06:00:00Z</updated>
+<updated>2026-12-19T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/xqcd-2027/</id>
+<title>XQCD 2027 — The 23rd International Conference on QCD in Extreme Conditions (XQCD 2027)</title>
+<link href="https://conferences.clicvia.com/conference/xqcd-2027/"/>
+<updated>2026-12-19T06:00:00Z</updated>
+<summary>20–23 Jul 2027 · Bielefeld, Germany · Deadline: see official website · Official: https://indico.physik.uni-bielefeld.de/event/407/overview</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/claf-ictp-saifr-latin-american-school-on-neutrino-2027/</id>
+<title>CLAF/ICTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics</title>
+<link href="https://conferences.clicvia.com/conference/claf-ictp-saifr-latin-american-school-on-neutrino-2027/"/>
+<updated>2026-12-19T06:00:00Z</updated>
+<summary>3–14 May 2027 · São Paulo, Brazil · Deadline: see official website · Official: https://www.ictp-saifr.org/claf-saifr-lasnpa2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/stl2027/</id>
+<title>STL2027 — Strong gravity à la Lyonnaise</title>
+<link href="https://conferences.clicvia.com/conference/stl2027/"/>
+<updated>2026-12-19T06:00:00Z</updated>
+<summary>3–5 Feb 2027 · Lyon, France · Deadline: see official website · Official: https://indico.in2p3.fr/e/bhgw</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/asapp2027/</id>
 <title>ASAPP2027 — Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/24th-international-workshop-on-advanced-computing-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>5–10 Mar 2027 · Setagaya City, Japan · Deadline: see official website · Official: https://indico.cern.ch/e/acat2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/14th-tux-winter-workshop-on-quantum-2027/</id>
-<title>14th Tux Winter Workshop on Quantum Gravity</title>
-<link href="https://conferences.clicvia.com/conference/14th-tux-winter-workshop-on-quantum-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>15–19 Feb 2027 · Tux, Austria · Deadline: see official website · Official: https://indico.ecap.work/event/242/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/bcvspin-conference-2027-high-energy-physics-and/</id>
-<title>BCVSPIN Conference 2027: High Energy Physics and Cosmology in the Pearl of the Indian Ocean 15 Feb - 19 Feb</title>
-<link href="https://conferences.clicvia.com/conference/bcvspin-conference-2027-high-energy-physics-and/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>15–19 Feb 2027 · Sri Lankan Foundation Institute, Sri Lanka · Deadline: see official website · Official: https://indico.global/event/16857/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/gravity-2027/</id>
-<title>Gravity 2027 — Gravity 2027: RESCEU International Symposium on Quantum Aspects of Gravity</title>
-<link href="https://conferences.clicvia.com/conference/gravity-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>15–19 Feb 2027 · Tokyo, Japan · Deadline: see official website · Official: https://www.resceu.s.u-tokyo.ac.jp/symposium/gravity2027/index.html</summary>
 </entry>
 </feed>
