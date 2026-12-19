@@ -41,6 +41,16 @@ DONNEES = os.path.join(RACINE, "donnees", "conferences.json")
 FENETRE_JOURS = 548          # 18 mois
 SEUIL_SOURCE = 0.3           # une source qui rend moins de 30 % de ses fiches habituelles = panne
 SEUIL_TOTAL = 0.5            # collecte totale < 50 % de la précédente = refus de publier
+CHUTE_ACCEPTEE_JOURS = 2     # § 38.6 (19/12/2026) : chute qui dure plus de 2 jours = nouvelle taille acceptée
+
+
+def jours_depuis(depuis, jour):
+    try:
+        return (dt.date.fromisoformat(jour) - dt.date.fromisoformat(str(depuis)[:10])).days
+    except (TypeError, ValueError):
+        return 0
+
+
 # Fiches BRUTES au moins attendues par source (relevé du 14/10/2026 : ccfddl 2 311, hf 127, hci 155, neuro 12, bio 24, robo 35,
 # inspire 145, officiel 54) : en dessous, lecteur cassé -> panne, même au premier passage (règle commune § 17, 15/10/2026)
 MINIMUM_BRUTES = {"ccfddl": 500, "hf": 30, "hci": 40, "neuro": 4, "bio": 8, "robo": 10, "inspire": 30, "officiel": 15}
@@ -352,6 +362,9 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
         for ident in [l[0] for l in S.LISTES_GITHUB] + ["inspire", "officiel"]:
             avant = etats_avant.get(ident) or {}
             habituel = int(avant.get("nombre") or 0)
+            # § 38.6 (19/12/2026) : une chute qui dure plus de 2 jours = nouvelle taille normale (jamais bloqué sur l'ancien total)
+            chute_ancienne = avant.get("etat") == "panne" and str(avant.get("raison", "")).startswith("seulement") \
+                and jours_depuis(avant.get("depuis"), jour) >= CHUTE_ACCEPTEE_JOURS
             def essai():
                 brutes = lire(ident, cache, dossier_tmp)
                 propres = [c for c in (normaliser(f, jour) for f in brutes if isinstance(f, dict)) if c]
@@ -361,7 +374,7 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
                     raise ValueError("format changé : aucune conférence lisible")
                 if len(brutes) < MINIMUM_BRUTES.get(ident, 0):
                     raise ValueError(f"presque rien lu : {len(brutes)} fiches (au moins {MINIMUM_BRUTES[ident]} attendues)")
-                if habituel >= 10 and len(propres) < SEUIL_SOURCE * habituel:
+                if habituel >= 10 and len(propres) < SEUIL_SOURCE * habituel and not chute_ancienne:
                     raise ValueError(f"seulement {len(propres)} conférences contre {habituel} d'habitude")
                 return brutes, propres
             try:
@@ -407,7 +420,12 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
         c["ajoute_le"] = vues.get(cle_doublon(c)) or vues.get(c["id"]) or jour
     pannes = [k for k, v in etats.items() if v["etat"] == "panne"]
     n_avant = len([c for c in anciennes if c.get("fin", "") >= jour])
-    if not confs or (n_avant >= 20 and len(confs) < SEUIL_TOTAL * n_avant):
+    st0 = (ancien or {}).get("statut_source") or {}
+    chute_totale_ancienne = st0.get("etat") == "panne" and str(st0.get("raison", "")).startswith("collecte anormale") \
+        and jours_depuis(st0.get("depuis"), jour) >= CHUTE_ACCEPTEE_JOURS
+    if confs and chute_totale_ancienne and n_avant >= 20 and len(confs) < SEUIL_TOTAL * n_avant:
+        print(f"  chute durable ({len(confs)} conférences contre {n_avant}, depuis le {st0.get('depuis')}) : nouvelle taille acceptée")
+    elif not confs or (n_avant >= 20 and len(confs) < SEUIL_TOTAL * n_avant):
         raison = f"collecte anormale : {len(confs)} conférences contre {n_avant} avant"
         print(f"  ! échec : {raison} — publication REFUSÉE, ancien fichier gardé")
         if ancien:

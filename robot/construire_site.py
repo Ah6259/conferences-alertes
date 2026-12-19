@@ -58,6 +58,33 @@ MOIS_EN_LONG = ["January", "February", "March", "April", "May", "June", "July", 
 MOIS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 
 
+
+# § 38.6 (19/12/2026) : une chute qui DURE plus de CHUTE_ACCEPTEE_JOURS jours = nouvelle taille normale (jamais bloqué sur l'ancien
+# total : la Douane d'Appels d'offres est restée 7 semaines sans rien de neuf). Date du début gardée dans <données>.chute.json.
+CHUTE_ACCEPTEE_JOURS = 2
+
+
+def chute_durable(donnees, jour):
+    """True si la chute est vue depuis CHUTE_ACCEPTEE_JOURS jours ou plus (alors acceptée) ; sinon note son début et rend False."""
+    f = donnees.replace(".json", ".chute.json")
+    try:
+        depuis = json.load(open(f, encoding="utf-8"))["depuis"]
+        if (dt.date.fromisoformat(jour) - dt.date.fromisoformat(depuis)).days >= CHUTE_ACCEPTEE_JOURS:
+            os.remove(f)
+            return True
+        return False
+    except (OSError, ValueError, KeyError, TypeError):
+        with open(f, "w", encoding="utf-8", newline="\n") as x:
+            json.dump({"depuis": jour}, x)
+        return False
+
+
+def chute_finie(donnees):
+    try:
+        os.remove(donnees.replace(".json", ".chute.json"))
+    except OSError:
+        pass
+
 def L(fr, en, ar):
     """Texte en trois langues (le bon s'affiche selon la langue de la page)."""
     return f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span><span data-l="ar">{ar}</span>'
@@ -1402,10 +1429,14 @@ def construire(donnees, sortie, jour):
         else:
             print("  ! échec : aucune donnée -> site construit vide, avec avertissement")
             brut, panne, raison, repli = {}, True, "aucune donnée", True
-    elif confs_s and len(a_venir(confs, jour)) < SEUIL_CHUTE * len(a_venir(confs_s, jour)):
+    elif confs_s and len(a_venir(confs, jour)) < SEUIL_CHUTE * len(a_venir(confs_s, jour)) and not chute_durable(donnees, jour):
         print(f"  ! échec : seulement {len(confs)} conférences contre {len(confs_s)} avant -> données suspectes, sauvegarde utilisée")
         brut, confs, panne, raison, repli = brut_s, confs_s, True, "données suspectes", True
     else:
+        if confs_s and len(a_venir(confs, jour)) < SEUIL_CHUTE * len(a_venir(confs_s, jour)):
+            print(f"  chute durable ({len(confs)} conférences contre {len(confs_s)}, depuis plus de {CHUTE_ACCEPTEE_JOURS} jours) : nouvelle taille acceptée")
+        else:
+            chute_finie(donnees)
         tmp = sauvegarde + ".tmp"
         shutil.copyfile(donnees, tmp)
         os.replace(tmp, sauvegarde)

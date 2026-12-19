@@ -216,6 +216,16 @@ try:
     d = json.load(open(sortie, encoding="utf-8"))
     check("chute d'une source (5 au lieu de 40) : panne, les 40 gardées", d["sources"]["ccfddl"]["etat"] == "panne" and
           sum(1 for c in d["conferences"] if c["sources"][0] == "ccfddl") == 40)
+    # § 38.6 (19/12/2026) : la même chute qui DURE plus de 2 jours = nouvelle taille acceptée (jamais bloqué sur l'ancien total)
+    shutil.copy(sortie, sortie + ".avant-chute")
+    _d = json.load(open(sortie, encoding="utf-8"))
+    _d["sources"]["ccfddl"]["depuis"] = plus(JOUR, -1)
+    json.dump(_d, open(sortie, "w", encoding="utf-8"))
+    code, out = silence(R.collecter, sortie, plus(JOUR, 2), lire=faux_lire(dict(normal, ccfddl=jeu(5))))
+    d = json.load(open(sortie, encoding="utf-8"))
+    check("chute d'une source qui dure 3 jours : nouvelle taille acceptée (source ok, 5 conférences)",
+          d["sources"]["ccfddl"]["etat"] == "ok" and d["sources"]["ccfddl"]["nombre"] == 5)
+    shutil.copy(sortie + ".avant-chute", sortie)
     # retour à la normale
     code, out = silence(R.collecter, sortie, plus(JOUR, 3), lire=faux_lire(normal))
     d = json.load(open(sortie, encoding="utf-8"))
@@ -230,6 +240,21 @@ try:
     d = json.load(open(sortie, encoding="utf-8"))
     check("tout en panne depuis longtemps : publication REFUSÉE, ancienne liste gardée, statut panne", code == 1 and
           len(d["conferences"]) == len(avant["conferences"]) and d["statut_source"]["etat"] == "panne" and "REFUSÉE" in out)
+    # § 38.6 : collecte totale anormale qui DURE plus de 2 jours = acceptée (la 1re fois : refusée)
+    shutil.copy(sortie + ".copie", sortie)
+    peu = {k: (v[:3] if isinstance(v, list) else v) for k, v in normal.items()}
+    _e = {k: dict(v) for k, v in json.load(open(sortie, encoding="utf-8"))["sources"].items()}
+    code1, out1 = silence(R.collecter, sortie, plus(JOUR, 4), lire=faux_lire(peu))
+    _d = json.load(open(sortie, encoding="utf-8"))
+    _d["statut_source"].update({"etat": "panne", "raison": "collecte anormale : 6 conférences contre 132 avant", "depuis": plus(JOUR, 1)})
+    for k in _d["sources"]:
+        _d["sources"][k].update({"etat": "panne", "raison": "seulement 0 conférences contre 40 d'habitude", "depuis": plus(JOUR, 1)})
+    json.dump(_d, open(sortie, "w", encoding="utf-8"))
+    code2, out2 = silence(R.collecter, sortie, plus(JOUR, 4), lire=faux_lire(peu))
+    check("collecte totale anormale : refusée le 1er jour, acceptée quand elle dure 3 jours (« nouvelle taille acceptée »)",
+          "nouvelle taille acceptée" not in out1 and code2 != 1 and "nouvelle taille acceptée" in out2
+          and len(json.load(open(sortie, encoding="utf-8"))["conferences"]) < 30)
+    shutil.copy(sortie + ".copie", sortie)
     shutil.copy(sortie + ".copie", sortie)
     del tout_casse
 
@@ -285,6 +310,11 @@ try:
     json.dump(d2, open(donnees, "w", encoding="utf-8", newline="\n"))
     code, out = silence(C.construire, donnees, copie, plus(JOUR, 3))
     check("chute brutale (10 au lieu de 132) : sauvegarde utilisée", "données suspectes" in out)
+    code, out = silence(C.construire, donnees, copie, plus(JOUR, 4))
+    code, out2 = silence(C.construire, donnees, copie, plus(JOUR, 5))
+    check("construction, chute qui dure 2 jours : nouvelle taille acceptée, sauvegarde remplacée (§ 38.6)",
+          "données suspectes" in out and "nouvelle taille acceptée" in out2
+          and len(json.load(open(donnees.replace(".json", ".sauvegarde.json"), encoding="utf-8"))["conferences"]) == 10)
     # aucune donnée, aucune sauvegarde, site existant -> rien n'est touché
     os.remove(donnees.replace(".json", ".sauvegarde.json"))
     open(donnees, "w", encoding="utf-8", newline="\n").write("")
