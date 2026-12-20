@@ -1268,7 +1268,7 @@ def pages_abonnement(confs, adr, v, etat):
 {bloc_paiement}  <a class="btn-pro" href="#inscription">{L("Je m'inscris", "Sign up", "أسجّل")}</a>
 </section>
 <section class="carte comment-pass" id="comment-pass">
-  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "How does it work?", "كيف يعمل؟")}</h2><span class="comment-n">{L("2 étapes", "2 steps", "⁦2⁩ خطوات")}</span></summary>
+  <details class="comment-pli"><summary><h2>{L("Comment ça marche ?", "How it works", "كيف يعمل؟")}</h2><span class="comment-n">{L("2 étapes", "2 steps", "⁦2⁩ خطوات")}</span></summary>
   <ol class="etapes" data-l="fr">
     <li>Vous indiquez votre nom, votre institution, votre pays, votre téléphone WhatsApp ou Telegram et votre e-mail, puis vous choisissez vos <b>spécialités</b> dans le formulaire ci-dessous.</li>
 {etapes('fr', adr['robot'])}
@@ -1314,7 +1314,6 @@ def pages_abonnement(confs, adr, v, etat):
     <input type="text" name="_gotcha" class="abo-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit" class="btn-pro">{PC("boutonCommande")}</button>
     <p id="abo-status" role="status" aria-live="polite"></p>
-    <p class="petit">{PC("donneesForm")}</p>
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
 {bloc_essai_tg(adr['robot'])}{apres_paiement}  </div>

@@ -627,10 +627,11 @@ check("formulaire : Formspree mwlpakqj, nom, institution, pays, téléphone, e-m
   fa.getAttribute("action") === "https://formspree.io/f/mwlpakqj" && ["nom", "etablissement", "pays", "telephone", "email", "conditions", ...(GRATUIT ? [] : ["formule"])].every(n => fa.querySelector(`[name="${n}"]`)) &&
   fa.querySelectorAll('input[name="specialites"]').length === fa.getAttribute("data-specs").split(",").length);   // 06/12/2026 : TOUTES les spécialités, même sans conférence aujourd'hui
 // § 87 (14/12/2026) : nom, téléphone, e-mail = 3 premières cases ; spécialités PLIÉES (aucune cochée = toutes) ; bouton commun
-check("§ 87 : nom, téléphone, e-mail en tête (institution, pays ensuite), spécialités dans un <details> FERMÉ, bouton « Recevoir mon code — rien à payer maintenant »",
+check("§ 87 : nom, téléphone, e-mail en tête (institution, pays ensuite), spécialités dans un <details> FERMÉ, bouton commun « Je m'inscris, puis je paie », plus de phrase sous le bouton (Ahmed, 20/12)",
   [...fa.querySelectorAll("input:not([type=hidden]):not([type=checkbox]):not([type=radio]), select, textarea")].slice(0, 5).map(x => x.name).join() === "nom,telephone,email,etablissement,pays"
   && fa.querySelector("details#abo-choix-pli #abo-specs") && !fa.querySelector("details#abo-choix-pli").open
-  && !!fa.querySelector('button[type=submit] [data-pc="boutonCommande"][data-l="fr"]') && texte(fa.querySelector('button[type=submit] [data-l="fr"]')) === "Recevoir mon code — rien à payer maintenant");
+  && !!fa.querySelector('button[type=submit] [data-pc="boutonCommande"][data-l="fr"]') && texte(fa.querySelector('button[type=submit] [data-l="fr"]')) === "Je m'inscris, puis je paie"
+  && !fa.querySelector('[data-pc="donneesForm"]'));
 // envoi simulé
 const envois = [], emails = [];   // emails = demandes au service d'e-mail automatique (A.17, 25/11/2026), gardées à part de Formspree
 w.fetch = (u, o) => { if (/api-email\.clicvia\.com/.test(u)) emails.push({ u, o }); else envois.push({ u, o }); return Promise.resolve({ ok: true, status: 200 }); };
