@@ -8,6 +8,13 @@
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
+<id>https://conferences.clicvia.com/conference/ase-2027/</id>
+<title>ASE 2027 — International Conference on Automated Software Engineering</title>
+<link href="https://conferences.clicvia.com/conference/ase-2027/"/>
+<updated>2026-12-20T06:00:00Z</updated>
+<summary>24–28 Oct 2027 · El Paso, United States · Deadline: 4 Mar 2027, 10 Mar 2027 · Official: https://conf.researchr.org/home/ase-2027</summary>
+</entry>
+<entry>
 <id>https://conferences.clicvia.com/conference/pods-2028/</id>
 <title>PODS 2028 — ACM Symposium on Principles of Database Systems</title>
 <link href="https://conferences.clicvia.com/conference/pods-2028/"/>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/isca-2027/"/>
 <updated>2026-10-13T06:00:00Z</updated>
 <summary>5–9 Jun 2027 · Atlanta, United States · Deadline: 9 Nov 2026, 16 Nov 2026, 6 Dec 2026 · Official: https://iscaconf.org/isca2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/conext-2027/</id>
-<title>CoNEXT 2027 — International Conference on Emerging Networking Experiments and Technologies</title>
-<link href="https://conferences.clicvia.com/conference/conext-2027/"/>
-<updated>2026-10-12T06:00:00Z</updated>
-<summary>6–9 Dec 2027 · Rio de Janeiro, Brazil · Deadline: 27 Nov 2026, 4 Dec 2026, 28 May 2027 · Official: https://conferences.sigcomm.org/co-next/2027/#!/home</summary>
 </entry>
 </feed>
