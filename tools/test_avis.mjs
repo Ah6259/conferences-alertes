@@ -37,7 +37,7 @@ const directives = s => { const m = s.match(/http-equiv="Content-Security-Policy
   return m ? Object.fromEntries(m[1].split(";").map(x => x.trim().split(/\s+/)).filter(t => t[0]).map(t => [t[0], t.slice(1)])) : null; };
 const cspAccueil = directives(lire("index.html"));
 check("accueil : CSP présente", !!cspAccueil);
-check("accueil : CSP connect-src autorise https://formspree.io", !!cspAccueil && (cspAccueil["connect-src"] || cspAccueil["default-src"] || []).includes("https://formspree.io"));
+check("accueil : CSP connect-src autorise https://formspree.io https://api-email.clicvia.com", !!cspAccueil && (cspAccueil["connect-src"] || cspAccueil["default-src"] || []).includes("https://formspree.io"));
 const cspKo = pages.filter(p => { const d = directives(lire(p)); if (!d) return false;
   return !(d["connect-src"] || d["default-src"] || []).includes("https://formspree.io") || (d["form-action"] && !d["form-action"].includes("https://formspree.io")); });
 check("CSP de chaque page : connect-src (et form-action) autorisent formspree.io" + (cspKo.length ? " — " + cspKo.slice(0, 5).join(", ") : ""), !cspKo.length);
@@ -80,7 +80,8 @@ async function ouvrir(chemin, { lang = "fr" } = {}) {
     runScripts: "dangerously", resources: ressources(), pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
       // faux fetch : on note chaque envoi, rien ne part sur Internet
-      w.fetch = (url, opts = {}) => { appels.push({ url: String(url), opts }); return (w.__reseau || (() => Promise.resolve({ ok: true, status: 200 })))(url, opts); };
+      w.fetch = (url, opts = {}) => { if (/api-email\.clicvia\.com/.test(String(url))) { (w.appelsApi = w.appelsApi || []).push({ url: String(url), opts }); return Promise.resolve({ ok: false, status: 503 }); }   // § 86.5 : service d'e-mails en panne simulée -> Formspree en secours
+      appels.push({ url: String(url), opts }); return (w.__reseau || (() => Promise.resolve({ ok: true, status: 200 })))(url, opts); };
     }
   });
   await new Promise(ok => dom.window.addEventListener("load", ok));
@@ -149,6 +150,10 @@ check("envoi vers " + FORMSPREE + " en POST, Accept: application/json", a.url ==
 check(`champs envoyés : site = « ${SITE} », page = adresse de l'accueil, message, note, email`,
   f.site === SITE && f.page === BASE + "?lang=fr" && f.message === "Test du formulaire d'avis" && f.note === "🙂 Bien" && f.email === "lecteur@example.com");
 check("champ piège _gotcha envoyé vide (Formspree rejette les robots)", f._gotcha === "");
+{ const api = (w.appelsApi || [])[0], j = api ? JSON.parse(api.opts.body) : {};   // § 86.5 (20/12/2026)
+  check("§ 86.5 : envoyé d'abord au service d'e-mails Clicvia (adresse propre du site), Formspree seulement en secours",
+    !!api && api.url === "https://api-email.clicvia.com/message" && api.opts.method === "POST" && j.email === "lecteur@example.com"
+    && /Test du formulaire d'avis/.test(j.message || "") && !!j.site && j._gotcha === ""); }
 check("après l'envoi : confirmation « Merci ! Votre avis a bien été envoyé » DANS la carte avec l'adresse de réponse, formulaire vidé et caché, bouton réactivé",
   (m => !!m && !m.hidden && sec.contains(m) && /Merci ! Votre avis a bien été envoyé/.test(m.textContent) && /lecteur@example\.com/.test(m.textContent))(d.getElementById("avis-merci"))
   && form.hidden && msg.value === "" && !bouton.disabled);

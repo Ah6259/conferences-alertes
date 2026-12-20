@@ -6,6 +6,19 @@
    - Fichier externe : aucun script en ligne (CSP). Textes en français, anglais et arabe selon la langue de la page. */
 (function () {
   var ADRESSE = "https://formspree.io/f/mwlpakqj";
+
+  // § 86.5 (20/12/2026, règle générale d'Ahmed) : d'abord le service d'e-mails Clicvia -> adresse PROPRE du site (<site>@clicvia.com),
+  // Formspree seulement en SECOURS si le service ne répond pas
+  var API_EMAIL = "https://api-email.clicvia.com/message";
+  function envoyerAvis(donnees, texte, mail) {
+    var cle = String(location.hostname).split(".")[0], note = String(donnees.get("note") || "");
+    if (note) texte = "Note : " + note + "\n\n" + texte;   // note facultative 😀🙂😐🙁 gardée dans le message
+    return fetch(API_EMAIL, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ site: cle, email: mail, message: texte, nom: String(donnees.get("nom") || "").slice(0, 100),
+        page: location.href.split("#")[0], _gotcha: "" }) })
+      .catch(function () { return null; })
+      .then(function (r) { return r && r.ok ? r : fetch(ADRESSE, { method: "POST", body: donnees, headers: { "Accept": "application/json" } }); });
+  }
   var MAX = 1000;
   var lg = function () { var l = document.documentElement.lang; return l === "ar" || l === "fr" ? l : "en"; };
   var T = function (fr, en, a) { return lg() === "ar" ? a : lg() === "fr" ? fr : en; };
@@ -87,7 +100,7 @@
       donnees.set("message", texte);
       bouton.disabled = true;
       dire("", "Envoi…", "Sending…", "جارٍ الإرسال…");
-      fetch(ADRESSE, { method: "POST", body: donnees, headers: { "Accept": "application/json" } })
+      envoyerAvis(donnees, texte, mail)
         .then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
           // § 87 (14/12/2026) : chaque envoi vers Formspree (limite 50 / mois, formulaire partagé) compté dans GoatCounter, rien de personnel
