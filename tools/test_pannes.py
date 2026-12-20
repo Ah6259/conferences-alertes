@@ -33,6 +33,7 @@ import collecter as R       # noqa: E402
 import construire_site as C  # noqa: E402
 import organisateurs as O   # noqa: E402
 import sources as S         # noqa: E402
+S.SOURCES_RETIREES.clear()   # les tests gardent les 6 listes GitHub (le retrait est testé à part)
 import telegram as T        # noqa: E402
 import rapports as RP       # noqa: E402
 
@@ -216,6 +217,16 @@ try:
     d = json.load(open(sortie, encoding="utf-8"))
     check("chute d'une source (5 au lieu de 40) : panne, les 40 gardées", d["sources"]["ccfddl"]["etat"] == "panne" and
           sum(1 for c in d["conferences"] if c["sources"][0] == "ccfddl") == 40)
+    # source morte pour de bon (20/12/2026, neuro : dépôt supprimé) : plus lue, ses anciennes conférences retirées, pas de panne
+    _sr = dict(S.SOURCES_RETIREES)
+    S.SOURCES_RETIREES["hf"] = "essai"
+    shutil.copy(sortie, sortie + ".avant-retrait")
+    code, out = silence(R.collecter, sortie, plus(JOUR, 2), lire=faux_lire(dict(normal, hf=OSError("404"))))
+    d = json.load(open(sortie, encoding="utf-8"))
+    check("source retirée (dépôt supprimé) : plus lue, aucune de ses conférences gardée, pas de panne à cause d'elle",
+          "hf" not in d["sources"] and not any(c["sources"][0] == "hf" for c in d["conferences"]) and "source hf" not in out)
+    S.SOURCES_RETIREES.clear(); S.SOURCES_RETIREES.update(_sr)
+    shutil.copy(sortie + ".avant-retrait", sortie)
     # § 38.6 (19/12/2026) : la même chute qui DURE plus de 2 jours = nouvelle taille acceptée (jamais bloqué sur l'ancien total)
     shutil.copy(sortie, sortie + ".avant-chute")
     _d = json.load(open(sortie, encoding="utf-8"))

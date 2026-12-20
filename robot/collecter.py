@@ -354,12 +354,13 @@ def collecter(sortie, jour, cache="", lire=None, organisateurs=None):
     lire = lire or lire_source
     ancien = charger(sortie)
     anciennes = (ancien or {}).get("conferences") or []
+    anciennes = [c for c in anciennes if not (isinstance(c, dict) and (c.get("sources") or [""])[0] in S.SOURCES_RETIREES)]
     etats_avant = (ancien or {}).get("sources") or {}
     etats, toutes = {}, []
     dossier_tmp = tempfile.mkdtemp(prefix="conf-")
     debut = HORLOGE()
     try:
-        for ident in [l[0] for l in S.LISTES_GITHUB] + ["inspire", "officiel"]:
+        for ident in [l[0] for l in S.LISTES_GITHUB if l[0] not in S.SOURCES_RETIREES] + ["inspire", "officiel"]:
             avant = etats_avant.get(ident) or {}
             habituel = int(avant.get("nombre") or 0)
             # § 38.6 (19/12/2026) : une chute qui dure plus de 2 jours = nouvelle taille normale (jamais bloqué sur l'ancien total)

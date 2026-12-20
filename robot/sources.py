@@ -54,6 +54,8 @@ LISTES_GITHUB = [
     ("bio", "hlnicholls/bioinformatics-conferences", "Bioinformatics Conferences", "MIT"),
     ("robo", "RoboDDL/RoboDDL", "RoboDDL", "MIT"),
 ]
+# Sources mortes pour de bon (dépôt supprimé par son auteur) : plus lues, leurs anciennes conférences retirées, plus citées.
+SOURCES_RETIREES = {"neuro": "20/12/2026 : dépôt hyejuryu/neuro-deadlines supprimé par son auteur (404 depuis le 17/12)"}
 INSPIRE = ("inspire", "https://inspirehep.net/api/conferences", "INSPIRE-HEP", "CC0")
 SOURCES = {s[0]: {"nom": s[2], "licence": s[3], "url": f"https://github.com/{s[1]}"} for s in LISTES_GITHUB}
 SOURCES["inspire"] = {"nom": "INSPIRE-HEP", "licence": "CC0", "url": "https://inspirehep.net/conferences"}
