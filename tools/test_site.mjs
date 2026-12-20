@@ -520,7 +520,7 @@ check("page flux/ : un lien par flux", lire("flux/index.html").match(/href="[^"]
 const photos = readdirSync(join(root, "assets/photos")).filter(f => /\.(jpe?g|webp|png)$/i.test(f));
 check("vraies photos : 2 fichiers ≤ 150 Ko", photos.length === 2 && photos.every(f => statSync(join(root, "assets/photos", f)).size <= 150000));
 w = await page("index.html", `lang=fr&jour=${JOUR}`);
-const credit = w.document.querySelector(".hero .credit-photo");
+const credit = w.document.querySelector("main .credit-photo");
 check("photo du bandeau : crédit de CHAQUE photo (auteur, licence CC, page Wikimedia)", !!credit && /Piotrus/.test(texte(credit)) && /Copyleft/.test(texte(credit)) &&
   (texte(credit).match(/CC BY/g) || []).length === 2 && [...credit.querySelectorAll("a")].filter(a => /commons\.wikimedia\.org\/wiki\/File:/.test(a.href)).length === 2);
 check("À propos : crédits des photos", (lire("a-propos/index.html").match(/commons\.wikimedia\.org\/wiki\/File:/g) || []).length >= 2);

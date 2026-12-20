@@ -791,6 +791,11 @@ def brancher_ds_disque(racine):
 
 def page(chemin, racine, titre, description, hero, contenu, v, etat, jsonld="", classe_hero="", scripts=(), alternates=True, og_image=None, og_type="website",
          indexer=True, og_titre=None):
+    # § 97 (Ahmed, 20/12/2026) : haut de page léger -> crédit photo sorti du bandeau, en bas du contenu (petite ligne)
+    _m = re.search(r'\s*<p class="credit-photo".*?</p>', hero, re.S)
+    if _m:
+        hero = hero.replace(_m.group(0), "")
+        contenu = f"{contenu}\n{_m.group(0).strip()}"
     titre, description = titre_seo(titre), desc_seo(description)
     canon = URL_SITE + chemin
     # 14/10/2026 (contrôle de visibilité, règle commune § 8) : PAS de hreflang vers « ?lang=fr/en/ar ». Le serveur renvoie la même

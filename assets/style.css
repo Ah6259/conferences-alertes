@@ -540,3 +540,6 @@ footer.ds-pied{background:var(--ds-surface)}
 footer.ds-pied .ds-signature{margin:0 0 8px;min-height:var(--ds-cible)}
 /* site à 3 langues : au téléphone, les deux autres langues restent visibles, pastilles resserrées (le nom du site reste lisible) */
 @media (max-width:420px){.entete .ds-langues a{min-width:32px;padding:0 6px}.entete .ds-langues{gap:0}.entete-boutons{gap:4px}.entete-pro{padding:6px 8px}}
+
+/* § 97 (20/12/2026) : crédit photo en bas de l'accueil, discret */
+main .credit-photo{margin:18px 0 0;font-size:11px;line-height:1.4;color:var(--doux,#667);text-align:start;opacity:1}main .credit-photo a{color:inherit}
