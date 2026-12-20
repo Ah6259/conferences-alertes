@@ -5078,8 +5078,8 @@
 "chiffres": {
 "afrique": 0,
 "evenements": 45,
-"limites": 57,
-"limites_conferences": 45,
+"limites": 56,
+"limites_conferences": 44,
 "par_continent": {
 "amerique-nord": 8,
 "amerique-sud": 1,
@@ -6906,32 +6906,6 @@
 "titre": "International Conference on Digital Forensics & Cyber Crime",
 "type": "conference",
 "ville": "New York"
-},
-{
-"acronyme": "OHBM",
-"annee": 2027,
-"continent": "amerique-nord",
-"debut": "2027-06-26",
-"domaines": [
-"vie-sante"
-],
-"fin": "2027-06-30",
-"id": "ohbm-2027",
-"lien": "https://humanbrainmapping.org/ohbm-2027/",
-"limites": [
-{
-"date": "2026-12-14",
-"type": "resume"
-}
-],
-"mode": "presentiel",
-"pays": "CA",
-"specialites": [
-"neurosciences"
-],
-"titre": "Organization for Human Brain Mapping Annual Meeting",
-"type": "conference",
-"ville": "Toronto"
 },
 {
 "acronyme": "PAKDD",

@@ -1,23 +1,23 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-20 11:18",
- "derniere_lecture_reussie": "2026-12-20 11:18",
+ "mis_a_jour": "2026-12-20 23:39",
+ "derniere_lecture_reussie": "2026-12-20 23:39",
  "dernier_passage": {
-  "date": "2026-12-20 11:18",
+  "date": "2026-12-20 23:39",
   "reussi": true
  },
  "statut_source": {
-  "etat": "panne",
-  "raison": "source(s) en panne : Neuro Deadlines (HTTP Error 404: Not Found)",
-  "depuis": "2026-12-17"
+  "etat": "ok",
+  "raison": "",
+  "depuis": ""
  },
  "sources": {
   "ccfddl": {
    "etat": "ok",
    "nombre": 247,
    "brutes": 2402,
-   "derniere_reussite": "2026-12-20 11:12",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-20 11:12",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
   },
@@ -33,23 +33,15 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-20 11:12",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
-  },
-  "neuro": {
-   "etat": "panne",
-   "nombre": 12,
-   "brutes": 0,
-   "derniere_reussite": "2026-12-16 01:27",
-   "raison": "HTTP Error 404: Not Found",
-   "depuis": "2026-12-17"
   },
   "bio": {
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-20 11:18",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-20 11:18",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
   },
@@ -66,7 +58,7 @@
    "etat": "ok",
    "nombre": 153,
    "brutes": 175,
-   "derniere_reussite": "2026-12-20 11:18",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
   },
@@ -74,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-20 11:18",
+   "derniere_reussite": "2026-12-20 23:39",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 471,
+ "nombre": 459,
  "conferences": [
   {
    "id": "robio-2026",
@@ -3639,61 +3631,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "cosyne-2027",
-   "acronyme": "COSYNE",
-   "titre": "Computational and Systems Neuroscience",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-03-11",
-   "fin": "2027-03-16",
-   "ville": "Montreal",
-   "pays": "CA",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-18",
-     "type": "resume",
-     "libelle": "Abstract submission",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2026-10-30",
-     "type": "autre",
-     "libelle": "Undergraduate travel grant",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2026-11-01",
-     "type": "autre",
-     "libelle": "Workshop proposal",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.cosyne.org/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "fpga-2027",
    "acronyme": "FPGA",
    "titre": "ACM/SIGDA International Symposium on Field-Programmable Gate Arrays",
@@ -3991,61 +3928,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-14"
-  },
-  {
-   "id": "cns-2027",
-   "acronyme": "CNS",
-   "titre": "Cognitive Neuroscience Society Annual Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-03-20",
-   "fin": "2027-03-23",
-   "ville": "Boston",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "2027-01-19",
-   "type_limite": "resume",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-11-03",
-     "type": "autre",
-     "libelle": "Travel award application",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2026-11-03",
-     "type": "resume",
-     "libelle": "Poster / Sketchpad submission",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-01-19",
-     "type": "resume",
-     "libelle": "Late-breaking poster",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.cogneurosociety.org/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
   },
   {
    "id": "hpca-2027",
@@ -5545,61 +5427,6 @@
    "verifie_le": "2026-11-22",
    "page_verifiee": "https://submit.confbay.com/conf/icifs2027",
    "ajoute_le": "2026-11-22"
-  },
-  {
-   "id": "nice-2027",
-   "acronyme": "NICE",
-   "titre": "Neuro-Inspired Computational Elements Conference",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-04-06",
-   "fin": "2027-04-09",
-   "ville": "Brighton",
-   "pays": "GB",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-11-11",
-     "type": "article",
-     "libelle": "Regular paper submission",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2026-12-02",
-     "type": "autre",
-     "libelle": "Tutorial suggestion",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-02-01",
-     "type": "autre",
-     "libelle": "Late-breaking news submission",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://niceworkshop.org/nice-2027/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
   },
   {
    "id": "clashep2027",
@@ -7663,54 +7490,6 @@
    "rang": "CORE B · CCF B",
    "sources": [
     "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "ismrm-2027",
-   "acronyme": "ISMRM",
-   "titre": "ISMRM & ISMRT Annual Meeting & Exhibition",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-05-08",
-   "fin": "2027-05-13",
-   "ville": "Vancouver",
-   "pays": "CA",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-28",
-     "type": "autre",
-     "libelle": "Trainee stipend application",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2026-10-28",
-     "type": "resume",
-     "libelle": "Abstract submission",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://www.ismrm.org/27m/",
-   "rang": "",
-   "sources": [
-    "neuro"
    ],
    "identifiant_source": "",
    "verifie_le": "",
@@ -10330,61 +10109,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "bci-meeting-2027",
-   "acronyme": "BCI Meeting",
-   "titre": "12th International BCI Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-06-07",
-   "fin": "2027-06-10",
-   "ville": "Šibenik",
-   "pays": "HR",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "2027-01-15",
-   "type_limite": "resume",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-30",
-     "type": "autre",
-     "libelle": "Workshop proposal",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-01-15",
-     "type": "autre",
-     "libelle": "Trainee Travel Award",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-01-15",
-     "type": "resume",
-     "libelle": "Poster / oral abstract",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://bcisociety.org/bci-meeting/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "caise-2027",
    "acronyme": "CAiSE",
    "titre": "International Conference on Advanced Information Systems Engineering",
@@ -12423,47 +12147,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "ohbm-2027",
-   "acronyme": "OHBM",
-   "titre": "Organization for Human Brain Mapping Annual Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-06-26",
-   "fin": "2027-06-30",
-   "ville": "Toronto",
-   "pays": "CA",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-12-14",
-     "type": "resume",
-     "libelle": "Content / poster abstract submission",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://humanbrainmapping.org/ohbm-2027/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "haic-2027",
    "acronyme": "HAIC",
    "titre": "Human-AI Interaction Conference",
@@ -13865,39 +13548,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "cns-2027-2",
-   "acronyme": "CNS*",
-   "titre": "Annual Computational Neuroscience Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-07-10",
-   "fin": "2027-07-14",
-   "ville": "Gran Canaria",
-   "pays": "ES",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.cnsorg.org/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "dac-2027",
    "acronyme": "DAC",
    "titre": "Design Automation Conference",
@@ -13939,61 +13589,6 @@
    "rang": "CORE A* · CCF A",
    "sources": [
     "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "embc-2027",
-   "acronyme": "EMBC",
-   "titre": "49th Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-07-11",
-   "fin": "2027-07-15",
-   "ville": "",
-   "pays": "SG",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "2027-01-24",
-   "type_limite": "article",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2027-01-24",
-     "type": "article",
-     "libelle": "Full contributed paper",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-01-24",
-     "type": "autre",
-     "libelle": "Workshop / mini-symposium proposal",
-     "heure": "",
-     "fuseau": ""
-    },
-    {
-     "date": "2027-04-23",
-     "type": "resume",
-     "libelle": "1-page research poster",
-     "heure": "",
-     "fuseau": ""
-    }
-   ],
-   "lien": "https://embc.embs.org/2027/",
-   "rang": "",
-   "sources": [
-    "neuro"
    ],
    "identifiant_source": "",
    "verifie_le": "",
@@ -15067,39 +14662,6 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-26"
-  },
-  {
-   "id": "ccn-2027",
-   "acronyme": "CCN",
-   "titre": "Cognitive Computational Neuroscience",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-07-26",
-   "fin": "2027-07-29",
-   "ville": "Edinburgh",
-   "pays": "GB",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://2027.ccneuro.org/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
   },
   {
    "id": "eps-hep-2027",
@@ -17336,39 +16898,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "ieee-ner-2027",
-   "acronyme": "IEEE NER",
-   "titre": "13th International IEEE/EMBS Conference on Neural Engineering",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-09-07",
-   "fin": "2027-09-10",
-   "ville": "Milan",
-   "pays": "IT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.embs.org/event/13th-international-conference-on-neural-engineering-ner/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "issta-2027",
    "acronyme": "ISSTA",
    "titre": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
@@ -18616,39 +18145,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "spr-2027",
-   "acronyme": "SPR",
-   "titre": "Society for Psychophysiological Research Annual Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-10-13",
-   "fin": "2027-10-16",
-   "ville": "Rotterdam",
-   "pays": "NL",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://sprweb.org/futurepastmeetings/",
-   "rang": "",
-   "sources": [
-    "neuro"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
    "id": "ftc-2027",
    "acronyme": "FTC",
    "titre": "Future Technologies Conference",
@@ -19002,39 +18498,6 @@
    "rang": "CORE A · CCF B",
    "sources": [
     "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "neuroscience-2027",
-   "acronyme": "Neuroscience 2027",
-   "titre": "Society for Neuroscience Annual Meeting",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-10-23",
-   "fin": "2027-10-27",
-   "ville": "Chicago",
-   "pays": "US",
-   "mode": "presentiel",
-   "continent": "amerique-nord",
-   "domaines": [
-    "vie-sante"
-   ],
-   "specialites": [
-    "neurosciences"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.sfn.org/meetings/past-and-future-sfn-meetings",
-   "rang": "",
-   "sources": [
-    "neuro"
    ],
    "identifiant_source": "",
    "verifie_le": "",
