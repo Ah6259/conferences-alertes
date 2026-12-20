@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-19T06:00:00Z</updated>
+<updated>2026-12-20T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/iop-gp-asm-2027/</id>
+<title>IOP GP ASM 2027 — Gravitational Physics Group Annual Scientific Meeting 2027 — Quantum Gravity: Bridging Theory and Experiment</title>
+<link href="https://conferences.clicvia.com/conference/iop-gp-asm-2027/"/>
+<updated>2026-12-20T06:00:00Z</updated>
+<summary>23 Feb 2027 · LONDON, United Kingdom · Deadline: see official website · Official: https://iop-gp-asm-2027.eventsairsite.com</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/pods-2028/</id>
 <title>PODS 2028 — ACM Symposium on Principles of Database Systems</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/kitp-conference-nonlinearities-in-strong-gravity-2028/"/>
 <updated>2026-11-29T06:00:00Z</updated>
 <summary>30 May – 2 Jun 2028 · Santa Barbara, United States · Deadline: see official website · Official: https://www.kitp.ucsb.edu/activities/PERFECTWAVE-C28</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ltd-2027/</id>
-<title>LTD 2027 — 22nd International Conference on Low Temperature Detectors (LTD2027)</title>
-<link href="https://conferences.clicvia.com/conference/ltd-2027/"/>
-<updated>2026-11-28T06:00:00Z</updated>
-<summary>27 Jun – 2 Jul 2027 · Genova, Italy · Deadline: see official website · Official: https://agenda.infn.it/e/ltd22</summary>
 </entry>
 </feed>

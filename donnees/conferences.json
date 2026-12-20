@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-19 11:12",
- "derniere_lecture_reussie": "2026-12-19 11:12",
+ "mis_a_jour": "2026-12-20 05:27",
+ "derniere_lecture_reussie": "2026-12-20 05:27",
  "dernier_passage": {
-  "date": "2026-12-19 11:12",
+  "date": "2026-12-20 05:27",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 246,
    "brutes": 2401,
-   "derniere_reussite": "2026-12-19 11:06",
+   "derniere_reussite": "2026-12-20 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-19 11:06",
+   "derniere_reussite": "2026-12-20 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-19 11:06",
+   "derniere_reussite": "2026-12-20 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -49,7 +49,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-19 11:12",
+   "derniere_reussite": "2026-12-20 05:27",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -58,15 +58,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 37,
-   "derniere_reussite": "2026-12-19 11:12",
+   "derniere_reussite": "2026-12-20 05:27",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 152,
-   "brutes": 174,
-   "derniere_reussite": "2026-12-19 11:12",
+   "nombre": 153,
+   "brutes": 175,
+   "derniere_reussite": "2026-12-20 05:27",
    "raison": "",
    "depuis": ""
   },
@@ -74,12 +74,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-19 11:12",
+   "derniere_reussite": "2026-12-20 05:27",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 469,
+ "nombre": 470,
  "conferences": [
   {
    "id": "robio-2026",
@@ -3015,6 +3015,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "iop-gp-asm-2027",
+   "acronyme": "IOP GP ASM 2027",
+   "titre": "Gravitational Physics Group Annual Scientific Meeting 2027 — Quantum Gravity: Bridging Theory and Experiment",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-02-23",
+   "fin": "2027-02-23",
+   "ville": "LONDON",
+   "pays": "GB",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "physique-theorique",
+    "nucleaire"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://iop-gp-asm-2027.eventsairsite.com",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3245553",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-20"
   },
   {
    "id": "ieee-vr-2027",
@@ -9113,7 +9148,7 @@
    "annee": 2027,
    "type": "conference",
    "debut": "2027-05-24",
-   "fin": "2027-05-28",
+   "fin": "2027-05-27",
    "ville": "London",
    "pays": "GB",
    "mode": "presentiel",
@@ -15745,8 +15780,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-19",
-   "type_limite": "article",
+   "date_limite": "2027-04-04",
+   "type_limite": "resume",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
