@@ -1312,7 +1312,7 @@ def pages_abonnement(confs, adr, v, etat):
     <input type="hidden" name="page" value="">
     <input type="hidden" name="_subject" value="Abonnement Alertes Pro — Radar des conférences">
     <input type="text" name="_gotcha" class="abo-piege" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" class="btn-pro">{PC("boutonCommande")}</button>
+    <button type="submit" class="btn-pro">{PC("boutonGratuit")}</button>
     <p id="abo-status" role="status" aria-live="polite"></p>
   </form>
   <div class="apres-abo" id="apres-abo" hidden>
