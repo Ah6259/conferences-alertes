@@ -968,7 +968,8 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   check(`plan du site : chaque adresse a sa date (${urlsD.length} adresses)`, urlsD.length > 10 && datesSm.every(d => /^\d{4}-\d{2}-\d{2}$/.test(d)));
   // un jour de changement général connu (TOUTES les pages ont vraiment changé), une seule date est permise (le lendemain, les pages
   // inchangées gardent cette date) : 17/12/2026 = design commun clicvia-ds (§ 91) branché sur toutes les pages
-  const CHANGEMENT_GENERAL = ["2026-12-17"];
+  // 21/12/2026 = boutons mode sombre/clair + ↑ (§ 100) ajoutés à toutes les pages
+  const CHANGEMENT_GENERAL = ["2026-12-17", "2026-12-21"];
   check("plan du site : les dates ne sont pas toutes celles du jour, ni toutes identiques (date du dernier vrai changement)",
     (!datesSm.every(d => d === jour) && new Set(datesSm).size > 1) || (new Set(datesSm).size === 1 && CHANGEMENT_GENERAL.includes(datesSm[0])));
   const LMJ = existsSync(join(root, "donnees/lastmod.json")) ? JSON.parse(lire("donnees/lastmod.json")) : {};
