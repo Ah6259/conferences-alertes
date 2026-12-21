@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-20 23:39",
- "derniere_lecture_reussie": "2026-12-20 23:39",
+ "mis_a_jour": "2026-12-21 05:30",
+ "derniere_lecture_reussie": "2026-12-21 05:30",
  "dernier_passage": {
-  "date": "2026-12-20 23:39",
+  "date": "2026-12-21 05:30",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 247,
+   "nombre": 245,
    "brutes": 2402,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   },
@@ -41,16 +41,16 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
   },
   "robo": {
    "etat": "ok",
-   "nombre": 16,
+   "nombre": 15,
    "brutes": 37,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 153,
    "brutes": 175,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   },
@@ -66,143 +66,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-20 23:39",
+   "derniere_reussite": "2026-12-21 05:30",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 459,
+ "nombre": 456,
  "conferences": [
-  {
-   "id": "robio-2026",
-   "acronyme": "ROBIO",
-   "titre": "IEEE International Conference on Robotics and Biomimetics",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-16",
-   "fin": "2026-12-20",
-   "ville": "Tengchong",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "ingenierie"
-   ],
-   "specialites": [
-    "robotique"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-15",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "59:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.robio2026.org/",
-   "rang": "",
-   "sources": [
-    "robo"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "icvrv-2026",
-   "acronyme": "ICVRV",
-   "titre": "International Conference on Virtual Reality and Visualization",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-18",
-   "fin": "2026-12-20",
-   "ville": "Valparaíso",
-   "pays": "CL",
-   "mode": "presentiel",
-   "continent": "amerique-sud",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "graphisme"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-15",
-     "type": "resume",
-     "libelle": "Abstract",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2026-08-22",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://icvrv2026.aconf.org/",
-   "rang": "",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
-  {
-   "id": "msn-2026",
-   "acronyme": "MSN",
-   "titre": "International Conference on Mobility, Sensing and Networking",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-18",
-   "fin": "2026-12-20",
-   "ville": "Ningbo",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "reseaux"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-08-30",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "UTC-12"
-    }
-   ],
-   "lien": "https://ieee-msn.org/2026",
-   "rang": "CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "cscloud-2026",
    "acronyme": "CSCloud",
