@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-21T06:00:00Z</updated>
+<updated>2026-12-22T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/</id>
+<title>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
+<link href="https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/"/>
+<updated>2026-12-22T06:00:00Z</updated>
+<summary>20–21 Sep 2027 · Amsterdam, Netherlands · Deadline: see official website · Official: https://astrophysics2027.pagesconferences.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/we-heraeus-summer-school-exact-methods-from-2027/</id>
+<title>WE-Heraeus Summer School Exact Methods: From Lattice Models to String Theory</title>
+<link href="https://conferences.clicvia.com/conference/we-heraeus-summer-school-exact-methods-from-2027/"/>
+<updated>2026-12-22T06:00:00Z</updated>
+<summary>16–28 Aug 2027 · Cargese, France · Deadline: see official website · Official: https://indico.global/event/422/overview</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iop-gp-asm-2027/</id>
 <title>IOP GP ASM 2027 — Gravitational Physics Group Annual Scientific Meeting 2027 — Quantum Gravity: Bridging Theory and Experiment</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ising-field-theory-cft-integrability-and-2027/"/>
 <updated>2026-11-19T06:00:00Z</updated>
 <summary>25–29 Jan 2027 · Lausanne, Switzerland · Deadline: see official website · Official: https://indico.epfl.ch/event/36/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/many-facets-of-precision-fcc-ee-2027-winter/</id>
-<title>Many facets of precision: FCC-ee 2027 winter meeting</title>
-<link href="https://conferences.clicvia.com/conference/many-facets-of-precision-fcc-ee-2027-winter/"/>
-<updated>2026-11-18T06:00:00Z</updated>
-<summary>8–12 Feb 2027 · Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1727272</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/charting-the-dark-tunisia-dark-matter-and-galaxy-2027/</id>
-<title>Charting the Dark - Tunisia — Dark Matter and Galaxy Formation</title>
-<link href="https://conferences.clicvia.com/conference/charting-the-dark-tunisia-dark-matter-and-galaxy-2027/"/>
-<updated>2026-11-15T06:00:00Z</updated>
-<summary>1–6 Aug 2027 · Sousse, Tunisia · Deadline: see official website · Official: https://indico.mit.edu/event/2316/overview</summary>
 </entry>
 </feed>

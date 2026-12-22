@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-21T06:00:00Z</updated>
+<updated>2026-12-22T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/</id>
+<title>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
+<link href="https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/"/>
+<updated>2026-12-22T06:00:00Z</updated>
+<summary>20–21 Sep 2027 · Amsterdam, Netherlands · Deadline: see official website · Official: https://astrophysics2027.pagesconferences.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/iop-gp-asm-2027/</id>
 <title>IOP GP ASM 2027 — Gravitational Physics Group Annual Scientific Meeting 2027 — Quantum Gravity: Bridging Theory and Experiment</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/worldline-leshouches-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>22 Mar – 2 Apr 2027 · Les Houches, France · Deadline: see official website · Official: https://indico.ph.tum.de/event/8044/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/the-threshold-of-galaxy-formation-a-tinsley-2027/</id>
-<title>The Threshold of Galaxy Formation — A Tinsley Workshop</title>
-<link href="https://conferences.clicvia.com/conference/the-threshold-of-galaxy-formation-a-tinsley-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>8–10 Mar 2027 · New Haven, United States · Deadline: see official website · Official: https://tinsleyworkshop.yale.edu/</summary>
 </entry>
 </feed>

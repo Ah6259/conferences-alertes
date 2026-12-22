@@ -4,7 +4,7 @@
 <id>https://conferences.clicvia.com/flux/specialite-securite.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-securite.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-21T06:00:00Z</updated>
+<updated>2026-12-22T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
 <entry>
@@ -82,7 +82,7 @@
 <title>SOUPS 2027 — Symposium On Usable Privacy and Security</title>
 <link href="https://conferences.clicvia.com/conference/soups-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>8–10 Aug 2027 · Denver, United States · Deadline: see official website · Official: https://www.usenix.org/conference/soups2027</summary>
+<summary>8–10 Aug 2027 · Denver, United States · Deadline: 18 Feb 2027, 25 Feb 2027 · Official: https://www.usenix.org/conference/soups2027</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/pets-2027/</id>
@@ -216,12 +216,5 @@
 <link href="https://conferences.clicvia.com/conference/ifip-wg-11-9-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>7–8 Jan 2027 · New Delhi, India · Deadline: 25 Oct 2026 · Official: https://www.ifip119.org/Conferences/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cscloud-2026/</id>
-<title>CSCloud 2026 — IEEE International Conference on Cyber Security and Cloud Computing</title>
-<link href="https://conferences.clicvia.com/conference/cscloud-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>19–21 Dec 2026 · Shanghai, China · Deadline: 15 Sep 2026 · Official: https://www.cloud-conf.net/cscloud/2026/cscloud/</summary>
 </entry>
 </feed>

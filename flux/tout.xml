@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-21T06:00:00Z</updated>
+<updated>2026-12-22T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/</id>
+<title>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
+<link href="https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/"/>
+<updated>2026-12-22T06:00:00Z</updated>
+<summary>20–21 Sep 2027 · Amsterdam, Netherlands · Deadline: see official website · Official: https://astrophysics2027.pagesconferences.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/we-heraeus-summer-school-exact-methods-from-2027/</id>
+<title>WE-Heraeus Summer School Exact Methods: From Lattice Models to String Theory</title>
+<link href="https://conferences.clicvia.com/conference/we-heraeus-summer-school-exact-methods-from-2027/"/>
+<updated>2026-12-22T06:00:00Z</updated>
+<summary>16–28 Aug 2027 · Cargese, France · Deadline: see official website · Official: https://indico.global/event/422/overview</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ase-2027/</id>
 <title>ASE 2027 — International Conference on Automated Software Engineering</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/cometa-workshop-on-hh-and-vbs-2027/"/>
 <updated>2026-12-02T06:00:00Z</updated>
 <summary>15–17 Feb 2027 · Tallinn, Estonia · Deadline: see official website · Official: https://indico.cern.ch/event/1736329/overview</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/taup-2027/</id>
-<title>TAUP 2027 — 20th International Conference on Topics in Astroparticle and Underground Physics</title>
-<link href="https://conferences.clicvia.com/conference/taup-2027/"/>
-<updated>2026-11-30T06:00:00Z</updated>
-<summary>30 Aug – 3 Sep 2027 · Munich, Germany · Deadline: see official website · Official: https://taup2027.ph.tum.de</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sat-2027/</id>
-<title>SAT 2027 — International Conference on Theory and Applications of Satisfiability Testing</title>
-<link href="https://conferences.clicvia.com/conference/sat-2027/"/>
-<updated>2026-11-30T06:00:00Z</updated>
-<summary>5–9 Jul 2027 · Barcelona, Spain · Deadline: 15 Feb 2027, 22 Feb 2027 · Official: https://satisfiability.org/SAT27/</summary>
 </entry>
 </feed>

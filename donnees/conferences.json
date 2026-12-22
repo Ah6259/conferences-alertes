@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-21 05:30",
- "derniere_lecture_reussie": "2026-12-21 05:30",
+ "mis_a_jour": "2026-12-22 05:21",
+ "derniere_lecture_reussie": "2026-12-22 05:21",
  "dernier_passage": {
-  "date": "2026-12-21 05:30",
+  "date": "2026-12-22 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 245,
+   "nombre": 244,
    "brutes": 2402,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,15 +50,15 @@
    "etat": "ok",
    "nombre": 15,
    "brutes": 37,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 153,
-   "brutes": 175,
-   "derniere_reussite": "2026-12-21 05:30",
+   "nombre": 155,
+   "brutes": 177,
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,54 +66,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-21 05:30",
+   "derniere_reussite": "2026-12-22 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 456,
+ "nombre": 457,
  "conferences": [
-  {
-   "id": "cscloud-2026",
-   "acronyme": "CSCloud",
-   "titre": "IEEE International Conference on Cyber Security and Cloud Computing",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-19",
-   "fin": "2026-12-21",
-   "ville": "Shanghai",
-   "pays": "CN",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "securite"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-09-15",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://www.cloud-conf.net/cscloud/2026/cscloud/",
-   "rang": "CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "ispa-2026",
    "acronyme": "ISPA",
@@ -11332,10 +11291,10 @@
    "specialites": [
     "graphisme"
    ],
-   "date_limite": "2026-12-21",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-12-14",
@@ -15111,11 +15070,26 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-02-18",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-18",
+     "type": "resume",
+     "libelle": "Abstract · Mandatory paper registration requires title and abstract, not a PDF.",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-02-25",
+     "type": "article",
+     "libelle": "Mandatory paper registration requires title and abstract, not a PDF.",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://www.usenix.org/conference/soups2027",
    "rang": "CORE B · CCF C",
    "sources": [
@@ -15452,6 +15426,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-20"
+  },
+  {
+   "id": "we-heraeus-summer-school-exact-methods-from-2027",
+   "acronyme": "",
+   "titre": "WE-Heraeus Summer School Exact Methods: From Lattice Models to String Theory",
+   "annee": 2027,
+   "type": "ecole",
+   "debut": "2027-08-16",
+   "fin": "2027-08-28",
+   "ville": "Cargese",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "quantique",
+    "matiere-condensee"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.global/event/422/overview",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3246008",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-22"
   },
   {
    "id": "quantum-computing-in-light-matter-interfaces-2027-2",
@@ -17175,6 +17184,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "2nd-international-conference-on-advances-in-2027",
+   "acronyme": "",
+   "titre": "2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-20",
+   "fin": "2027-09-21",
+   "ville": "Amsterdam",
+   "pays": "NL",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "physique-generale",
+    "physique-theorique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://astrophysics2027.pagesconferences.org/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3246007",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-22"
   },
   {
    "id": "mitp-topical-workshop-final-state-interactions-in-2027",
