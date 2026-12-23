@@ -5078,8 +5078,8 @@
 "chiffres": {
 "afrique": 0,
 "evenements": 45,
-"limites": 56,
-"limites_conferences": 44,
+"limites": 53,
+"limites_conferences": 41,
 "par_continent": {
 "amerique-nord": 8,
 "amerique-sud": 1,
@@ -7048,32 +7048,6 @@
 "ville": "Baltimore"
 },
 {
-"acronyme": "SAI",
-"annee": 2027,
-"continent": "europe",
-"debut": "2027-07-08",
-"domaines": [
-"informatique"
-],
-"fin": "2027-07-09",
-"id": "sai-2027",
-"lien": "https://saiconference.com/Computing",
-"limites": [
-{
-"date": "2026-12-15",
-"type": "article"
-}
-],
-"mode": "presentiel",
-"pays": "GB",
-"specialites": [
-"info-interdisciplinaire"
-],
-"titre": "Computing Conference (SAI)",
-"type": "conference",
-"ville": "London"
-},
-{
 "acronyme": "AsiaCCS",
 "annee": 2027,
 "continent": "asie",
@@ -7186,32 +7160,6 @@
 "ville": "Athens"
 },
 {
-"acronyme": "IntelliSys",
-"annee": 2027,
-"continent": "europe",
-"debut": "2027-09-02",
-"domaines": [
-"informatique"
-],
-"fin": "2027-09-03",
-"id": "intellisys-2027",
-"lien": "https://saiconference.com/IntelliSys",
-"limites": [
-{
-"date": "2026-12-15",
-"type": "article"
-}
-],
-"mode": "presentiel",
-"pays": "NL",
-"specialites": [
-"ia-apprentissage"
-],
-"titre": "Intelligent Systems Conference",
-"type": "conference",
-"ville": "Amsterdam"
-},
-{
 "acronyme": "CILE 2027",
 "annee": 2027,
 "continent": "asie",
@@ -7237,32 +7185,6 @@
 "titre": "Research Seminar on Economic Cosmologies and Ethics in Islamic Scholarship (CILE, Hamad Bin Khalifa University)",
 "type": "conference",
 "ville": "Doha"
-},
-{
-"acronyme": "FTC",
-"annee": 2027,
-"continent": "europe",
-"debut": "2027-10-14",
-"domaines": [
-"informatique"
-],
-"fin": "2027-10-15",
-"id": "ftc-2027",
-"lien": "https://saiconference.com/FTC",
-"limites": [
-{
-"date": "2026-12-15",
-"type": "article"
-}
-],
-"mode": "presentiel",
-"pays": "FR",
-"specialites": [
-"info-interdisciplinaire"
-],
-"titre": "Future Technologies Conference",
-"type": "conference",
-"ville": "Nice"
 },
 {
 "acronyme": "CoNEXT",
@@ -7317,7 +7239,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-22",
+"derniere_date": "2026-12-23",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

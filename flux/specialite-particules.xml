@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-22T06:00:00Z</updated>
+<updated>2026-12-23T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/flipphysics-2027/</id>
+<title>@FlipPhysics 2027</title>
+<link href="https://conferences.clicvia.com/conference/flipphysics-2027/"/>
+<updated>2026-12-23T06:00:00Z</updated>
+<summary>15–18 Jun 2027 · Madrid, Spain · Deadline: see official website · Official: https://indico.global/event/19922/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/planck-2027/</id>
+<title>PLANCK 2027 — The 29th International Conference From the Planck Scale to the Electroweak Scale - PLANCK 2027</title>
+<link href="https://conferences.clicvia.com/conference/planck-2027/"/>
+<updated>2026-12-23T06:00:00Z</updated>
+<summary>31 May – 4 Jun 2027 · Warsaw, Poland · Deadline: see official website · Official: https://indico.candela.org.pl/event/2/overview</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/we-heraeus-summer-school-exact-methods-from-2027/</id>
 <title>WE-Heraeus Summer School Exact Methods: From Lattice Models to String Theory</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mitp-scientific-program-phase-transitions-from-2027/"/>
 <updated>2026-10-20T06:00:00Z</updated>
 <summary>27 Sep – 15 Oct 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/498/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-topical-workshop-final-state-interactions-in-2027/</id>
-<title>MITP Topical Workshop: "Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-topical-workshop-final-state-interactions-in-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>20–24 Sep 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/495/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mitp-scientific-program-bridging-the-gap-between-2027/</id>
-<title>MITP Scientific Program: "Bridging the Gap Between Black Holes, Holography and the Swampland"</title>
-<link href="https://conferences.clicvia.com/conference/mitp-scientific-program-bridging-the-gap-between-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>16 Aug – 3 Sep 2027 · Mainz, Germany · Deadline: see official website · Official: https://indico.mitp.uni-mainz.de/event/493/</summary>
 </entry>
 </feed>

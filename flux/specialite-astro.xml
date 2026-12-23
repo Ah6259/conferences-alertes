@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-astro.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-astro.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-22T06:00:00Z</updated>
+<updated>2026-12-23T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/flipphysics-2027/</id>
+<title>@FlipPhysics 2027</title>
+<link href="https://conferences.clicvia.com/conference/flipphysics-2027/"/>
+<updated>2026-12-23T06:00:00Z</updated>
+<summary>15–18 Jun 2027 · Madrid, Spain · Deadline: see official website · Official: https://indico.global/event/19922/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/</id>
 <title>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/quantum-fields-to-cosmic-signatures-probing-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>5–30 Apr 2027 · Boltzmannstr. 2, 85748 Garching, Germany · Deadline: see official website · Official: https://www.munich-iapbp.de/activities/activities-2027/particle-production</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/worldline-leshouches-2027/</id>
-<title>Worldline@LesHouches 2027 — Worldlines and path integrals in QFT — Wavefunctions, particles and fields</title>
-<link href="https://conferences.clicvia.com/conference/worldline-leshouches-2027/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>22 Mar – 2 Apr 2027 · Les Houches, France · Deadline: see official website · Official: https://indico.ph.tum.de/event/8044/</summary>
 </entry>
 </feed>

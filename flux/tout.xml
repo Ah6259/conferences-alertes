@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-22T06:00:00Z</updated>
+<updated>2026-12-23T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/flipphysics-2027/</id>
+<title>@FlipPhysics 2027</title>
+<link href="https://conferences.clicvia.com/conference/flipphysics-2027/"/>
+<updated>2026-12-23T06:00:00Z</updated>
+<summary>15–18 Jun 2027 · Madrid, Spain · Deadline: see official website · Official: https://indico.global/event/19922/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/planck-2027/</id>
+<title>PLANCK 2027 — The 29th International Conference From the Planck Scale to the Electroweak Scale - PLANCK 2027</title>
+<link href="https://conferences.clicvia.com/conference/planck-2027/"/>
+<updated>2026-12-23T06:00:00Z</updated>
+<summary>31 May – 4 Jun 2027 · Warsaw, Poland · Deadline: see official website · Official: https://indico.candela.org.pl/event/2/overview</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/2nd-international-conference-on-advances-in-2027/</id>
 <title>2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology — ICAGAC2027</title>
@@ -376,7 +390,7 @@
 <title>FTC 2027 — Future Technologies Conference</title>
 <link href="https://conferences.clicvia.com/conference/ftc-2027/"/>
 <updated>2026-12-03T06:00:00Z</updated>
-<summary>14–15 Oct 2027 · Nice, France · Deadline: 15 Dec 2026, 15 Jan 2027 · Official: https://saiconference.com/FTC</summary>
+<summary>14–15 Oct 2027 · Nice, France · Deadline: 15 Jan 2027, 1 Feb 2027 · Official: https://saiconference.com/FTC</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/pg-2027/</id>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ijcai-aiarts-2027/"/>
 <updated>2026-12-02T06:00:00Z</updated>
 <summary>7–13 Aug 2027 · Kyoto, Japan · Deadline: 11 Jan 2027 · Official: https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ai4fcc-2027/</id>
-<title>AI4FCC 2027 — AI for FCC — AI for the Future Circular Colider</title>
-<link href="https://conferences.clicvia.com/conference/ai4fcc-2027/"/>
-<updated>2026-12-02T06:00:00Z</updated>
-<summary>22–25 Feb 2027 · CERN, Geneva, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/e/AI4FCC</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cometa-workshop-on-hh-and-vbs-2027/</id>
-<title>COMETA workshop on HH and VBS prospects</title>
-<link href="https://conferences.clicvia.com/conference/cometa-workshop-on-hh-and-vbs-2027/"/>
-<updated>2026-12-02T06:00:00Z</updated>
-<summary>15–17 Feb 2027 · Tallinn, Estonia · Deadline: see official website · Official: https://indico.cern.ch/event/1736329/overview</summary>
 </entry>
 </feed>
