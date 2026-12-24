@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-23 05:21",
- "derniere_lecture_reussie": "2026-12-23 05:21",
+ "mis_a_jour": "2026-12-24 05:21",
+ "derniere_lecture_reussie": "2026-12-24 05:21",
  "dernier_passage": {
-  "date": "2026-12-23 05:21",
+  "date": "2026-12-24 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -17,7 +17,7 @@
    "etat": "ok",
    "nombre": 244,
    "brutes": 2402,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 157,
    "brutes": 179,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,7 +66,7 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-23 05:21",
+   "derniere_reussite": "2026-12-24 05:21",
    "raison": "",
    "depuis": ""
   }
@@ -7344,10 +7344,10 @@
     "langage",
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-23",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC-12",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-10-12",
@@ -9535,10 +9535,10 @@
     "langage",
     "ia-apprentissage"
    ],
-   "date_limite": "2026-12-23",
-   "type_limite": "article",
-   "heure_limite": "23:59",
-   "fuseau_limite": "UTC-12",
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
    "dates_limites": [
     {
      "date": "2026-10-12",
@@ -13840,13 +13840,13 @@
    "specialites": [
     "graphisme"
    ],
-   "date_limite": "2026-12-30",
+   "date_limite": "2027-01-10",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2026-12-30",
+     "date": "2027-01-10",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
@@ -17939,21 +17939,21 @@
    ],
    "date_limite": "2027-03-04",
    "type_limite": "resume",
-   "heure_limite": "59:59",
+   "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
      "date": "2027-03-04",
      "type": "resume",
      "libelle": "Abstract",
-     "heure": "59:59",
+     "heure": "23:59",
      "fuseau": "AoE"
     },
     {
      "date": "2027-03-11",
      "type": "article",
      "libelle": "Paper",
-     "heure": "59:59",
+     "heure": "23:59",
      "fuseau": "AoE"
     }
    ],
