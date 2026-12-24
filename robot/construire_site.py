@@ -612,7 +612,7 @@ def encadre_pro(racine, texte, clic, specialite="", domaine="", n=None):
     le clic est compté dans GoatCounter par assets/page.js (attribut data-clic). n = nombre de la liste de la page (data-n, vérifié par le test)."""
     dn = f' data-n="{n}"' if n is not None else ""
     return (f'<section class="carte encadre-pro" id="encadre-pro"{dn}>'
-            f'<p class="encadre-texte">🔔 {L(*texte)}</p>'
+            f'<p class="encadre-texte"><span class="cloche-vibre" aria-hidden="true">🔔</span> {L(*texte)}</p>'
             f'<p class="encadre-boutons"><a class="btn-pro" id="encadre-btn" href="{E(lien_abo(racine, specialite, domaine))}" data-clic="{clic}">'
             f'{L("Recevoir ces alertes", "Get these alerts", "تلقَّ هذه التنبيهات")}</a></p>'
             f'<p class="encadre-prix">{offre_pro()}</p></section>')

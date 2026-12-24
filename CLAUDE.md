@@ -307,3 +307,4 @@ Fichier lu automatiquement par Claude Code au début de chaque session dans ce d
   répétés sur toutes les pages, changeaient l'empreinte chaque nuit -> 93 adresses sur 111 datées « aujourd'hui » chaque jour (Google
   ignore alors le lastmod). Réparé : compteurs ignorés dans l'empreinte (`robot/construire_site.py`), `robot/lastmod.py` VERSION 3
   (mémoire refaite depuis git). Tests : test_site 271/271, test_sw, test_avis, test_pannes verts.
+- **24/12/2026 — cloche d'alerte (§ 19, Ahmed : « la cloche de l'alerte doit bouger, dans tous les sites »)** : la cloche secoue EN CONTINU (`cloche-secoue`, 2,6 s, sans fin ; immobile seulement avec « réduire les animations ») ; test qui bloque dans tools/test_site.mjs.

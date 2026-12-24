@@ -548,3 +548,8 @@ footer.ds-pied .ds-signature{margin:0 0 8px;min-height:var(--ds-cible)}
 
 /* § 97 (20/12/2026) : crédit photo en bas de l'accueil, discret */
 main .credit-photo{margin:18px 0 0;font-size:11px;line-height:1.4;color:var(--doux,#667);text-align:start;opacity:1}main .credit-photo a{color:inherit}
+
+/* RÈGLE COMMUNE § 19 d'Ahmed (16/10/2026, rappelée le 24/12) : toute cloche d'alerte BOUGE en continu (secousses ~1 s, court repos) */
+.cloche-vibre{display:inline-block;transform-origin:50% 12%;animation:cloche-secoue 2.6s ease-in-out .6s infinite}
+@keyframes cloche-secoue{0%,40%,100%{transform:rotate(0)}5%,15%,25%,35%{transform:rotate(14deg)}10%,20%,30%{transform:rotate(-14deg)}}
+@media (prefers-reduced-motion:reduce){.cloche-vibre{animation:none}}
