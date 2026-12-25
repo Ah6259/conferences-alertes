@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-donnees.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-donnees.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-24T06:00:00Z</updated>
+<updated>2026-12-25T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/er-2027/</id>
+<title>ER 2027 — International Conference on Conceptual Modeling</title>
+<link href="https://conferences.clicvia.com/conference/er-2027/"/>
+<updated>2026-12-25T06:00:00Z</updated>
+<summary>19–22 Oct 2027 · Guimarães, Portugal · Deadline: see official website · Official: https://er2027.dsi.uminho.pt/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/pods-2028/</id>
 <title>PODS 2028 — ACM Symposium on Principles of Database Systems</title>
@@ -54,7 +61,7 @@
 <title>CLEF 2027 — Conference and Labs of the Evaluation Forum</title>
 <link href="https://conferences.clicvia.com/conference/clef-2027/"/>
 <updated>2026-10-23T06:00:00Z</updated>
-<summary>14–17 Sep 2027 · Bucharest, Romania · Deadline: see official website · Official: https://clef2027.clef-initiative.eu/</summary>
+<summary>7–10 Sep 2027 · Bucharest, Romania · Deadline: 18 May 2027 · Official: https://clef2027.clef-initiative.eu/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/chiir-2027/</id>

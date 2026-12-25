@@ -1,60 +1,60 @@
 {
  "_version": 3,
  "a-propos/index.html": {
-  "empreinte": "c5305cbfd0b6c7ca",
-  "date": "2026-12-23"
+  "empreinte": "563972ad559385de",
+  "date": "2026-12-25"
  },
  "abonnement/conditions/index.html": {
   "empreinte": "79e9947138a8775c",
   "date": "2026-12-21"
  },
  "abonnement/index.html": {
-  "empreinte": "2e3cb370a978a87a",
-  "date": "2026-12-23"
+  "empreinte": "472edf9f00a37c3b",
+  "date": "2026-12-25"
  },
  "continent/afrique/index.html": {
-  "empreinte": "4aa3a4fc46b45e48",
-  "date": "2026-12-23"
+  "empreinte": "d843a6f1defb691e",
+  "date": "2026-12-25"
  },
  "continent/amerique-nord/index.html": {
-  "empreinte": "8afa87a6fbeacf46",
-  "date": "2026-12-24"
+  "empreinte": "9e7c5b68a2c9ae34",
+  "date": "2026-12-25"
  },
  "continent/amerique-sud/index.html": {
-  "empreinte": "3e4fbb18637f935a",
-  "date": "2026-12-23"
+  "empreinte": "f8e9355ab0c1b0d3",
+  "date": "2026-12-25"
  },
  "continent/asie/index.html": {
-  "empreinte": "efd41839c49faa57",
-  "date": "2026-12-24"
+  "empreinte": "ed8fc29d5fe94a4e",
+  "date": "2026-12-25"
  },
  "continent/en-ligne/index.html": {
-  "empreinte": "55750e844861ee32",
-  "date": "2026-12-23"
+  "empreinte": "988af843670e89b5",
+  "date": "2026-12-25"
  },
  "continent/europe/index.html": {
-  "empreinte": "0b369249eb204bfe",
-  "date": "2026-12-23"
+  "empreinte": "ae03c3e322779d3c",
+  "date": "2026-12-25"
  },
  "continent/oceanie/index.html": {
-  "empreinte": "74ee309af7237fed",
-  "date": "2026-12-23"
+  "empreinte": "b8747655c0f4551b",
+  "date": "2026-12-25"
  },
  "domaine/comptabilite/index.html": {
-  "empreinte": "a0c428d7d31c21aa",
-  "date": "2026-12-21"
+  "empreinte": "a4d4412df192cdd4",
+  "date": "2026-12-25"
  },
  "domaine/finance-islamique/index.html": {
-  "empreinte": "b9514ab5e81ae0df",
-  "date": "2026-12-21"
+  "empreinte": "50b2aee49a0a3dc7",
+  "date": "2026-12-25"
  },
  "domaine/finance/index.html": {
-  "empreinte": "c7319cba58751e2a",
-  "date": "2026-12-21"
+  "empreinte": "f4b21af2cd5f9fa2",
+  "date": "2026-12-25"
  },
  "domaine/informatique/index.html": {
-  "empreinte": "6c5b062a3f94099c",
-  "date": "2026-12-24"
+  "empreinte": "abeff26bce92ce86",
+  "date": "2026-12-25"
  },
  "domaine/ingenierie/index.html": {
   "empreinte": "ce396a441d3f7a01",
@@ -73,200 +73,204 @@
   "date": "2026-12-21"
  },
  "index.html": {
-  "empreinte": "455327b2dbb1ff00",
-  "date": "2026-12-24"
+  "empreinte": "75b418c7ff058a13",
+  "date": "2026-12-25"
  },
  "mois/2027-01/index.html": {
-  "empreinte": "e17399ac14f0e57e",
-  "date": "2026-12-23"
+  "empreinte": "2785249fafa5a975",
+  "date": "2026-12-25"
  },
  "mois/2027-02/index.html": {
-  "empreinte": "141b20766cf629d1",
-  "date": "2026-12-23"
+  "empreinte": "00615f7916da3688",
+  "date": "2026-12-25"
  },
  "mois/2027-03/index.html": {
-  "empreinte": "c226be5de5f1b4ef",
-  "date": "2026-12-23"
+  "empreinte": "f3fdf173342476d0",
+  "date": "2026-12-25"
  },
  "mois/2027-04/index.html": {
-  "empreinte": "f52e30492bdab3c3",
-  "date": "2026-12-23"
+  "empreinte": "9e7e22329bdb8025",
+  "date": "2026-12-25"
  },
  "mois/2027-05/index.html": {
-  "empreinte": "127ba9d87709990d",
-  "date": "2026-12-24"
+  "empreinte": "9bc39a55f5108fea",
+  "date": "2026-12-25"
  },
  "mois/2027-06/index.html": {
-  "empreinte": "5e43f9ae08568058",
-  "date": "2026-12-24"
+  "empreinte": "cd608c97f1486b56",
+  "date": "2026-12-25"
  },
  "mois/2027-07/index.html": {
-  "empreinte": "43ada4582d574fa9",
-  "date": "2026-12-24"
+  "empreinte": "685f695f98aa8a76",
+  "date": "2026-12-25"
  },
  "mois/2027-08/index.html": {
-  "empreinte": "cd9c6c947c139b01",
-  "date": "2026-12-23"
+  "empreinte": "bc17fcf4b8c90182",
+  "date": "2026-12-25"
  },
  "mois/2027-09/index.html": {
-  "empreinte": "ce3dd3241cec396f",
-  "date": "2026-12-23"
+  "empreinte": "943315c1b987f3e6",
+  "date": "2026-12-25"
  },
  "mois/2027-10/index.html": {
-  "empreinte": "5de8af909cf16bd0",
-  "date": "2026-12-23"
+  "empreinte": "7ab9d55970371a49",
+  "date": "2026-12-25"
  },
  "mois/2027-11/index.html": {
-  "empreinte": "1c69554270cc5b03",
-  "date": "2026-12-23"
+  "empreinte": "26358ddd11c2bcf0",
+  "date": "2026-12-25"
  },
  "mois/2027-12/index.html": {
-  "empreinte": "1976dc5e330c122f",
-  "date": "2026-12-23"
+  "empreinte": "b0769067a2cdc853",
+  "date": "2026-12-25"
  },
  "mois/2028-02/index.html": {
-  "empreinte": "ccfffc186bb7c807",
-  "date": "2026-12-23"
+  "empreinte": "935aa64d2ed9ef19",
+  "date": "2026-12-25"
  },
  "mois/2028-05/index.html": {
-  "empreinte": "ad4b9e44c577b04a",
-  "date": "2026-12-23"
+  "empreinte": "bf1f7d658321b7e7",
+  "date": "2026-12-25"
  },
  "mois/2028-06/index.html": {
-  "empreinte": "1dc7e63162e10d8f",
-  "date": "2026-12-23"
+  "empreinte": "e327c134aa7cdfa5",
+  "date": "2026-12-25"
  },
  "pays/at/index.html": {
-  "empreinte": "64d171444885e0ed",
-  "date": "2026-12-23"
+  "empreinte": "c3f1c841efe27c5f",
+  "date": "2026-12-25"
  },
  "pays/au/index.html": {
-  "empreinte": "8079cf2b2661668f",
-  "date": "2026-12-23"
+  "empreinte": "9790a56dfbfe7ace",
+  "date": "2026-12-25"
  },
  "pays/be/index.html": {
-  "empreinte": "e008144f841754e4",
-  "date": "2026-12-23"
+  "empreinte": "c7a320997dcce73a",
+  "date": "2026-12-25"
  },
  "pays/br/index.html": {
-  "empreinte": "635f86e7c7ce241b",
-  "date": "2026-12-23"
+  "empreinte": "00303197e43258b1",
+  "date": "2026-12-25"
  },
  "pays/ca/index.html": {
-  "empreinte": "3b8f80f7a591e366",
-  "date": "2026-12-23"
+  "empreinte": "855014932e003baa",
+  "date": "2026-12-25"
  },
  "pays/ch/index.html": {
-  "empreinte": "0ac3b51c9ac09191",
-  "date": "2026-12-23"
+  "empreinte": "ef9151b357a6c778",
+  "date": "2026-12-25"
  },
  "pays/cn/index.html": {
-  "empreinte": "51f72c8c48a290d8",
-  "date": "2026-12-24"
+  "empreinte": "92dabe02dc06d426",
+  "date": "2026-12-25"
  },
  "pays/cy/index.html": {
-  "empreinte": "f615b96717f89e88",
-  "date": "2026-12-23"
+  "empreinte": "fc8ac82a97cc2019",
+  "date": "2026-12-25"
  },
  "pays/cz/index.html": {
-  "empreinte": "8dc728937db98c97",
-  "date": "2026-12-23"
+  "empreinte": "f36df71fa1b15766",
+  "date": "2026-12-25"
  },
  "pays/de/index.html": {
-  "empreinte": "570e2237dba7374c",
-  "date": "2026-12-23"
+  "empreinte": "587266209d217393",
+  "date": "2026-12-25"
  },
  "pays/dk/index.html": {
-  "empreinte": "2b696e86b66bc2c1",
-  "date": "2026-12-23"
+  "empreinte": "170b413a39cf6e37",
+  "date": "2026-12-25"
  },
  "pays/es/index.html": {
-  "empreinte": "59ae7f5909892e27",
-  "date": "2026-12-23"
+  "empreinte": "7eb65b03bb8c5d11",
+  "date": "2026-12-25"
  },
  "pays/fr/index.html": {
-  "empreinte": "44d8f503387d32b6",
-  "date": "2026-12-23"
+  "empreinte": "837805f539849ca6",
+  "date": "2026-12-25"
  },
  "pays/gb/index.html": {
-  "empreinte": "e4c26374cc0d1324",
-  "date": "2026-12-23"
+  "empreinte": "e7de35a6c96fd441",
+  "date": "2026-12-25"
  },
  "pays/gr/index.html": {
-  "empreinte": "af11c9dda5682674",
-  "date": "2026-12-23"
+  "empreinte": "231a4e5c4b06c808",
+  "date": "2026-12-25"
  },
  "pays/hu/index.html": {
-  "empreinte": "0a7203618510e121",
-  "date": "2026-12-23"
+  "empreinte": "c5fcd5e843196cdb",
+  "date": "2026-12-25"
  },
  "pays/ie/index.html": {
-  "empreinte": "432c79b41f5d0577",
-  "date": "2026-12-23"
+  "empreinte": "a5a933068e37798b",
+  "date": "2026-12-25"
  },
  "pays/in/index.html": {
-  "empreinte": "37070135f3751aee",
-  "date": "2026-12-23"
+  "empreinte": "f666be443a49f866",
+  "date": "2026-12-25"
  },
  "pays/it/index.html": {
-  "empreinte": "3f021ebc765eaa2d",
-  "date": "2026-12-23"
+  "empreinte": "bc31dd0fe57e4108",
+  "date": "2026-12-25"
  },
  "pays/jp/index.html": {
-  "empreinte": "e6776da5a51ec738",
-  "date": "2026-12-23"
+  "empreinte": "1a7997e349796707",
+  "date": "2026-12-25"
  },
  "pays/kr/index.html": {
-  "empreinte": "4277065daf6eebf7",
-  "date": "2026-12-23"
+  "empreinte": "6a70c67680da5aaa",
+  "date": "2026-12-25"
  },
  "pays/mx/index.html": {
-  "empreinte": "b92edea3b0322904",
-  "date": "2026-12-23"
+  "empreinte": "f9f432faaad2f9b2",
+  "date": "2026-12-25"
  },
  "pays/my/index.html": {
-  "empreinte": "14c79a34a2bac36e",
-  "date": "2026-12-23"
+  "empreinte": "7d34b4747176412d",
+  "date": "2026-12-25"
  },
  "pays/nl/index.html": {
-  "empreinte": "f8f1ff07b7aea30a",
-  "date": "2026-12-23"
+  "empreinte": "d7b6cad9bd84a720",
+  "date": "2026-12-25"
  },
  "pays/nz/index.html": {
-  "empreinte": "5d0f37ff618e9f3f",
-  "date": "2026-12-23"
+  "empreinte": "0e79c7ac0f0cf56d",
+  "date": "2026-12-25"
  },
  "pays/pl/index.html": {
-  "empreinte": "539ed8478aae67ff",
-  "date": "2026-12-23"
+  "empreinte": "f344f3949b744fbb",
+  "date": "2026-12-25"
+ },
+ "pays/pt/index.html": {
+  "empreinte": "215c18e2d6e8ecaa",
+  "date": "2026-12-25"
  },
  "pays/se/index.html": {
-  "empreinte": "c86a86f0ad631a8d",
-  "date": "2026-12-23"
+  "empreinte": "9a94621dda3cf0c3",
+  "date": "2026-12-25"
  },
  "pays/sg/index.html": {
-  "empreinte": "85440d06f77306e3",
-  "date": "2026-12-23"
+  "empreinte": "04e36a510895f9da",
+  "date": "2026-12-25"
  },
  "pays/us/index.html": {
-  "empreinte": "b3d4ab36a5ebffe8",
-  "date": "2026-12-24"
+  "empreinte": "6e303f85c436edda",
+  "date": "2026-12-25"
  },
  "pays/vn/index.html": {
-  "empreinte": "dcd10da1db69bd9f",
-  "date": "2026-12-23"
+  "empreinte": "c8a14c415a11c790",
+  "date": "2026-12-25"
  },
  "publier/index.html": {
   "empreinte": "faa5883a780d81ac",
   "date": "2026-12-21"
  },
  "rapports/2026-12/index.html": {
-  "empreinte": "a1817cf1ce7ae5ee",
-  "date": "2026-12-24"
+  "empreinte": "3950742bdc1a3453",
+  "date": "2026-12-25"
  },
  "rapports/index.html": {
-  "empreinte": "9bd640863767297e",
-  "date": "2026-12-24"
+  "empreinte": "596d16dd2c168162",
+  "date": "2026-12-25"
  },
  "specialite/astro/index.html": {
   "empreinte": "452884ffa33449da",
@@ -309,12 +313,12 @@
   "date": "2026-12-21"
  },
  "specialite/donnees/index.html": {
-  "empreinte": "26efc127bad62d20",
-  "date": "2026-12-22"
+  "empreinte": "3f0f22b5df7d2d2c",
+  "date": "2026-12-25"
  },
  "specialite/economie-islamique/index.html": {
-  "empreinte": "f7bf5247336a20b0",
-  "date": "2026-12-21"
+  "empreinte": "528ae5a7a567b25b",
+  "date": "2026-12-25"
  },
  "specialite/fabrication/index.html": {
   "empreinte": "617c70a820b260e4",
@@ -325,48 +329,48 @@
   "date": "2026-12-21"
  },
  "specialite/finance-generale/index.html": {
-  "empreinte": "4d1fbece783d4457",
-  "date": "2026-12-21"
+  "empreinte": "65e94cf722f2cbd9",
+  "date": "2026-12-25"
  },
  "specialite/fintech/index.html": {
-  "empreinte": "3362d18b8918a042",
-  "date": "2026-12-21"
+  "empreinte": "3fb4bcc75d9f3795",
+  "date": "2026-12-25"
  },
  "specialite/genie-logiciel/index.html": {
-  "empreinte": "bbec02b8ba790b35",
-  "date": "2026-12-22"
+  "empreinte": "907b01d691ab0b04",
+  "date": "2026-12-25"
  },
  "specialite/genie-mecanique/index.html": {
   "empreinte": "caa6811f2fa202c3",
   "date": "2026-12-23"
  },
  "specialite/gouvernance/index.html": {
-  "empreinte": "916fd81642185a40",
-  "date": "2026-12-21"
+  "empreinte": "1fbb2395a5c2be12",
+  "date": "2026-12-25"
  },
  "specialite/graphisme/index.html": {
-  "empreinte": "72d0edd5172ac42b",
-  "date": "2026-12-24"
+  "empreinte": "ca79db542a738941",
+  "date": "2026-12-25"
  },
  "specialite/ia-apprentissage/index.html": {
-  "empreinte": "3af98009c43794ad",
-  "date": "2026-12-24"
+  "empreinte": "218742252545ed90",
+  "date": "2026-12-25"
  },
  "specialite/ihm/index.html": {
-  "empreinte": "f4cb4ee04e5e9dd0",
-  "date": "2026-12-22"
+  "empreinte": "506cf1140cf9f2b1",
+  "date": "2026-12-25"
  },
  "specialite/info-interdisciplinaire/index.html": {
-  "empreinte": "280a8c6a5c3fe1b8",
-  "date": "2026-12-23"
+  "empreinte": "e52ce5c93fa22976",
+  "date": "2026-12-25"
  },
  "specialite/instrumentation/index.html": {
   "empreinte": "8d11755b69f7db35",
   "date": "2026-12-23"
  },
  "specialite/langage/index.html": {
-  "empreinte": "34f6a37bcbeaf60b",
-  "date": "2026-12-24"
+  "empreinte": "74f464070f09d051",
+  "date": "2026-12-25"
  },
  "specialite/marches/index.html": {
   "empreinte": "5c6a03bdadfa150e",
@@ -401,32 +405,32 @@
   "date": "2026-12-23"
  },
  "specialite/reseaux/index.html": {
-  "empreinte": "e6ca6b3361549834",
-  "date": "2026-12-23"
+  "empreinte": "840935b9da05218a",
+  "date": "2026-12-25"
  },
  "specialite/robotique/index.html": {
   "empreinte": "a2c9164f16b89055",
   "date": "2026-12-23"
  },
  "specialite/securite/index.html": {
-  "empreinte": "41c8ee0fdabe387c",
-  "date": "2026-12-22"
+  "empreinte": "08201e07aee0bb8d",
+  "date": "2026-12-25"
  },
  "specialite/sukuk/index.html": {
   "empreinte": "8f66e62cc32acdbb",
   "date": "2026-12-21"
  },
  "specialite/systemes/index.html": {
-  "empreinte": "e577768f5eac2393",
-  "date": "2026-12-23"
+  "empreinte": "88dbeb951df9f460",
+  "date": "2026-12-25"
  },
  "specialite/theorie/index.html": {
-  "empreinte": "c292518004fa614c",
-  "date": "2026-12-22"
+  "empreinte": "54bf9ea0783d0081",
+  "date": "2026-12-25"
  },
  "specialite/vision/index.html": {
-  "empreinte": "d7c4683ee3ee6e2a",
-  "date": "2026-12-23"
+  "empreinte": "d962366ef1efedcf",
+  "date": "2026-12-25"
  },
  "specialite/zakat-waqf/index.html": {
   "empreinte": "217c28313bd8e19c",

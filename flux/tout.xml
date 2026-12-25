@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-24T06:00:00Z</updated>
+<updated>2026-12-25T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/er-2027/</id>
+<title>ER 2027 — International Conference on Conceptual Modeling</title>
+<link href="https://conferences.clicvia.com/conference/er-2027/"/>
+<updated>2026-12-25T06:00:00Z</updated>
+<summary>19–22 Oct 2027 · Guimarães, Portugal · Deadline: see official website · Official: https://er2027.dsi.uminho.pt/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/flipphysics-2027/</id>
 <title>@FlipPhysics 2027</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/ismar-2027/"/>
 <updated>2026-12-02T06:00:00Z</updated>
 <summary>11–15 Oct 2027 · Kobe, Japan · Deadline: see official website · Official: https://www.ieeeismar.net/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ijcai-aiarts-2027/</id>
-<title>IJCAI-AIArts 2027 — IJCAI 2027 Special Track on AI, the Arts and Creativity</title>
-<link href="https://conferences.clicvia.com/conference/ijcai-aiarts-2027/"/>
-<updated>2026-12-02T06:00:00Z</updated>
-<summary>7–13 Aug 2027 · Kyoto, Japan · Deadline: 11 Jan 2027 · Official: https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity</summary>
 </entry>
 </feed>

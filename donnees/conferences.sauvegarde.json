@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-24 05:21",
- "derniere_lecture_reussie": "2026-12-24 05:21",
+ "mis_a_jour": "2026-12-25 05:21",
+ "derniere_lecture_reussie": "2026-12-25 05:21",
  "dernier_passage": {
-  "date": "2026-12-24 05:21",
+  "date": "2026-12-25 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 244,
-   "brutes": 2402,
-   "derniere_reussite": "2026-12-24 05:21",
+   "nombre": 245,
+   "brutes": 2403,
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 157,
    "brutes": 179,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-24 05:21",
+   "derniere_reussite": "2026-12-25 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 459,
+ "nombre": 460,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -5945,7 +5945,7 @@
    "annee": 2027,
    "type": "conference",
    "debut": "2027-04-19",
-   "fin": "2027-04-23",
+   "fin": "2027-04-22",
    "ville": "Rabat",
    "pays": "MA",
    "mode": "presentiel",
@@ -16762,6 +16762,47 @@
    "ajoute_le": "2026-12-07"
   },
   {
+   "id": "clef-2027",
+   "acronyme": "CLEF",
+   "titre": "Conference and Labs of the Evaluation Forum",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-07",
+   "fin": "2027-09-10",
+   "ville": "Bucharest",
+   "pays": "RO",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "2027-05-18",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-05-18",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://clef2027.clef-initiative.eu/",
+   "rang": "",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-10-23"
+  },
+  {
    "id": "diquac-2027",
    "acronyme": "DiQuaC 2027",
    "titre": "Dissipative Quantum Chaos 2027",
@@ -17185,39 +17226,6 @@
    "verifie_le": "2026-11-22",
    "page_verifiee": "https://cile.hbku.edu.qa/public-outreach/announcements/call-papers-research-seminar-economic-cosmologies-and-ethics-islamic",
    "ajoute_le": "2026-11-22"
-  },
-  {
-   "id": "clef-2027",
-   "acronyme": "CLEF",
-   "titre": "Conference and Labs of the Evaluation Forum",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-09-14",
-   "fin": "2027-09-17",
-   "ville": "Bucharest",
-   "pays": "RO",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "donnees"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://clef2027.clef-initiative.eu/",
-   "rang": "",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-23"
   },
   {
    "id": "14th-international-workshop-on-the-ckm-unitarity-2027",
@@ -18470,6 +18478,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "er-2027",
+   "acronyme": "ER",
+   "titre": "International Conference on Conceptual Modeling",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-19",
+   "fin": "2027-10-22",
+   "ville": "Guimarães",
+   "pays": "PT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://er2027.dsi.uminho.pt/",
+   "rang": "CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-25"
   },
   {
    "id": "issre-2027",
