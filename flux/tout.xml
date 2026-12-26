@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-25T06:00:00Z</updated>
+<updated>2026-12-26T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/cikm-2027/</id>
+<title>CIKM 2027 — ACM International Conference on Information and Knowledge Management</title>
+<link href="https://conferences.clicvia.com/conference/cikm-2027/"/>
+<updated>2026-12-26T06:00:00Z</updated>
+<summary>1–5 Nov 2027 · International Convention Centre Sydney, Australia · Deadline: see official website · Official: https://cikm2027.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/wise-2027/</id>
+<title>WISE 2027 — International Conference on Web Information Systems Engineering</title>
+<link href="https://conferences.clicvia.com/conference/wise-2027/"/>
+<updated>2026-12-26T06:00:00Z</updated>
+<summary>1–5 Nov 2027 · Hangzhou, China · Deadline: see official website · Official: https://www.wise-conferences.org/2027/index.html</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/qiqg-2027/</id>
+<title>QIQG 2027 — Quantum Information in Quantum Gravity 2027</title>
+<link href="https://conferences.clicvia.com/conference/qiqg-2027/"/>
+<updated>2026-12-26T06:00:00Z</updated>
+<summary>14–19 Jun 2027 · Kyoto, Japan · Deadline: see official website · Official: https://www2.yukawa.kyoto-u.ac.jp/~extremeuniverse/en/qiqg2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/er-2027/</id>
 <title>ER 2027 — International Conference on Conceptual Modeling</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/pg-2027/"/>
 <updated>2026-12-03T06:00:00Z</updated>
 <summary>10–13 Oct 2027 · Hong Kong, China · Deadline: see official website · Official: https://pacificgraphics2027.github.io/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/</id>
-<title>Cosmology 100 Years After Lemaître's Expanding Universe: — Open Questions and New Frontiers,</title>
-<link href="https://conferences.clicvia.com/conference/cosmology-100-years-after-lemaitre-s-expanding-2027/"/>
-<updated>2026-12-03T06:00:00Z</updated>
-<summary>11–12 Aug 2027 · Roma, Italy · Deadline: see official website · Official: https://www.vaticanobservatory.va/en/iau-2027-fm6</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/</id>
-<title>LLP2027: 17th workshop of the Long-Lived Particle Community</title>
-<link href="https://conferences.clicvia.com/conference/llp2027-17th-workshop-of-the-long-lived-particle/"/>
-<updated>2026-12-03T06:00:00Z</updated>
-<summary>19–23 Jul 2027 · Vienna, Austria · Deadline: see official website · Official: https://indico.cern.ch/e/LLP_2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ismar-2027/</id>
-<title>ISMAR 2027 — International Symposium on Mixed and Augmented Reality</title>
-<link href="https://conferences.clicvia.com/conference/ismar-2027/"/>
-<updated>2026-12-02T06:00:00Z</updated>
-<summary>11–15 Oct 2027 · Kobe, Japan · Deadline: see official website · Official: https://www.ieeeismar.net/2027/</summary>
 </entry>
 </feed>

@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-donnees.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-donnees.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-25T06:00:00Z</updated>
+<updated>2026-12-26T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/cikm-2027/</id>
+<title>CIKM 2027 — ACM International Conference on Information and Knowledge Management</title>
+<link href="https://conferences.clicvia.com/conference/cikm-2027/"/>
+<updated>2026-12-26T06:00:00Z</updated>
+<summary>1–5 Nov 2027 · International Convention Centre Sydney, Australia · Deadline: see official website · Official: https://cikm2027.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/wise-2027/</id>
+<title>WISE 2027 — International Conference on Web Information Systems Engineering</title>
+<link href="https://conferences.clicvia.com/conference/wise-2027/"/>
+<updated>2026-12-26T06:00:00Z</updated>
+<summary>1–5 Nov 2027 · Hangzhou, China · Deadline: see official website · Official: https://www.wise-conferences.org/2027/index.html</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/er-2027/</id>
 <title>ER 2027 — International Conference on Conceptual Modeling</title>
@@ -110,7 +124,7 @@
 <title>SIGKDD 2027 — ACM Knowledge Discovery and Data Mining</title>
 <link href="https://conferences.clicvia.com/conference/sigkdd-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>1–5 Aug 2027 · San Jose, United States · Deadline: 19 Jul 2026, 26 Jul 2026 · Official: https://kdd2027.kdd.org/</summary>
+<summary>1–5 Aug 2027 · San Jose, United States · Deadline: 19 Jul 2026, 26 Jul 2026, 18 Jan 2027 · Official: https://kdd2027.kdd.org/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/sigir-2027/</id>

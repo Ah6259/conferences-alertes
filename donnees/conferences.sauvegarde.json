@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-25 05:21",
- "derniere_lecture_reussie": "2026-12-25 05:21",
+ "mis_a_jour": "2026-12-26 05:21",
+ "derniere_lecture_reussie": "2026-12-26 05:21",
  "dernier_passage": {
-  "date": "2026-12-25 05:21",
+  "date": "2026-12-26 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 245,
-   "brutes": 2403,
-   "derniere_reussite": "2026-12-25 05:21",
+   "nombre": 247,
+   "brutes": 2406,
+   "derniere_reussite": "2026-12-26 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-25 05:21",
+   "derniere_reussite": "2026-12-26 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 161,
-   "derniere_reussite": "2026-12-25 05:21",
+   "derniere_reussite": "2026-12-26 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-25 05:21",
+   "derniere_reussite": "2026-12-26 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,15 +50,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-25 05:21",
+   "derniere_reussite": "2026-12-26 05:21",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 157,
-   "brutes": 179,
-   "derniere_reussite": "2026-12-25 05:21",
+   "nombre": 158,
+   "brutes": 180,
+   "derniere_reussite": "2026-12-26 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-25 05:21",
+   "derniere_reussite": "2026-12-26 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 460,
+ "nombre": 463,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -6852,7 +6852,7 @@
     }
    ],
    "lien": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
-   "rang": "CORE A* · CCF B",
+   "rang": "CORE A · CCF B",
    "sources": [
     "ccfddl",
     "hf",
@@ -11025,6 +11025,41 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "qiqg-2027",
+   "acronyme": "QIQG 2027",
+   "titre": "Quantum Information in Quantum Gravity 2027",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-14",
+   "fin": "2027-06-19",
+   "ville": "Kyoto",
+   "pays": "JP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "particules",
+    "quantique",
+    "astro"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www2.yukawa.kyoto-u.ac.jp/~extremeuniverse/en/qiqg2027/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3248223",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-26"
+  },
+  {
    "id": "sec-2027",
    "acronyme": "SEC",
    "titre": "IFIP International Information Security Conference",
@@ -14716,10 +14751,10 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
+   "date_limite": "2027-01-18",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
    "dates_limites": [
     {
      "date": "2026-07-19",
@@ -14732,6 +14767,20 @@
      "date": "2026-07-26",
      "type": "article",
      "libelle": "1st round of 2 total rounds",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-18",
+     "type": "resume",
+     "libelle": "Abstract · 2nd round of 2 total rounds",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-01-25",
+     "type": "article",
+     "libelle": "2nd round of 2 total rounds",
      "heure": "23:59",
      "fuseau": "AoE"
     }
@@ -16143,8 +16192,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2026-12-25",
-   "type_limite": "resume",
+   "date_limite": "2027-01-01",
+   "type_limite": "article",
    "heure_limite": "17:00",
    "fuseau_limite": "PT",
    "dates_limites": [
@@ -16688,39 +16737,6 @@
    "ajoute_le": "2026-10-06"
   },
   {
-   "id": "concur-2027",
-   "acronyme": "CONCUR",
-   "titre": "International Conference on Concurrency Theory",
-   "annee": 2027,
-   "type": "conference",
-   "debut": "2027-09-06",
-   "fin": "2027-09-10",
-   "ville": "Lucca",
-   "pays": "IT",
-   "mode": "presentiel",
-   "continent": "europe",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "theorie"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
-   "lien": "https://www.cs.vu.nl/~wanf/profactivities.html",
-   "rang": "CORE B · CCF B",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-11-06"
-  },
-  {
    "id": "chitaly-2027",
    "acronyme": "CHItaly",
    "titre": "CHItaly",
@@ -16801,6 +16817,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-23"
+  },
+  {
+   "id": "concur-2027",
+   "acronyme": "CONCUR",
+   "titre": "International Conference on Concurrency Theory",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-07",
+   "fin": "2027-09-10",
+   "ville": "Lucca",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "theorie"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.cs.vu.nl/~wanf/profactivities.html",
+   "rang": "CORE B · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-11-06"
   },
   {
    "id": "diquac-2027",
@@ -18770,6 +18819,72 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-09"
+  },
+  {
+   "id": "cikm-2027",
+   "acronyme": "CIKM",
+   "titre": "ACM International Conference on Information and Knowledge Management",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-01",
+   "fin": "2027-11-05",
+   "ville": "International Convention Centre Sydney",
+   "pays": "AU",
+   "mode": "presentiel",
+   "continent": "oceanie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://cikm2027.org/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-26"
+  },
+  {
+   "id": "wise-2027",
+   "acronyme": "WISE",
+   "titre": "International Conference on Web Information Systems Engineering",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-01",
+   "fin": "2027-11-05",
+   "ville": "Hangzhou",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "donnees"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.wise-conferences.org/2027/index.html",
+   "rang": "CORE B · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-26"
   },
   {
    "id": "ieee-vis-2027",
