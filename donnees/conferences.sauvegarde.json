@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-26 05:21",
- "derniere_lecture_reussie": "2026-12-26 05:21",
+ "mis_a_jour": "2026-12-27 05:21",
+ "derniere_lecture_reussie": "2026-12-27 05:21",
  "dernier_passage": {
-  "date": "2026-12-26 05:21",
+  "date": "2026-12-27 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 247,
-   "brutes": 2406,
-   "derniere_reussite": "2026-12-26 05:20",
+   "nombre": 250,
+   "brutes": 2410,
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,15 +25,15 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-26 05:20",
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   },
   "hci": {
    "etat": "ok",
-   "nombre": 17,
-   "brutes": 161,
-   "derniere_reussite": "2026-12-26 05:20",
+   "nombre": 25,
+   "brutes": 169,
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-26 05:21",
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-26 05:21",
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 158,
    "brutes": 180,
-   "derniere_reussite": "2026-12-26 05:21",
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-26 05:21",
+   "derniere_reussite": "2026-12-27 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 463,
+ "nombre": 472,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -11644,6 +11644,54 @@
    "ajoute_le": "2026-12-07"
   },
   {
+   "id": "nime-2027",
+   "acronyme": "NIME",
+   "titre": "NIME",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Paris",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-01-24",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-01-24",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-01-31",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://www.nime2027.org/call/key-dates",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "sgp-2027",
    "acronyme": "SGP",
    "titre": "Eurographics Symposium on Geometry Processing",
@@ -14522,6 +14570,47 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "icsr-2027",
+   "acronyme": "ICSR",
+   "titre": "ICSR",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-25",
+   "fin": "2027-07-28",
+   "ville": "Potsdam",
+   "pays": "DE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-02-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-02-15",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://icsr2027.org",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "ieee-cec-2027",
    "acronyme": "IEEE CEC",
    "titre": "IEEE Congress on Evolutionary Computation",
@@ -14594,6 +14683,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-26"
+  },
+  {
+   "id": "cui-2027",
+   "acronyme": "CUI",
+   "titre": "Conversational User Interfaces",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-26",
+   "fin": "2027-07-28",
+   "ville": "Swansea",
+   "pays": "GB",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-02-25",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-02-25",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-03-04",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://cui.acm.org/2027/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
   },
   {
    "id": "eps-hep-2027",
@@ -15654,6 +15791,48 @@
    "ajoute_le": "2026-12-13"
   },
   {
+   "id": "conll-2027",
+   "acronyme": "CoNLL",
+   "titre": "Conference on Computational Natural Language Learning",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-18",
+   "fin": "2027-08-19",
+   "ville": "Kyoto",
+   "pays": "JP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "langage",
+    "ia-apprentissage"
+   ],
+   "date_limite": "2027-03-18",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-03-18",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://www.conll.org/2027",
+   "rang": "CORE B · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "icdar-2027",
    "acronyme": "ICDAR",
    "titre": "International Conference on Document Analysis and Recognition",
@@ -16594,6 +16773,54 @@
    "ajoute_le": "2026-11-30"
   },
   {
+   "id": "acii-2027",
+   "acronyme": "ACII",
+   "titre": "ACII",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-01",
+   "fin": "2027-09-04",
+   "ville": "Dublin",
+   "pays": "IE",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-03-01",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-03-01",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-03-07",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://acii-conf.net/2027/index.php/call-for-papers/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "intellisys-2027",
    "acronyme": "IntelliSys",
    "titre": "Intelligent Systems Conference",
@@ -16983,6 +17210,40 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "bmvc-2027",
+   "acronyme": "BMVC",
+   "titre": "British Machine Vision Conference",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-13",
+   "fin": "2027-09-16",
+   "ville": "Bath",
+   "pays": "GB",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "vision",
+    "ia-apprentissage"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://bmvc2027.bmva.org/",
+   "rang": "CORE A · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "csfw-2027",
    "acronyme": "CSFW",
    "titre": "IEEE Computer Security Foundations Symposium",
@@ -17346,6 +17607,54 @@
    "ajoute_le": "2026-12-22"
   },
   {
+   "id": "autoui-2027",
+   "acronyme": "AutoUI",
+   "titre": "AutoUI",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-20",
+   "fin": "2027-09-23",
+   "ville": "Guangzhou",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-04-01",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-04-01",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-04-08",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://www.auto-ui.org/27/authors/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "mitp-topical-workshop-final-state-interactions-in-2027",
    "acronyme": "",
    "titre": "MITP Topical Workshop: \"Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies\"",
@@ -17420,7 +17729,8 @@
    "lien": "https://mobilehci.acm.org/2027/",
    "rang": "CCF B",
    "sources": [
-    "ccfddl"
+    "ccfddl",
+    "hci"
    ],
    "identifiant_source": "",
    "verifie_le": "",
@@ -18136,17 +18446,34 @@
     "informatique"
    ],
    "specialites": [
-    "graphisme"
+    "graphisme",
+    "ihm"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-03-08",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-08",
+     "type": "resume",
+     "libelle": "Abstract · Tentative deadlines",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-03-15",
+     "type": "article",
+     "libelle": "Tentative deadlines",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://www.ieeeismar.net/2027/",
    "rang": "CORE A* · CCF B",
    "sources": [
-    "ccfddl"
+    "ccfddl",
+    "hci"
    ],
    "identifiant_source": "",
    "verifie_le": "",
@@ -18887,6 +19214,48 @@
    "ajoute_le": "2026-12-26"
   },
   {
+   "id": "emnlp-2027",
+   "acronyme": "EMNLP",
+   "titre": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-02",
+   "fin": "2027-11-07",
+   "ville": "Barceló Maya Riviera",
+   "pays": "MX",
+   "mode": "presentiel",
+   "continent": "amerique-sud",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "langage",
+    "ia-apprentissage"
+   ],
+   "date_limite": "2027-04-05",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-04-05",
+     "type": "article",
+     "libelle": "ARR Submission",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://2027.emnlp.org/",
+   "rang": "CORE A* · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
+  },
+  {
    "id": "ieee-vis-2027",
    "acronyme": "IEEE VIS",
    "titre": "IEEE Visualization Conference",
@@ -18933,6 +19302,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-12-13"
+  },
+  {
+   "id": "vis-2027",
+   "acronyme": "VIS",
+   "titre": "VIS",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-11-07",
+   "fin": "2027-11-12",
+   "ville": "Chicago",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "2027-03-21",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "UTC-12",
+   "dates_limites": [
+    {
+     "date": "2027-03-21",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    },
+    {
+     "date": "2027-03-31",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "UTC-12"
+    }
+   ],
+   "lien": "https://ieeevis.org/year/2027/info/call-participation/call-for-participation/",
+   "rang": "",
+   "sources": [
+    "hci"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-27"
   },
   {
    "id": "acm-mm-2027",

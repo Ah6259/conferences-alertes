@@ -4,9 +4,72 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-26T06:00:00Z</updated>
+<updated>2026-12-27T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/vis-2027/</id>
+<title>VIS 2027</title>
+<link href="https://conferences.clicvia.com/conference/vis-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>7–12 Nov 2027 · Chicago, United States · Deadline: 21 Mar 2027, 31 Mar 2027 · Official: https://ieeevis.org/year/2027/info/call-participation/call-for-participation/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/emnlp-2027/</id>
+<title>EMNLP 2027 — The annual Conference on Empirical Methods in Natural Language Processing</title>
+<link href="https://conferences.clicvia.com/conference/emnlp-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>2–7 Nov 2027 · Barceló Maya Riviera, Mexico · Deadline: 5 Apr 2027 · Official: https://2027.emnlp.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/autoui-2027/</id>
+<title>AutoUI 2027</title>
+<link href="https://conferences.clicvia.com/conference/autoui-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>20–23 Sep 2027 · Guangzhou, China · Deadline: 1 Apr 2027, 8 Apr 2027 · Official: https://www.auto-ui.org/27/authors/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/bmvc-2027/</id>
+<title>BMVC 2027 — British Machine Vision Conference</title>
+<link href="https://conferences.clicvia.com/conference/bmvc-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>13–16 Sep 2027 · Bath, United Kingdom · Deadline: see official website · Official: https://bmvc2027.bmva.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/acii-2027/</id>
+<title>ACII 2027</title>
+<link href="https://conferences.clicvia.com/conference/acii-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>1–4 Sep 2027 · Dublin, Ireland · Deadline: 1 Mar 2027, 7 Mar 2027 · Official: https://acii-conf.net/2027/index.php/call-for-papers/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/conll-2027/</id>
+<title>CoNLL 2027 — Conference on Computational Natural Language Learning</title>
+<link href="https://conferences.clicvia.com/conference/conll-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>18–19 Aug 2027 · Kyoto, Japan · Deadline: 18 Mar 2027 · Official: https://www.conll.org/2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cui-2027/</id>
+<title>CUI 2027 — Conversational User Interfaces</title>
+<link href="https://conferences.clicvia.com/conference/cui-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>26–28 Jul 2027 · Swansea, United Kingdom · Deadline: 25 Feb 2027, 4 Mar 2027 · Official: https://cui.acm.org/2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icsr-2027/</id>
+<title>ICSR 2027</title>
+<link href="https://conferences.clicvia.com/conference/icsr-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>25–28 Jul 2027 · Potsdam, Germany · Deadline: 15 Feb 2027 · Official: https://icsr2027.org</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/nime-2027/</id>
+<title>NIME 2027</title>
+<link href="https://conferences.clicvia.com/conference/nime-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Paris, France · Deadline: 24 Jan 2027, 31 Jan 2027 · Official: https://www.nime2027.org/call/key-dates</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/cikm-2027/</id>
 <title>CIKM 2027 — ACM International Conference on Information and Knowledge Management</title>
@@ -152,7 +215,7 @@
 <title>ISMAR 2027 — International Symposium on Mixed and Augmented Reality</title>
 <link href="https://conferences.clicvia.com/conference/ismar-2027/"/>
 <updated>2026-12-02T06:00:00Z</updated>
-<summary>11–15 Oct 2027 · Kobe, Japan · Deadline: see official website · Official: https://www.ieeeismar.net/2027/</summary>
+<summary>11–15 Oct 2027 · Kobe, Japan · Deadline: 8 Mar 2027, 15 Mar 2027 · Official: https://www.ieeeismar.net/2027/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ijcai-aiarts-2027/</id>
@@ -363,68 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mdm-2027/"/>
 <updated>2026-11-05T06:00:00Z</updated>
 <summary>28 Jun – 1 Jul 2027 · Hamilton, New Zealand · Deadline: 25 Jan 2027 · Official: https://mdm2027.github.io/index.html</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icml-2027/</id>
-<title>ICML 2027 — International Conference on Machine Learning</title>
-<link href="https://conferences.clicvia.com/conference/icml-2027/"/>
-<updated>2026-11-03T06:00:00Z</updated>
-<summary>2–4 Aug 2027 · Riocentro, Brazil · Deadline: 14 Jan 2027, 22 Jan 2027 · Official: https://icml.cc/Conferences/2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sec-2027/</id>
-<title>SEC 2027 — IFIP International Information Security Conference</title>
-<link href="https://conferences.clicvia.com/conference/sec-2027/"/>
-<updated>2026-11-03T06:00:00Z</updated>
-<summary>14–16 Jun 2027 · Linköping University, Sweden · Deadline: 15 Dec 2026 · Official: https://ifipsec.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cscw-2027/</id>
-<title>CSCW 2027 — ACM Conference on Computer Supported Cooperative Work and Social Computing</title>
-<link href="https://conferences.clicvia.com/conference/cscw-2027/"/>
-<updated>2026-10-31T06:00:00Z</updated>
-<summary>16–20 Oct 2027 · Philadelphia, United States · Deadline: see official website · Official: https://cscw.acm.org/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ijcb-2027/</id>
-<title>IJCB 2027 — International Joint Conference on Biometrics</title>
-<link href="https://conferences.clicvia.com/conference/ijcb-2027/"/>
-<updated>2026-10-28T06:00:00Z</updated>
-<summary>13–17 Sep 2027 · Foz do Iguaçu, Brazil · Deadline: 9 Apr 2027 · Official: https://ijcb2027.ieee-biometrics.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/clef-2027/</id>
-<title>CLEF 2027 — Conference and Labs of the Evaluation Forum</title>
-<link href="https://conferences.clicvia.com/conference/clef-2027/"/>
-<updated>2026-10-23T06:00:00Z</updated>
-<summary>7–10 Sep 2027 · Bucharest, Romania · Deadline: 18 May 2027 · Official: https://clef2027.clef-initiative.eu/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sais-2027/</id>
-<title>SAIS 2027 — USENIX Conference on Secure Agentic-AI Systems</title>
-<link href="https://conferences.clicvia.com/conference/sais-2027/"/>
-<updated>2026-10-23T06:00:00Z</updated>
-<summary>7–8 Jun 2027 · Santa Clara, United States · Deadline: 4 Feb 2027 · Official: https://www.usenix.org/conference/sais27</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/chiir-2027/</id>
-<title>CHIIR 2027 — ACM SIGIR Conference on Human Information Interaction and Retrieval</title>
-<link href="https://conferences.clicvia.com/conference/chiir-2027/"/>
-<updated>2026-10-23T06:00:00Z</updated>
-<summary>7–11 Mar 2027 · Berlin, Germany · Deadline: 8 Oct 2026, 15 Oct 2026 · Official: https://chiir2027.github.io/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/imc-2027/</id>
-<title>IMC 2027 — ACM Internet Measurement Conference</title>
-<link href="https://conferences.clicvia.com/conference/imc-2027/"/>
-<updated>2026-10-20T06:00:00Z</updated>
-<summary>25–29 Oct 2027 · Atlanta, United States · Deadline: 10 Nov 2026, 17 Nov 2026, 31 Mar 2027 · Official: https://conferences.sigcomm.org/imc/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icccn-2027/</id>
-<title>ICCCN 2027 — IEEE International Conference on Computer Communications and Networks</title>
-<link href="https://conferences.clicvia.com/conference/icccn-2027/"/>
-<updated>2026-10-17T06:00:00Z</updated>
-<summary>12–15 Jul 2027 · Rome, Italy · Deadline: 12 Feb 2027, 19 Feb 2027 · Official: https://www.icccn.org/ICCCN27/</summary>
 </entry>
 </feed>

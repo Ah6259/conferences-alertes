@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-vision.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-vision.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-26T06:00:00Z</updated>
+<updated>2026-12-27T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/bmvc-2027/</id>
+<title>BMVC 2027 — British Machine Vision Conference</title>
+<link href="https://conferences.clicvia.com/conference/bmvc-2027/"/>
+<updated>2026-12-27T06:00:00Z</updated>
+<summary>13–16 Sep 2027 · Bath, United Kingdom · Deadline: see official website · Official: https://bmvc2027.bmva.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/icpr-2027/</id>
 <title>ICPR 2027 — International Conference on Pattern Recognition</title>
