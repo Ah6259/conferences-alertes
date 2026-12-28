@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-27T06:00:00Z</updated>
+<updated>2026-12-28T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/appt-2027/</id>
+<title>APPT 2027 — International Symposium on Advanced Parallel Programming Technologies</title>
+<link href="https://conferences.clicvia.com/conference/appt-2027/"/>
+<updated>2026-12-28T06:00:00Z</updated>
+<summary>5–8 Aug 2027 · Jeju, South Korea · Deadline: see official website · Official: https://www.appt-conference.com/2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/alps-iv-modern-perspectives-on-quantum-dynamics-2027/</id>
+<title>ALPS IV: Modern perspectives on quantum dynamics: open systems, black holes and measurements</title>
+<link href="https://conferences.clicvia.com/conference/alps-iv-modern-perspectives-on-quantum-dynamics-2027/"/>
+<updated>2026-12-28T06:00:00Z</updated>
+<summary>23–28 May 2027 · Les Diablerets, Switzerland · Deadline: see official website · Official: https://indico.global/event/16858/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/vis-2027/</id>
 <title>VIS 2027</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/esaform-2027/"/>
 <updated>2026-12-07T06:00:00Z</updated>
 <summary>28–30 Apr 2027 · Budapest, Hungary · Deadline: see official website · Official: https://esaform2027.nje.hu/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cirp-design-2027/</id>
-<title>CIRP Design 2027 — 37th CIRP Design Conference</title>
-<link href="https://conferences.clicvia.com/conference/cirp-design-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>10–12 Mar 2027 · Aix-en-Provence, France · Deadline: see official website · Official: https://cirpdesign2027.fr/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/3dexperience-world-2027/</id>
-<title>3DEXPERIENCE World 2027 — 3DEXPERIENCE World 2027 (Dassault Systèmes : SOLIDWORKS, CATIA, CAO / FAO)</title>
-<link href="https://conferences.clicvia.com/conference/3dexperience-world-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>14–17 Feb 2027 · Nashville, United States · Deadline: see official website · Official: https://3dexperienceworld.com/</summary>
 </entry>
 </feed>

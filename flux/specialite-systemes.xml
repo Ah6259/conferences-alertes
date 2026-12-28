@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-systemes.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-systemes.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-27T06:00:00Z</updated>
+<updated>2026-12-28T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/appt-2027/</id>
+<title>APPT 2027 — International Symposium on Advanced Parallel Programming Technologies</title>
+<link href="https://conferences.clicvia.com/conference/appt-2027/"/>
+<updated>2026-12-28T06:00:00Z</updated>
+<summary>5–8 Aug 2027 · Jeju, South Korea · Deadline: see official website · Official: https://www.appt-conference.com/2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/sc-2027/</id>
 <title>SC 2027 — International Conference for High Performance Computing, Networking, Storage, and Analysis</title>

@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-27T06:00:00Z</updated>
+<updated>2026-12-28T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/appt-2027/</id>
+<title>APPT 2027 — International Symposium on Advanced Parallel Programming Technologies</title>
+<link href="https://conferences.clicvia.com/conference/appt-2027/"/>
+<updated>2026-12-28T06:00:00Z</updated>
+<summary>5–8 Aug 2027 · Jeju, South Korea · Deadline: see official website · Official: https://www.appt-conference.com/2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/vis-2027/</id>
 <title>VIS 2027</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/egsr-2027/"/>
 <updated>2026-11-05T06:00:00Z</updated>
 <summary>5–7 Jul 2027 · Università della Svizzera italiana, Switzerland · Deadline: see official website · Official: https://www.egsr2027.usi.ch/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/mdm-2027/</id>
-<title>MDM 2027 — IEEE International Conference on Mobile Data Management</title>
-<link href="https://conferences.clicvia.com/conference/mdm-2027/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>28 Jun – 1 Jul 2027 · Hamilton, New Zealand · Deadline: 25 Jan 2027 · Official: https://mdm2027.github.io/index.html</summary>
 </entry>
 </feed>

@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-27 05:21",
- "derniere_lecture_reussie": "2026-12-27 05:21",
+ "mis_a_jour": "2026-12-28 05:21",
+ "derniere_lecture_reussie": "2026-12-28 05:21",
  "dernier_passage": {
-  "date": "2026-12-27 05:21",
+  "date": "2026-12-28 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 250,
-   "brutes": 2410,
-   "derniere_reussite": "2026-12-27 05:21",
+   "nombre": 251,
+   "brutes": 2411,
+   "derniere_reussite": "2026-12-28 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-27 05:21",
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2026-12-27 05:21",
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-27 05:21",
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,15 +50,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-27 05:21",
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 158,
-   "brutes": 180,
-   "derniere_reussite": "2026-12-27 05:21",
+   "nombre": 159,
+   "brutes": 181,
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-27 05:21",
+   "derniere_reussite": "2026-12-28 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 472,
+ "nombre": 474,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -8619,6 +8619,41 @@
    "ajoute_le": "2026-11-26"
   },
   {
+   "id": "alps-iv-modern-perspectives-on-quantum-dynamics-2027",
+   "acronyme": "",
+   "titre": "ALPS IV: Modern perspectives on quantum dynamics: open systems, black holes and measurements",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-23",
+   "fin": "2027-05-28",
+   "ville": "Les Diablerets",
+   "pays": "CH",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "quantique",
+    "matiere-condensee",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.global/event/16858/",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3248231",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-28"
+  },
+  {
    "id": "eswc-2027",
    "acronyme": "ESWC",
    "titre": "European Semantic Web Conference",
@@ -12192,13 +12227,13 @@
    "specialites": [
     "theorie"
    ],
-   "date_limite": "2027-01-10",
+   "date_limite": "2027-01-15",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
    "dates_limites": [
     {
-     "date": "2027-01-10",
+     "date": "2027-01-15",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
@@ -15073,6 +15108,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "appt-2027",
+   "acronyme": "APPT",
+   "titre": "International Symposium on Advanced Parallel Programming Technologies",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-05",
+   "fin": "2027-08-08",
+   "ville": "Jeju",
+   "pays": "KR",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://www.appt-conference.com/2027",
+   "rang": "CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-28"
   },
   {
    "id": "ijcai-2027",
