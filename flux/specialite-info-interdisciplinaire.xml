@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-28T06:00:00Z</updated>
+<updated>2026-12-29T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/emsoft-2027/</id>
+<title>EMSOFT 2027 — International Conference on Embedded Software</title>
+<link href="https://conferences.clicvia.com/conference/emsoft-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Long Beach, United States · Deadline: 22 Mar 2027, 29 Mar 2027 · Official: https://esweek.org/emsoft/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/chase-2027/</id>
 <title>CHASE 2027 — IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies</title>

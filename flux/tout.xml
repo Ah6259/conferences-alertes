@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-28T06:00:00Z</updated>
+<updated>2026-12-29T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/codes-isss-2027/</id>
+<title>CODES+ISSS 2027 — International Conference on Hardware/Software Co-design and System Synthesis</title>
+<link href="https://conferences.clicvia.com/conference/codes-isss-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Long Beach, United States · Deadline: 22 Mar 2027, 29 Mar 2027 · Official: https://esweek.org/codes_isss_cfp/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/emsoft-2027/</id>
+<title>EMSOFT 2027 — International Conference on Embedded Software</title>
+<link href="https://conferences.clicvia.com/conference/emsoft-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Long Beach, United States · Deadline: 22 Mar 2027, 29 Mar 2027 · Official: https://esweek.org/emsoft/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cluster-2027/</id>
+<title>CLUSTER 2027 — IEEE International Conference on Cluster Computing</title>
+<link href="https://conferences.clicvia.com/conference/cluster-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>21–24 Sep 2027 · Rennes, France · Deadline: see official website · Official: https://clustercomp.org/2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/appt-2027/</id>
 <title>APPT 2027 — International Symposium on Advanced Parallel Programming Technologies</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/acm-creativity-cognition-c-c-2027/"/>
 <updated>2026-12-07T06:00:00Z</updated>
 <summary>13–16 Jun 2027 · Online · Deadline: 19 Feb 2027, 25 Feb 2027 · Official: https://www.cc.acm.org/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cirp-cms-2027/</id>
-<title>CIRP CMS 2027 — 60th CIRP Conference on Manufacturing Systems</title>
-<link href="https://conferences.clicvia.com/conference/cirp-cms-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>12–14 May 2027 · Vienna, Austria · Deadline: see official website · Official: https://cms2027.com/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/himal-2027/</id>
-<title>HIMAL 2027 — Himal2027: International Conference on Particle Physics and Cosmology</title>
-<link href="https://conferences.clicvia.com/conference/himal-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>9–15 May 2027 · Kathmandu, Nepal · Deadline: see official website · Official: https://indico.cern.ch/event/1752966/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/esaform-2027/</id>
-<title>ESAFORM 2027 — 30th ESAFORM Conference on Material Forming</title>
-<link href="https://conferences.clicvia.com/conference/esaform-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>28–30 Apr 2027 · Budapest, Hungary · Deadline: see official website · Official: https://esaform2027.nje.hu/</summary>
 </entry>
 </feed>

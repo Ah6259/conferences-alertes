@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-28 05:21",
- "derniere_lecture_reussie": "2026-12-28 05:21",
+ "mis_a_jour": "2026-12-29 05:21",
+ "derniere_lecture_reussie": "2026-12-29 05:21",
  "dernier_passage": {
-  "date": "2026-12-28 05:21",
+  "date": "2026-12-29 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 251,
-   "brutes": 2411,
-   "derniere_reussite": "2026-12-28 05:20",
+   "nombre": 254,
+   "brutes": 2414,
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 159,
    "brutes": 181,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-28 05:21",
+   "derniere_reussite": "2026-12-29 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 474,
+ "nombre": 477,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -13066,11 +13066,19 @@
    "specialites": [
     "ihm"
    ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [],
+   "date_limite": "2027-02-24",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-24",
+     "type": "article",
+     "libelle": "Conference papers",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
    "lien": "https://ecscw.eusset.eu/2027/",
    "rang": "CORE B · CCF B",
    "sources": [
@@ -17806,6 +17814,39 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "cluster-2027",
+   "acronyme": "CLUSTER",
+   "titre": "IEEE International Conference on Cluster Computing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-21",
+   "fin": "2027-09-24",
+   "ville": "Rennes",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://clustercomp.org/2027/",
+   "rang": "CORE C · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-29"
+  },
+  {
    "id": "kr-2027",
    "acronyme": "KR",
    "titre": "International Conference on Principles of Knowledge Representation and Reasoning",
@@ -18402,6 +18443,102 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "codes-isss-2027",
+   "acronyme": "CODES+ISSS",
+   "titre": "International Conference on Hardware/Software Co-design and System Synthesis",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-10",
+   "fin": "2027-10-15",
+   "ville": "Long Beach",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "2027-03-22",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-22",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-03-29",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://esweek.org/codes_isss_cfp/",
+   "rang": "CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-29"
+  },
+  {
+   "id": "emsoft-2027",
+   "acronyme": "EMSOFT",
+   "titre": "International Conference on Embedded Software",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-10",
+   "fin": "2027-10-15",
+   "ville": "Long Beach",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "info-interdisciplinaire"
+   ],
+   "date_limite": "2027-03-22",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-22",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-03-29",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://esweek.org/emsoft/",
+   "rang": "CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-29"
   },
   {
    "id": "pg-2027",

@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-28T06:00:00Z</updated>
+<updated>2026-12-29T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/codes-isss-2027/</id>
+<title>CODES+ISSS 2027 — International Conference on Hardware/Software Co-design and System Synthesis</title>
+<link href="https://conferences.clicvia.com/conference/codes-isss-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Long Beach, United States · Deadline: 22 Mar 2027, 29 Mar 2027 · Official: https://esweek.org/codes_isss_cfp/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/emsoft-2027/</id>
+<title>EMSOFT 2027 — International Conference on Embedded Software</title>
+<link href="https://conferences.clicvia.com/conference/emsoft-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Long Beach, United States · Deadline: 22 Mar 2027, 29 Mar 2027 · Official: https://esweek.org/emsoft/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cluster-2027/</id>
+<title>CLUSTER 2027 — IEEE International Conference on Cluster Computing</title>
+<link href="https://conferences.clicvia.com/conference/cluster-2027/"/>
+<updated>2026-12-29T06:00:00Z</updated>
+<summary>21–24 Sep 2027 · Rennes, France · Deadline: see official website · Official: https://clustercomp.org/2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/appt-2027/</id>
 <title>APPT 2027 — International Symposium on Advanced Parallel Programming Technologies</title>
@@ -257,7 +278,7 @@
 <title>ECSCW 2027 — European Conference on Computer Supported Cooperative Work</title>
 <link href="https://conferences.clicvia.com/conference/ecscw-2027/"/>
 <updated>2026-11-20T06:00:00Z</updated>
-<summary>5–9 Jul 2027 · Limassol, Cyprus · Deadline: see official website · Official: https://ecscw.eusset.eu/2027/</summary>
+<summary>5–9 Jul 2027 · Limassol, Cyprus · Deadline: 24 Feb 2027 · Official: https://ecscw.eusset.eu/2027/</summary>
 </entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/networking-2027/</id>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/iswc-2027/"/>
 <updated>2026-11-05T06:00:00Z</updated>
 <summary>24–28 Oct 2027 · Montevideo, Uruguay · Deadline: see official website · Official: https://iswc2027.semanticweb.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/apweb-waim-2027/</id>
-<title>APWeb-WAIM 2027 — APWeb-WAIM joint international conference on Web and Big Data</title>
-<link href="https://conferences.clicvia.com/conference/apweb-waim-2027/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>29–31 Aug 2027 · Guiyang, China · Deadline: 9 Mar 2027, 14 May 2027 · Official: https://conferences.sigappfr.org/apweb2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/cogsci-2027/</id>
-<title>CogSci 2027 — Annual Meeting of the Cognitive Science Society</title>
-<link href="https://conferences.clicvia.com/conference/cogsci-2027/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>28–31 Jul 2027 · Euskalduna Bilbao Convention Centre, Spain · Deadline: see official website · Official: https://cognitivesciencesociety.org/cogsci-2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/egsr-2027/</id>
-<title>EGSR 2027 — Eurographics Symposium on Rendering</title>
-<link href="https://conferences.clicvia.com/conference/egsr-2027/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>5–7 Jul 2027 · Università della Svizzera italiana, Switzerland · Deadline: see official website · Official: https://www.egsr2027.usi.ch/</summary>
 </entry>
 </feed>
