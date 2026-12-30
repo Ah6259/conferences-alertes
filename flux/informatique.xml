@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-29T06:00:00Z</updated>
+<updated>2026-12-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/euro-par-2027/</id>
+<title>Euro-Par 2027 — European Conference on Parallel and Distributed Computing</title>
+<link href="https://conferences.clicvia.com/conference/euro-par-2027/"/>
+<updated>2026-12-30T06:00:00Z</updated>
+<summary>23–27 Aug 2027 · Groningen, Netherlands · Deadline: see official website · Official: https://2027.euro-par.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/codes-isss-2027/</id>
 <title>CODES+ISSS 2027 — International Conference on Hardware/Software Co-design and System Synthesis</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/fast-2028/"/>
 <updated>2026-11-05T06:00:00Z</updated>
 <summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: 16 Mar 2027, 7 Sep 2027 · Official: https://www.usenix.org/conference/fast28</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/iswc-2027/</id>
-<title>ISWC 2027 — International Semantic Web Conference</title>
-<link href="https://conferences.clicvia.com/conference/iswc-2027/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>24–28 Oct 2027 · Montevideo, Uruguay · Deadline: see official website · Official: https://iswc2027.semanticweb.org/</summary>
 </entry>
 </feed>

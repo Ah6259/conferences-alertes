@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-29 05:21",
- "derniere_lecture_reussie": "2026-12-29 05:21",
+ "mis_a_jour": "2026-12-30 05:21",
+ "derniere_lecture_reussie": "2026-12-30 05:21",
  "dernier_passage": {
-  "date": "2026-12-29 05:21",
+  "date": "2026-12-30 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 254,
-   "brutes": 2414,
-   "derniere_reussite": "2026-12-29 05:21",
+   "nombre": 255,
+   "brutes": 2415,
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-29 05:21",
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2026-12-29 05:21",
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-29 05:21",
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,15 +50,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-29 05:21",
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 159,
-   "brutes": 181,
-   "derniere_reussite": "2026-12-29 05:21",
+   "nombre": 160,
+   "brutes": 182,
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-29 05:21",
+   "derniere_reussite": "2026-12-30 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 477,
+ "nombre": 479,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -9320,6 +9320,40 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "bhcos27-2027",
+   "acronyme": "BHCos27",
+   "titre": "Black Holes & Cosmology 2027 — PBHs in the Venetian Lagoon",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-05-31",
+   "fin": "2027-06-04",
+   "ville": "Venice",
+   "pays": "IT",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.mpp.mpg.de/e/BHCos27",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3248575",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-30"
+  },
+  {
    "id": "dm2027",
    "acronyme": "DM2027",
    "titre": "Dark Matter 2027: From the Smallest to the Largest Scales",
@@ -16162,6 +16196,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "euro-par-2027",
+   "acronyme": "Euro-Par",
+   "titre": "European Conference on Parallel and Distributed Computing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-08-23",
+   "fin": "2027-08-27",
+   "ville": "Groningen",
+   "pays": "NL",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://2027.euro-par.org/",
+   "rang": "CORE B · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-30"
   },
   {
    "id": "fscd-2027",

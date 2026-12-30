@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-29T06:00:00Z</updated>
+<updated>2026-12-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/bhcos27-2027/</id>
+<title>BHCos27 2027 — Black Holes &amp; Cosmology 2027 — PBHs in the Venetian Lagoon</title>
+<link href="https://conferences.clicvia.com/conference/bhcos27-2027/"/>
+<updated>2026-12-30T06:00:00Z</updated>
+<summary>31 May – 4 Jun 2027 · Venice, Italy · Deadline: see official website · Official: https://indico.mpp.mpg.de/e/BHCos27</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/alps-iv-modern-perspectives-on-quantum-dynamics-2027/</id>
 <title>ALPS IV: Modern perspectives on quantum dynamics: open systems, black holes and measurements</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/tools4onium-2027/"/>
 <updated>2026-10-22T06:00:00Z</updated>
 <summary>9–13 Jan 2027 · Aussois, France · Deadline: see official website · Official: https://indico.cern.ch/e/tools4onium2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/synergies-in-non-equilibrium-qft-from-heavy-ions-2027/</id>
-<title>Synergies in non-equilibrium QFT: from heavy ions to the cosmos</title>
-<link href="https://conferences.clicvia.com/conference/synergies-in-non-equilibrium-qft-from-heavy-ions-2027/"/>
-<updated>2026-10-21T06:00:00Z</updated>
-<summary>28 Jun – 16 Jul 2027 · Lausanne, Switzerland · Deadline: see official website · Official: https://indico.cern.ch/event/1728745/</summary>
 </entry>
 </feed>

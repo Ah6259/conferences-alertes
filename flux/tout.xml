@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-29T06:00:00Z</updated>
+<updated>2026-12-30T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/euro-par-2027/</id>
+<title>Euro-Par 2027 — European Conference on Parallel and Distributed Computing</title>
+<link href="https://conferences.clicvia.com/conference/euro-par-2027/"/>
+<updated>2026-12-30T06:00:00Z</updated>
+<summary>23–27 Aug 2027 · Groningen, Netherlands · Deadline: see official website · Official: https://2027.euro-par.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/bhcos27-2027/</id>
+<title>BHCos27 2027 — Black Holes &amp; Cosmology 2027 — PBHs in the Venetian Lagoon</title>
+<link href="https://conferences.clicvia.com/conference/bhcos27-2027/"/>
+<updated>2026-12-30T06:00:00Z</updated>
+<summary>31 May – 4 Jun 2027 · Venice, Italy · Deadline: see official website · Official: https://indico.mpp.mpg.de/e/BHCos27</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/codes-isss-2027/</id>
 <title>CODES+ISSS 2027 — International Conference on Hardware/Software Co-design and System Synthesis</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/namrc-55-2027/"/>
 <updated>2026-12-07T06:00:00Z</updated>
 <summary>21–25 Jun 2027 · Corvallis, United States · Deadline: see official website · Official: https://namrc.sme.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/faim-2027/</id>
-<title>FAIM 2027 — 36th International Conference on Flexible Automation and Intelligent Manufacturing</title>
-<link href="https://conferences.clicvia.com/conference/faim-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>20–24 Jun 2027 · Gdańsk, Poland · Deadline: 1 Feb 2027 · Official: https://faimconference.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/acm-creativity-cognition-c-c-2027/</id>
-<title>ACM Creativity &amp; Cognition (C&amp;C) 2027</title>
-<link href="https://conferences.clicvia.com/conference/acm-creativity-cognition-c-c-2027/"/>
-<updated>2026-12-07T06:00:00Z</updated>
-<summary>13–16 Jun 2027 · Online · Deadline: 19 Feb 2027, 25 Feb 2027 · Official: https://www.cc.acm.org/2027/</summary>
 </entry>
 </feed>
