@@ -96,10 +96,15 @@ let w = await page("index.html", `lang=fr&jour=${JOUR}`);
 let d = w.document;
 let cartes = visibles(d);
 check(`accueil : ${avenir.length} cartes retenues`, cartes.length === avenir.length);
-check("accueil : 15 cartes affichées d'abord", affichees(d).length === 15);
-check("bouton « Afficher plus » avec le nombre restant", !d.getElementById("plus").hidden && texte(d.getElementById("plus")).includes(String(avenir.length - 15)));
+check("accueil : 5 cartes affichées d'abord (liste courte, 30/12/2026)", affichees(d).length === 5);
+check("bouton « Afficher plus » avec le nombre restant", !d.getElementById("plus").hidden && texte(d.getElementById("plus")).includes(String(avenir.length - 5)));
+check("choix « Afficher par page : 5 · 10 · 20 » visible", !d.getElementById("par-choix").hidden && d.querySelectorAll("#par-choix [data-par]").length === 3);
 d.getElementById("plus").dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
-check("« Afficher plus » montre 15 cartes de plus", affichees(d).length === 30);
+check("« Afficher plus » montre 5 cartes de plus", affichees(d).length === 10);
+d.querySelector('#par-choix [data-par="20"]').dispatchEvent(new w.MouseEvent("click", { bubbles: true })); await new Promise(r => setTimeout(r, 30));
+check("choix « 20 » : 20 cartes", affichees(d).length === 20);
+d.querySelector('#par-choix [data-par="5"]').dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+check("choix « 5 » : retour à 5 cartes", affichees(d).length === 5);
 check("tri par défaut : date limite la plus proche d'abord (sans date limite ouverte à la fin)", (() => {
   const l = cartes.map(c => c.dataset.prochaine || "9999"); return l.every((x, k) => !k || l[k - 1] <= x); })());
 check("chaque carte : lien officiel https (nouvel onglet, noopener) = lien des données, et fiche existante",
@@ -879,6 +884,7 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
 // chaque fonction visible du site (repère dans les pages ou le code) doit être expliquée dans a-propos/ (FR, EN, AR) ; nouvelle fonction = une ligne ici + la page
 { const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + lire("assets/page.js");
   const FONCTIONS = [
+    ["liste courte (5 par page, 30/12/2026)", /id="par-choix"/.test(acc2), /Liste courte<\/b>/],
     ["e-mail de confirmation automatique (A.17, 25/11/2026)", /var EMAIL_AUTO = true;/.test(lire("assets/pass-reglages.js")),
       /E-mail de confirmation<\/b>[\s\S]*Confirmation e-mail<\/b>[\s\S]*بريد التأكيد<\/b>[\s\S]*Resend/],
     ["résumé du jour", /id="r-avenir"/.test(acc2), /Résumé du jour[\s\S]*Today's summary[\s\S]*ملخص اليوم/],

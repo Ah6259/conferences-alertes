@@ -465,6 +465,11 @@ html[dir="rtl"] .paie-etapes>li::before{left:auto;right:12px}
 .titre-alerte .ta-l2{display:flex;flex-wrap:wrap;align-items:center;gap:.25em .35em;font-size:.62em;font-weight:700}
 .titre-alerte .ta-mot{display:inline-flex;align-items:center;gap:.3em;white-space:nowrap}
 .titre-alerte .ta-ico{width:1.15em;height:1.15em;flex:none}
+/* Listes courtes (30/12/2026, Ahmed) : choix « Afficher : 5 · 10 · 20 » sous la liste */
+.par-choix{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0;font-size:14px;color:var(--doux)}
+.par-choix[hidden],[data-court]>[hidden]{display:none!important}
+.par-choix button{min-width:44px;min-height:44px;padding:0 12px;border-radius:var(--ds-r-rond,999px);border:1.5px solid var(--bleu);background:var(--carte);color:var(--bleu);font-weight:700;cursor:pointer}
+.par-choix button[aria-pressed="true"]{background:var(--bleu);color:var(--carte)}
 /*PAIEMENT-COMMUN-DEBUT*/
 /* ÉTAPE DE PAIEMENT COMMUNE (règle § 74) : recopiée depuis le module commun du Pass (pass-commun.js, bloc PAIEMENT) par synchroniser.py. NE PAS MODIFIER ICI. */
 .paie-applis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px;max-width:300px}

@@ -19,7 +19,9 @@
   const SON = window.sonRecherche;
   const cherche = (c, mots, tape) => !mots.length || (texteCarte(c), mots.every(x => c._q.includes(x)) || (!!SON && SON.trouve(c._s, tape)));
 
-  const PAR_PAGE = 15;
+  // 30/12/2026 (Ahmed, règle commune des moteurs d'alertes) : 5 cartes au départ, le visiteur choisit 5, 10 ou 20 par page (#par-choix) ;
+  // « Afficher plus » ajoute ce nombre.
+  let PAR_PAGE = 5;
   const RAPPEL = 7;
   const FILTRES = ["f-dom", "f-spec", "f-cont", "f-mode", "f-limite", "f-mois", "f-tri"];
   let pret = false, cartes = [], liste = null, montrees = PAR_PAGE, cible = "";
@@ -154,6 +156,11 @@
       plus.hidden = reste <= 0;
       plus.textContent = T(`Afficher plus (${reste} autre${reste > 1 ? "s" : ""})`, `Show more (${reste} more)`, `عرض المزيد (${iso(reste)})`);
     }
+    const pc = document.getElementById("par-choix");
+    if (pc) {
+      pc.hidden = visibles <= 5;
+      pc.querySelectorAll("button[data-par]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.par === PAR_PAGE)));
+    }
     const compte = document.getElementById("compte");
     if (compte) {
       compte.innerHTML = "";
@@ -265,6 +272,8 @@
       }
       const plus = document.getElementById("plus");
       if (plus) plus.addEventListener("click", () => { montrees += PAR_PAGE; charger().then(appliquer); appliquer(); });
+      document.querySelectorAll("#par-choix button[data-par]").forEach(b => b.addEventListener("click", () => {
+        PAR_PAGE = +b.dataset.par; montrees = PAR_PAGE; charger().then(appliquer); appliquer(); }));
       document.addEventListener("click", e => {
         if (e.target.id !== "effacer") return;
         FILTRES.concat("f-q").forEach(id => { const s = document.getElementById(id); if (s && id !== "f-tri") s.value = ""; });

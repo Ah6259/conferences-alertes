@@ -521,6 +521,7 @@ def liste_html(confs, racine, jour, vide, chemin=None):
 {cartes}
 </div>
 <button type="button" class="plus" id="plus" hidden>Show more</button>
+<p class="par-choix" id="par-choix" hidden><span>{L("Afficher par page :", "Show per page:", "العدد في الصفحة:")}</span><button type="button" data-par="5" aria-pressed="true">5</button><button type="button" data-par="10" aria-pressed="false">10</button><button type="button" data-par="20" aria-pressed="false">20</button></p>
 <p class="carte vide" id="vide"{' hidden' if confs else ''}>{LL(vide)}</p>"""
 
 
@@ -1684,6 +1685,9 @@ def construire(donnees, sortie, jour):
     def li(fr, en, ar):
         return f"<li>{L(fr, en, ar)}</li>"
     fonctions = "".join(li(*t) for t in [
+        ("<b>Liste courte</b> : 5 conférences au départ, choix 5, 10 ou 20 par page et « Afficher plus » pour la suite.",
+         "<b>Short list</b>: 5 conferences at first, choose 5, 10 or 20 per page, and « Show more » for the rest.",
+         "<b>قائمة قصيرة</b>: ⁦5⁩ مؤتمرات في البداية، اختيار ⁦5⁩ أو ⁦10⁩ أو ⁦20⁩ في الصفحة و«عرض المزيد» للبقية."),
         ("<b>Résumé du jour</b> en haut de l'accueil : conférences à venir, dates limites proches et domaines.",
          "<b>Today's summary</b> at the top of the home page: upcoming conferences, near deadlines and fields.",
          "<b>ملخص اليوم</b> في أعلى الصفحة الرئيسية: المؤتمرات القادمة، الآجال القريبة والمجالات."),
