@@ -8,7 +8,7 @@ import vm from "vm";
 
 // ---- Réglages propres à ce site ------------------------------------------------
 const RACINE = "/conferences-alertes/";                 // portée du service worker = dossier du site
-const JS_COMMUN = "assets/page.js";           // fichier JS chargé par toutes les pages, qui enregistre sw.js
+const JS_COMMUN = "assets/moteur-commun.js";           // fichier JS chargé par toutes les pages, qui enregistre sw.js
 const EXCLUS = [];            // pages qui ne doivent JAMAIS être mises en cache
 const IGNORER = ["node_modules", ".git", "tools", "captures", "preuves"];
 // --------------------------------------------------------------------------------
@@ -21,7 +21,7 @@ const check = (desc, cond) => { console.log((cond ? "OK   " : "FAIL ") + desc); 
 // ---- 1. Fichiers ------------------------------------------------------------------
 check("sw.js existe à la racine du site", existsSync(join(root, "sw.js")));
 const sw = existsSync(join(root, "sw.js")) ? lire("sw.js") : "";
-const js = existsSync(join(root, JS_COMMUN)) ? lire(JS_COMMUN) : "";
+const js = ["assets/page.js", JS_COMMUN].filter(f => existsSync(join(root, f))).map(lire).join("\n");   // BASE_SITE dans page.js, enregistrement dans le fichier commun
 // depuis le 11/10/2026 le site est à la racine de conferences.clicvia.com : le dossier (BASE_SITE) dépend de l'adresse
 const reg = js.match(/navigator\.serviceWorker\.register\(\s*BASE_SITE\s*\+\s*["']sw\.js["']\s*,\s*\{\s*scope\s*:\s*BASE_SITE\s*\}\s*\)/);
 const defBase = js.match(/var BASE_SITE = (.+?);\n/);

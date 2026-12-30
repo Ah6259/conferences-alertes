@@ -140,47 +140,18 @@
   });
 })();
 
-/* Installation sur le téléphone : service worker PRUDENT (sw.js : réseau d'abord pour les pages et les données).
-   Seulement en https (jamais en file: pendant les tests locaux). */
-if ("serviceWorker" in navigator && location.protocol === "https:") {
-  window.addEventListener("load", () => {
-    try { navigator.serviceWorker.register(BASE_SITE + "sw.js", { scope: BASE_SITE }).catch(() => {}); } catch (e) { /* rien : le site marche sans */ }
-  });
-}
-
-/* Clics vers les Alertes Pro (28/11/2026, règle commune § 71) : tout lien data-clic="<nom>" (encadrés des pages spécialité, domaine,
-   continent, pays, mois ; bouton doré de l'en-tête ; pied de page ; accueil ; fiches…) est compté dans GoatCounter comme un ÉVÉNEMENT
-   « /conferences-alertes/clic/<nom> » (préfixe du site dans le compteur commun). Rien si GoatCounter est absent ou bloqué ; le lien s'ouvre toujours. */
-(function () {
-  document.addEventListener("click", function (e) {
-    var a = e.target && e.target.closest && e.target.closest("a[data-clic]");
-    if (!a) return;
-    var nom = (a.getAttribute("data-clic") || "").replace(/[^a-z-]/g, "");
-    if (!nom) return;
-    var titres = { "abonnement-specialite": "Clic vers les Alertes Pro (page d'une spécialité)", "abonnement-domaine": "Clic vers les Alertes Pro (page d'un domaine)",
-      "abonnement-pays": "Clic vers les Alertes Pro (page d'un pays)", "abonnement-continent": "Clic vers les Alertes Pro (page d'un continent)",
-      "abonnement-mois": "Clic vers les Alertes Pro (page d'un mois)", "abonnement-accueil": "Clic vers les Alertes Pro (accueil)",
-      "abonnement-entete": "Clic vers les Alertes Pro (bouton de l'en-tête)", "abonnement-pied": "Clic vers les Alertes Pro (pied de page)",
-      "abonnement-fiche": "Clic vers les Alertes Pro (fiche d'une conférence)", "abonnement-flux": "Clic vers les Alertes Pro (page des flux RSS)",
-      "abonnement-apropos": "Clic vers les Alertes Pro (Comment fonctionne le site ?)" };
-    try { if (window.goatcounter && typeof window.goatcounter.count === "function")
-      window.goatcounter.count({ path: "/conferences-alertes/clic/" + nom, title: titres[nom] || "Clic " + nom, event: true }); } catch (x) {}
-  });
-})();
-
-/* Clics vers nos autres sites (18/12/2026, règle commune § 90 : navigation, jamais une visite) : tout lien data-lien="<départ>-<arrivée>"
-   (lien vers Islamic Finance Research Data des pages comptabilité / finance / finance islamique) est compté comme ÉVÉNEMENT
-   « /conferences-alertes/lien-site/<nom> » (lu par le robot commun liens-entre-sites). Rien si GoatCounter est absent ; le lien s'ouvre toujours. */
-(function () {
-  document.addEventListener("click", function (e) {
-    var a = e.target && e.target.closest && e.target.closest("a[data-lien]");
-    if (!a) return;
-    var nom = (a.getAttribute("data-lien") || "").replace(/[^a-z-]/g, "");
-    if (!nom) return;
-    try { if (window.goatcounter && typeof window.goatcounter.count === "function")
-      window.goatcounter.count({ path: "/conferences-alertes/lien-site/" + nom, title: "Lien vers un autre site Clicvia (" + nom + ")", event: true }); } catch (x) {}
-  });
-})();
+/* Réglages du fichier commun assets/moteur-commun.js (module « moteur d'alertes », 30/12/2026) : installation sur le téléphone,
+   clics vers les Alertes Pro (§ 71 : événements « /conferences-alertes/clic/<nom> »), liens vers nos autres sites (§ 90 :
+   « /conferences-alertes/lien-site/<nom> »), listes courtes (§ 108). Ici seulement le préfixe GoatCounter et le titre de chaque clic. */
+window.MOTEUR_ALERTES = {
+  prefixe: "/conferences-alertes",
+  titres: { "abonnement-specialite": "Clic vers les Alertes Pro (page d'une spécialité)", "abonnement-domaine": "Clic vers les Alertes Pro (page d'un domaine)",
+    "abonnement-pays": "Clic vers les Alertes Pro (page d'un pays)", "abonnement-continent": "Clic vers les Alertes Pro (page d'un continent)",
+    "abonnement-mois": "Clic vers les Alertes Pro (page d'un mois)", "abonnement-accueil": "Clic vers les Alertes Pro (accueil)",
+    "abonnement-entete": "Clic vers les Alertes Pro (bouton de l'en-tête)", "abonnement-pied": "Clic vers les Alertes Pro (pied de page)",
+    "abonnement-fiche": "Clic vers les Alertes Pro (fiche d'une conférence)", "abonnement-flux": "Clic vers les Alertes Pro (page des flux RSS)",
+    "abonnement-apropos": "Clic vers les Alertes Pro (Comment fonctionne le site ?)" }
+};
 
 /* >>> vidéo de présentation : page video/ partagée par le bouton « Partager » (outil vidéos d'Ahmed) */
 /* Adresse du site (11 octobre 2026) : conferences.clicvia.com (racine « / ») ; l'ancienne adresse ah6259.github.io/conferences-alertes/ redirige

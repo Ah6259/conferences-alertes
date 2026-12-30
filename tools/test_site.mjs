@@ -308,7 +308,7 @@ check("abonnement : module commun du Pass (pass-commun.js) puis réglage du site
     .filter(Boolean).map(x => join(x, "outils communs", "pass-commun", "pass-commun.js")).find(x => existsSync(x));
   if (original) check("module commun du Pass : copie identique au module de projets-ahmed (sinon : python3 synchroniser.py)", readFileSync(original).equals(copie));
   else console.log("SAUTÉ copie du module commun : projets-ahmed absent (normal sur GitHub)"); }
-const v = createHash("sha1").update(Buffer.concat(["clicvia-ds/clicvia-ds.css", "style.css", "textes.js", "page.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f =>
+const v = createHash("sha1").update(Buffer.concat(["clicvia-ds/clicvia-ds.css", "style.css", "textes.js", "page.js", "moteur-commun.js", "son.js", "app.js", "avis.js", "pass-commun.js", "pass-reglages.js"].map(f =>
   Buffer.from(readFileSync(join(root, "assets", f), "latin1").replace(/\r\n/g, "\n"), "latin1")))).digest("hex").slice(0, 8);
 let ok = { en: true, seo: true, v: true, h1: true, fichiers: true, copy: true, trad: true, src: true, meta: true, gc: true, ios: true, ext: true };
 for (const u of urls) {
@@ -439,7 +439,7 @@ check("page domaine : pas de filtre domaine, spécialités du domaine seulement,
     else if (n.name === "index.html") for (const m of lire(f).matchAll(/<a\b[^>]*href="(?:\.\.\/)*abonnement\/[^"]*"[^>]*>/g)) {
       const c = (m[0].match(/data-clic="([^"]*)"/) || [])[1]; if (!c || !NOMS.test(c)) sansClic.push(f + " : " + m[0].slice(0, 90)); } } };
   fouillerAbo(".");
-  const pj = lire("assets/page.js"), liensJs = [...pj.matchAll(/<a\b[^>]*href="\$\{racine\}abonnement\/"[^>]*>/g)].map(m => m[0]);
+  const pj = (lire("assets/page.js") + lire("assets/moteur-commun.js")), liensJs = [...pj.matchAll(/<a\b[^>]*href="\$\{racine\}abonnement\/"[^>]*>/g)].map(m => m[0]);
   if (sansClic.length) console.log("   " + sansClic.slice(0, 6).join("\n   "));
   check("chaque lien vers abonnement/ a son data-clic (pages construites, bouton doré de l'en-tête « abonnement-entete », pied de page « abonnement-pied »)",
     sansClic.length === 0 && liensJs.length === 2 && liensJs.some(x => /class="entete-pro"[^>]*data-clic="abonnement-entete"/.test(x)) && liensJs.some(x => /data-clic="abonnement-pied"/.test(x)));
@@ -551,7 +551,7 @@ const IA = ["GPTBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "CCBot", "Googl
 check(`robots.txt : les ${IA.length} robots d'IA et aspirateurs sont interdits`, IA.every(interdit));
 check("robots.txt : Googlebot, Bingbot et les autres restent autorisés ; sitemap indiqué", ["Googlebot", "Bingbot", "*"].every(u => !interdit(u)) &&
   /Sitemap: https:\/\/conferences\.clicvia\.com\/sitemap\.xml/.test(robots));
-const pj = lire("assets/page.js");
+const pj = (lire("assets/page.js") + lire("assets/moteur-commun.js"));
 check("anti-copie : clic droit/glisser sur images bloqués, source ajoutée au texte copié, anti-iframe",
   /contextmenu/.test(pj) && /dragstart/.test(pj) && /clipboardData\.setData/.test(pj) && /window\.top !== window\.self/.test(pj));
 check("anti-copie : cartes non sélectionnables, mais liens, dates et champs le restent",
@@ -686,7 +686,7 @@ if (!fa.getAttribute("data-robot")) {      // robot Telegram pas encore créé :
   // inscription dans chaque langue de la page : la langue envoyée = celle choisie par le visiteur
   const inscrire = async (lang, valeurs) => { const dd = new JSDOM(abo, { runScripts: "outside-only", url: URL_SITE + "abonnement/?lang=" + lang, pretendToBeVisual: true }), ww = dd.window, em = [], fs2 = [];
     ww.fetch = (u, o) => { if (/api-email\.clicvia\.com/.test(u)) em.push(JSON.parse(o.body)); else fs2.push(u); return Promise.resolve({ ok: true, status: 200 }); };
-    ww.eval(lire("assets/page.js")); ww.eval(PASS_JS); ww.document.dispatchEvent(new ww.Event("DOMContentLoaded"));
+    ww.eval((lire("assets/page.js") + lire("assets/moteur-commun.js"))); ww.eval(PASS_JS); ww.document.dispatchEvent(new ww.Event("DOMContentLoaded"));
     const f2 = ww.document.getElementById("abo-form");
     for (const [k, v] of Object.entries(valeurs)) f2.querySelector(`[name="${k}"]`).value = v;
     [...f2.querySelectorAll('input[name="specialites"]')].slice(0, 2).forEach(c => { c.checked = true; }); ww.document.getElementById("abo-conditions").checked = true;
@@ -713,7 +713,7 @@ if (!fa.getAttribute("data-robot")) {      // robot Telegram pas encore créé :
   }
   const revenir = (lang, valeur) => { const dd = new JSDOM(abo, { runScripts: "outside-only", url: URL_SITE + "abonnement/?lang=" + lang, pretendToBeVisual: true });
     if (valeur) dd.window.localStorage.setItem("pass-commande", valeur); dd.window.fetch = () => Promise.resolve({ ok: true });
-    dd.window.eval(lire("assets/page.js")); dd.window.eval(PASS_JS); dd.window.document.dispatchEvent(new dd.window.Event("DOMContentLoaded")); return dd.window; };
+    dd.window.eval((lire("assets/page.js") + lire("assets/moteur-commun.js"))); dd.window.eval(PASS_JS); dd.window.document.dispatchEvent(new dd.window.Event("DOMContentLoaded")); return dd.window; };
   const visible = (el, lang) => texte(el).length && [...el.querySelectorAll(`[data-l="${lang}"]`)].map(texte).join(" ");
   for (const [lang, titre, ouvrir, nouv] of [["fr", "Votre commande en attente :", "Ouvrir Telegram", "Nouvelle commande"], ["en", "Your pending order:", "Open Telegram", "New order"], ["ar", "طلبك في الانتظار:", "افتح تيليغرام", "طلب جديد"]]) {
     const w2 = revenir(lang, memo), d2 = w2.document, at = d2.getElementById("abo-attente"), vu = visible(at, lang);
@@ -807,7 +807,7 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
     }
   }
   // « Partager ce rapport » (demande d'Ahmed du 18/10/2026) : UN SEUL bouton en haut + un en bas, texte qui nomme le site, signature, aperçu
-  const css = lire("assets/style.css"), pjs = lire("assets/page.js");
+  const css = lire("assets/style.css"), pjs = (lire("assets/page.js") + lire("assets/moteur-commun.js"));
   check("rapports : code du bouton « Partager ce rapport » dans page.js (menu du téléphone, sinon lien copié, compté) et style ≥ 44 px, sans la classe .partager de l'en-tête",
     /button\[data-partage-rapport\]/.test(pjs) && /navigator\.share\(\{ title: titre, text: texte, url: url \}\)/.test(pjs) && /clipboard\.writeText/.test(pjs) &&
     /window\.prompt/.test(pjs) && /path: "partage" \+ location\.pathname/.test(pjs) &&
@@ -867,7 +867,7 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
   }
   for (const k of avecPage) await testerPartage(`rapports/${k}/index.html`, URL_SITE + `rapports/${k}/`);
   await testerPartage("rapports/index.html", URL_SITE + "rapports/");
-  check("rapports : lien depuis l'accueil et depuis le pied de page commun", lire("index.html").includes('href="rapports/"') && lire("assets/page.js").includes("${racine}rapports/"));
+  check("rapports : lien depuis l'accueil et depuis le pied de page commun", lire("index.html").includes('href="rapports/"') && (lire("assets/page.js") + lire("assets/moteur-commun.js")).includes("${racine}rapports/"));
   const wl = await page("rapports/index.html", "lang=fr");
   check("rapports/ : un lien par mois avec rapport", avecPage.every(k => wl.document.querySelector(`#rp-liste a[href="${k}/"]`)) && wl.document.querySelectorAll("#rp-liste li").length === avecPage.length);
 }
@@ -882,7 +882,7 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
 
 // 25/10/2026 (RÈGLE d'Ahmed : « la page Comment fonctionne le site doit être mise à jour chaque fois qu'on modifie le site », règle commune § 44) :
 // chaque fonction visible du site (repère dans les pages ou le code) doit être expliquée dans a-propos/ (FR, EN, AR) ; nouvelle fonction = une ligne ici + la page
-{ const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + lire("assets/page.js");
+{ const apx = lire("a-propos/index.html"), acc2 = lire("index.html"), js = lire("assets/app.js") + (lire("assets/page.js") + lire("assets/moteur-commun.js"));
   const FONCTIONS = [
     ["liste courte (5 par page, 30/12/2026)", /id="par-choix"/.test(acc2), /Liste courte<\/b>/],
     ["e-mail de confirmation automatique (A.17, 25/11/2026)", /var EMAIL_AUTO = true;/.test(lire("assets/pass-reglages.js")),
@@ -937,11 +937,11 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
       avec.length >= 2 && avec.every(p => bon(bloc(p))));
     check(`lien Islamic Finance Research Data ABSENT des pages sans rapport (${sans.length} : informatique, physique, fiscalité, fintech…)`,
       sans.length >= 2 && sans.every(p => !/data\.clicvia\.com/.test(lire(p + "/index.html"))));
-    check("clic vers Islamic Finance Research Data compté (événement /conferences-alertes/lien-site/<nom>, § 90)", /a\[data-lien\]/.test(js) && /\/conferences-alertes\/lien-site\//.test(js));
+    check("clic vers Islamic Finance Research Data compté (événement /conferences-alertes/lien-site/<nom>, § 90)", /a\[data-lien\]/.test(js) && /PREFIXE \+ "\/lien-site\/"/.test(js) && /prefixe: "\/conferences-alertes"/.test(js));
   }
   check("page « Comment fonctionne le site ? » : titre h1 (FR, EN, AR), lien dans le pied de page (page.js) et sur l'accueil, dans le plan du site",
     /<h1><span data-l="fr">Comment fonctionne le site \?<\/span><span data-l="en">How does the site work\?<\/span><span data-l="ar">كيف يعمل الموقع؟<\/span><\/h1>/.test(apx)
-    && /a-propos\/">\$\{T\("Comment fonctionne le site \?"/.test(lire("assets/page.js")) && /<a href="a-propos\/"><span data-l="fr">Comment fonctionne le site \?/.test(acc2)
+    && /a-propos\/">\$\{T\("Comment fonctionne le site \?"/.test((lire("assets/page.js") + lire("assets/moteur-commun.js"))) && /<a href="a-propos\/"><span data-l="fr">Comment fonctionne le site \?/.test(acc2)
     && lire("sitemap.xml").includes("https://conferences.clicvia.com/a-propos/")
     && !/alertes personnalisées sur Telegram[^<]*sont payantes/.test(apx) === /Gratuit pour le moment/.test(lire("abonnement/index.html"))); }
 

@@ -19,6 +19,7 @@ from pathlib import Path
 MOIS = ("janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre|"
         "جانفي|فيفري|مارس|أفريل|ماي|جوان|جويلية|أوت|سبتمبر|أكتوبر|نوفمبر|ديسمبر|يناير|فبراير|أبريل|مايو|يونيو|يوليو|أغسطس")
 _DATES = [
+    re.compile(r"<script\b[^>]*\bsrc=\"[^\"]*\"[^>]*></script>"),   # balise d'un fichier de script (technique, pas le contenu ; 30/12/2026)
     re.compile(r"\?v=[\w.-]+"),
     re.compile(r"\d{4}-\d{2}-\d{2}(?:T[\d:.]+(?:Z|[+-]\d{2}:?\d{2})?)?"),
     re.compile(r"\d{1,2}/\d{1,2}/\d{4}"),
@@ -27,7 +28,7 @@ _DATES = [
 ]
 
 
-VERSION = 3   # 3 = compteurs « N à venir » ignorés (Conférences, 18/12/2026 ; commun aux 3 moteurs d'alertes depuis le 30/12/2026) ; à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
+VERSION = 4   # 4 = balises <script src> ignorées (30/12/2026) ; 3 = compteurs « N à venir » ignorés (Conférences, 18/12/2026 ; commun aux 3 moteurs d'alertes depuis le 30/12/2026) ; à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
 
 
 def empreinte(html, ignorer=()):
