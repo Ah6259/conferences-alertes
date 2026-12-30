@@ -1,0 +1,9 @@
+{
+ "version": "2026-12-30",
+ "fichiers": {
+  "robot/lastmod.py": "42941274ae18ebfd7f8460371f80427e0039578262586cf297c2c08cd37b7582",
+  "robot/apercus.py": "a0c76b751c3ab8a228bdfca6ab9e7a4720450b9d9d0f1931d41a97bededdb211",
+  "tools/page_video.py": "587fa4cffce57888245e9e97e7281ecc855a02f79c30d5d326c67456131a1cfb",
+  "tools/test_moteur_commun.py": "6cc0b2286182087a73fdccb345600ab680e9f9fc3358cdf31e4b02a8d69d42d8"
+ }
+}

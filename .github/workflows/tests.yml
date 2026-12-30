@@ -30,6 +30,8 @@ jobs:
         run: |
           pip install --quiet pyyaml pillow
           python -c "import yaml,glob; [print('OK', f, list((yaml.safe_load(open(f, encoding='utf-8')) or {}).get(True) or [])) for f in sorted(glob.glob('.github/workflows/*.yml'))]"
+      - name: Moteur commun des alertes (copies exactes du module de projets-ahmed, 30-12-2026)
+        run: python tools/test_moteur_commun.py
       - run: npm install --no-save --no-package-lock jsdom
       - name: Test du site (pages, filtres, liens, FR/EN/AR, SEO, sécurité)
         run: node tools/test_site.mjs

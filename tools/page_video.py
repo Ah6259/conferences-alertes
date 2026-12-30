@@ -1,3 +1,4 @@
+# COPIE du module commun « outils communs/moteur-alertes/ » (projets-ahmed) : NE PAS MODIFIER ICI (synchroniser.py).
 """Page(s) vidéo du site (video/…) : fabriquées à partir de la page À propos déjà construite, pour garder EXACTEMENT le
 même en-tête, pied de page, CSP, sécurité et numéros ?v= que le reste du site. Même travail que tools/page_video.mjs
 (version Python pour les robots de construction en Python). Copié par l'outil vidéos d'Ahmed (dossier privé « videos (outil) »).
@@ -38,6 +39,12 @@ def pages_video(root, cfg=None):
         h = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>\s*', "", modele)
         h = re.sub(r'<link rel="canonical"[^>]*>\s*', "", h)
         h = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', "", h)   # la page vidéo n'est pas une traduction de la page modèle
+        # LANGUES.LIENS (10/12/2026) : site à UNE page vidéo (?lang=ar) : ni content-language, ni lien « Cette page en arabe », ni langue fixe
+        # de la page modèle. Site à une page vidéo PAR LANGUE (« adresses », Concours) : la page garde sa langue (30/12/2026, module commun).
+        if not (cfg.get("par_langue") or cfg.get("adresses")):
+            h = re.sub(r'<meta http-equiv="content-language"[^>]*>\s*', "", h)
+            h = re.sub(r'<p class="autre-langue wrap">.*?</p>\s*', "", h, count=1, flags=re.S)
+            h = re.sub(r' data-langue-fixe="[^"]*" data-autre-langue="[^"]*"', "", h, count=1)   # une seule adresse (?lang=ar), pas de langue fixe (08/11/2026)
         h = re.sub(r'<meta (property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\s*', "", h)
         h = re.sub(r"<title>[\s\S]*?</title>", lambda m: f"<title>{_esc(titre)} | {_esc(nom)}</title>", h, count=1)
         h = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + _esc(desc) + m.group(2), h, count=1)
@@ -71,12 +78,19 @@ def pages_video(root, cfg=None):
     os.makedirs(os.path.join(root, "assets"), exist_ok=True)
     with open(os.path.join(root, "assets", "video-son.js"), "w", encoding="utf-8", newline="\n") as f: f.write(SON_JS)
     sm = os.path.join(root, "sitemap.xml")
-    if os.path.exists(sm):
+    # « plan »: false (02/12/2026, VIS.3) : site au plan du site RÉDUIT (une page FR = sa page AR) : la page vidéo reste hors du plan
+    if os.path.exists(sm) and cfg.get("plan", True):
         with open(sm, encoding="utf-8") as f: s = f.read()
         ajout = [cfg["site"] + p["chemin"] for p in cfg["pages"] if f"<loc>{cfg['site'] + p['chemin']}</loc>" not in s]
         if ajout:
             s = s.replace("</urlset>", "".join(f"  <url><loc>{u}</loc></url>\n" for u in ajout) + "</urlset>")
             with open(sm, "w", encoding="utf-8", newline="\n") as f: f.write(s)
+    # 02/12/2026 : site à UNE ADRESSE PAR LANGUE (« adresses »: {"ar": "ar/", "en": "en/"}) : une page vidéo par adresse (ar/video/…),
+    # tirée de la page À propos de la même langue (ar/a-propos/…), bouton « Ouvrir le site » vers l'accueil de la langue ; hors du plan du site
+    for l, pre in (cfg.get("adresses") or {}).items():
+        c2 = dict(cfg, defaut=l, modele=pre + cfg.get("modele", "a-propos/index.html"), adresses=None, par_langue=True, plan=False,
+                  pages=[dict(p, chemin=pre + p["chemin"], site=pre + p.get("site", "")) for p in cfg["pages"]])
+        fait += pages_video(root, c2)
     return fait
 
 

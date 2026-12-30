@@ -1,3 +1,4 @@
+# COPIE du module commun « outils communs/moteur-alertes/ » (projets-ahmed) : NE PAS MODIFIER ICI (synchroniser.py).
 # -*- coding: utf-8 -*-
 """Date HONNÊTE de chaque adresse du plan du site (<lastmod>), 25/11/2026 (plan Google B.2).
 
@@ -26,7 +27,7 @@ _DATES = [
 ]
 
 
-VERSION = 3   # 3 = compteurs « N à venir » ignorés (Conférences, 18/12/2026) ; à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
+VERSION = 3   # 3 = compteurs « N à venir » ignorés (Conférences, 18/12/2026 ; commun aux 3 moteurs d'alertes depuis le 30/12/2026) ; à augmenter si la façon de calculer l'empreinte change : la mémoire est alors refaite depuis git, jamais « aujourd'hui »
 
 
 def empreinte(html, ignorer=()):
@@ -59,7 +60,7 @@ def _date_git(racine, fichier, emp, ignorer=()):
 
 
 def dates(racine, chemins, aujourd_hui=None, memoire="donnees/lastmod.json", ignorer=()):
-    """chemins = fichiers HTML relatifs à la racine (ex. « conference/icpads-2026/index.html »).
+    """chemins = fichiers HTML relatifs à la racine (ex. « concours/2390/index.html », « conference/icpads-2026/index.html »).
     Renvoie {chemin: date ISO} et réécrit la mémoire (seulement les chemins donnés : une page retirée est oubliée)."""
     racine = Path(racine)
     jour = aujourd_hui or date.today().isoformat()
