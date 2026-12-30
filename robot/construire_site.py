@@ -1191,6 +1191,10 @@ def texte_telegram(robot):
              "يُرسل إليك رابط تيليغرام عند التفعيل مع رمزك الشخصي: يكفي أن تفتح برنامجنا وترسل <b><bdi dir=\"ltr\">/start</bdi></b> متبوعًا برمزك.")
 
 
+# Petits logos du titre de la page des alertes (Ahmed, 30/12/2026), dessinés ici (aucun fichier, aucun texte caché).
+ICO_TG = ('<svg class="ta-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#229ED9"/>'
+          '<path fill="#fff" d="M5.4 11.6l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1 .5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.3-.1l-6.9 4.3-3-.9c-.6-.2-.6-.6.1-.9z"/></svg>')
+
 def pages_abonnement(confs, adr, v, etat):
     pm, pa, rj = ABO["prix_mois"], ABO["prix_an"], ABO["rappel_jours"]
     gratuit = ABO["gratuit"]
@@ -1251,13 +1255,10 @@ def pages_abonnement(confs, adr, v, etat):
     accepte = L('J\'accepte les <a href="conditions/">conditions de l\'abonnement</a>.', 'I accept the <a href="conditions/">subscription terms</a>.',
                 'أوافق على <a href="conditions/">شروط الاشتراك</a>.')
     hero = f"""{fil("../", L("Alertes Pro", "Pro Alerts", "تنبيهات Pro"))}
-    <h1>{L("Alertes Pro sur Telegram", "Pro Alerts on Telegram", "تنبيهات Pro على تيليغرام")}</h1>
-    <p class="intro">{L("Chaque matin, seulement les nouvelles conférences de VOS spécialités et les rappels de leurs dates limites, directement sur votre téléphone. La consultation du site et les flux RSS restent gratuits.",
-                        "Every morning, only the new conferences in YOUR specialties and reminders of their deadlines, straight to your phone. Browsing the site and the RSS feeds stay free.",
-                        "كل صباح، المؤتمرات الجديدة في تخصصاتك فقط وتذكير بآجال الإرسال، مباشرة على هاتفك. تصفح الموقع وخلاصات ⁨RSS⁩ يبقيان مجانيين.")}</p>"""
+    <h1 class="titre-alerte"><span class="ta-l1">{L("Alertes conférences", "Pro Alerts", "تنبيه المؤتمرات")}</span>
+      <span class="ta-l2">{L("sur", "on", "على")} <span class="ta-mot">{ICO_TG}{L("Telegram", "Telegram", "تيليغرام")}</span></span></h1>"""
     contenu = f"""<section class="offre-pro" id="offre">
   <p class="ruban">{ruban}</p>
-  <h2>{L("Abonnement Alertes Pro", "Pro Alerts subscription", "اشتراك تنبيهات Pro")}</h2>
   <p class="prix" id="abo-prix">{prix_abo()}</p>
   <ul class="avantages masque-si-paiement">
     <li>{L("Un message chaque matin sur <b>Telegram</b> : seulement les nouvelles conférences de vos spécialités", "One message every morning on <b>Telegram</b>: only new conferences in your specialties", "رسالة كل صباح على <b>تيليغرام</b>: المؤتمرات الجديدة في تخصصاتك فقط")}</li>

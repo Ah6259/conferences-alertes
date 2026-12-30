@@ -314,7 +314,7 @@ for (const u of urls) {
       (/^rapports\/\d{4}-\d{2}\//.test(chemin) ? h.includes(`property="og:image" content="${u}apercu-`) : h.includes(`property="og:image" content="${URL_SITE}${chemin === "video/index.html" ? "assets/video/apercu-video.jpg" : "assets/og-image-v1.jpg"}"`)) && h.includes('<meta property="og:image:type" content="image/jpeg">') && /name="viewport"/.test(h))) {
     ok.seo = false; console.log("   SEO incomplet : " + chemin); }
   if (!(h.match(/\?v=([0-9a-f]+)/g) || []).every(x => x === "?v=" + v) || !/\?v=/.test(h)) { ok.v = false; console.log("   ?v= périmé : " + chemin); }
-  if (!/<h1>(<span data-l="fr">[^<]+(?:<br>[^<]+)?<\/span><span data-l="en">[^<]+(?:<br>[^<]+)?<\/span><span data-l="ar">.+?<\/span>)<\/h1>/.test(h) && !(chemin === "video/index.html" && /<h1 data-ven="[^"]+" data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { ok.h1 = false; console.log("   h1 FR+EN+AR : " + chemin); }
+  if (!/<h1>(<span data-l="fr">[^<]+(?:<br>[^<]+)?<\/span><span data-l="en">[^<]+(?:<br>[^<]+)?<\/span><span data-l="ar">.+?<\/span>)<\/h1>/.test(h) && !(/<h1 class="titre-alerte">/.test(h) && /data-l="fr"/.test(h) && /data-l="en"/.test(h) && /data-l="ar"/.test(h)) /* titre 2 lignes avec logos (§ 104) */ && !(chemin === "video/index.html" && /<h1 data-ven="[^"]+" data-vfr="[^"]+" data-var="[^"]+">/.test(h))) { ok.h1 = false; console.log("   h1 FR+EN+AR : " + chemin); }
   if (!/INSPIRE-HEP/.test(h) || !/MIT/.test(h)) ok.src = false;
   // page vidéo : textes traduits par attributs data-vfr / data-ven / data-var (tools/page_video.mjs)
   const nFr = (h.match(/data-l="fr"|data-vfr=/g) || []).length, nEn = (h.match(/data-l="en"|data-ven=/g) || []).length, nAr = (h.match(/data-l="ar"|data-var=/g) || []).length;
