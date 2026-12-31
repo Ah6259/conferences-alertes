@@ -6102,7 +6102,7 @@
 "domaines": [
 "informatique"
 ],
-"fin": "2026-12-30",
+"fin": "2026-12-31",
 "id": "ispa-2026",
 "lien": "https://ieee-ai-for-science.org/2026/ispa/",
 "limites": [],
@@ -7213,7 +7213,7 @@
 "ville": "Kyoto"
 }
 ],
-"derniere_date": "2026-12-30",
+"derniere_date": "2026-12-31",
 "fini": false,
 "premier_jour": "2026-12-02"
 }

@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/specialite-systemes.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-systemes.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-30T06:00:00Z</updated>
+<updated>2026-12-31T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/itc-2027/</id>
+<title>ITC 2027 — International Test Conference</title>
+<link href="https://conferences.clicvia.com/conference/itc-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Grand Hyatt San Antonio Riverwalk, United States · Deadline: 5 Mar 2027, 9 Apr 2027 · Official: https://www.itctestweek.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icpp-2027/</id>
+<title>ICPP 2027 — International Conference on Parallel Processing</title>
+<link href="https://conferences.clicvia.com/conference/icpp-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>13–17 Sep 2027 · Sapporo, Japan · Deadline: see official website · Official: https://icpp2027.github.io/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/jcc-2027/</id>
+<title>JCC 2027 — International Conference on JointCloud Computing</title>
+<link href="https://conferences.clicvia.com/conference/jcc-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>8–11 Jun 2027 · Oxford Brookes University, United Kingdom · Deadline: 25 Jan 2027, 1 Feb 2027 · Official: https://ieee-cisose-congress.org/2027/jcc/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/euro-par-2027/</id>
 <title>Euro-Par 2027 — European Conference on Parallel and Distributed Computing</title>
@@ -243,6 +264,6 @@
 <title>ISPA 2026 — IEEE International Symposium on Parallel and Distributed Processing with Applications</title>
 <link href="https://conferences.clicvia.com/conference/ispa-2026/"/>
 <updated>2026-10-06T06:00:00Z</updated>
-<summary>27–30 Dec 2026 · Kuala Lumpur, Malaysia · Deadline: 30 Sep 2026 · Official: https://ieee-ai-for-science.org/2026/ispa/</summary>
+<summary>27–31 Dec 2026 · Kuala Lumpur, Malaysia · Deadline: 15 Oct 2026 · Official: https://ieee-ai-for-science.org/2026/ispa/</summary>
 </entry>
 </feed>

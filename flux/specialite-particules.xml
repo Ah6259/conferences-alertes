@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-particules.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-particules.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-30T06:00:00Z</updated>
+<updated>2026-12-31T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/the-3rd-ai-hep-in-east-asia-2027/</id>
+<title>The 3rd "AI+HEP in East Asia" workshop</title>
+<link href="https://conferences.clicvia.com/conference/the-3rd-ai-hep-in-east-asia-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>15–19 Mar 2027 · Shanghai, China · Deadline: see official website · Official: https://indico.global/e/ai-hep-2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/bhcos27-2027/</id>
 <title>BHCos27 2027 — Black Holes &amp; Cosmology 2027 — PBHs in the Venetian Lagoon</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/mathematical-and-statistical-physics-in-the-age-2027/"/>
 <updated>2026-10-26T06:00:00Z</updated>
 <summary>6–8 Jan 2027 · Budapest, Hungary · Deadline: see official website · Official: https://indico.global/e/math-stat-phys-ai</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/tools4onium-2027/</id>
-<title>Tools4Onium 2027 — Workshop on Tools for Quarkonia</title>
-<link href="https://conferences.clicvia.com/conference/tools4onium-2027/"/>
-<updated>2026-10-22T06:00:00Z</updated>
-<summary>9–13 Jan 2027 · Aussois, France · Deadline: see official website · Official: https://indico.cern.ch/e/tools4onium2027</summary>
 </entry>
 </feed>

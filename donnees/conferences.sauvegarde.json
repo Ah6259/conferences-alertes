@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-30 05:21",
- "derniere_lecture_reussie": "2026-12-30 05:21",
+ "mis_a_jour": "2026-12-31 05:21",
+ "derniere_lecture_reussie": "2026-12-31 05:21",
  "dernier_passage": {
-  "date": "2026-12-30 05:21",
+  "date": "2026-12-31 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 255,
-   "brutes": 2415,
-   "derniere_reussite": "2026-12-30 05:21",
+   "nombre": 258,
+   "brutes": 2418,
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-30 05:21",
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2026-12-30 05:21",
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-30 05:21",
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,15 +50,15 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-30 05:21",
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   },
   "inspire": {
    "etat": "ok",
-   "nombre": 160,
-   "brutes": 182,
-   "derniere_reussite": "2026-12-30 05:21",
+   "nombre": 162,
+   "brutes": 184,
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-30 05:21",
+   "derniere_reussite": "2026-12-31 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 479,
+ "nombre": 484,
  "conferences": [
   {
    "id": "ispa-2026",
@@ -80,7 +80,7 @@
    "annee": 2026,
    "type": "conference",
    "debut": "2026-12-27",
-   "fin": "2026-12-30",
+   "fin": "2026-12-31",
    "ville": "Kuala Lumpur",
    "pays": "MY",
    "mode": "presentiel",
@@ -97,7 +97,7 @@
    "fuseau_limite": "",
    "dates_limites": [
     {
-     "date": "2026-09-30",
+     "date": "2026-10-15",
      "type": "article",
      "libelle": "Paper",
      "heure": "23:59",
@@ -3607,6 +3607,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-26"
+  },
+  {
+   "id": "the-3rd-ai-hep-in-east-asia-2027",
+   "acronyme": "",
+   "titre": "The 3rd \"AI+HEP in East Asia\" workshop",
+   "annee": 2027,
+   "type": "atelier",
+   "debut": "2027-03-15",
+   "fin": "2027-03-19",
+   "ville": "Shanghai",
+   "pays": "CN",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "astro",
+    "calcul-physique",
+    "particules"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://indico.global/e/ai-hep-2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3249264",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-31"
   },
   {
    "id": "aes-2027",
@@ -10508,6 +10543,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "jcc-2027",
+   "acronyme": "JCC",
+   "titre": "International Conference on JointCloud Computing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-08",
+   "fin": "2027-06-11",
+   "ville": "Oxford Brookes University",
+   "pays": "GB",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "2027-01-25",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-01-25",
+     "type": "resume",
+     "libelle": "Abstract · Regular research papers",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-02-01",
+     "type": "article",
+     "libelle": "Regular research papers",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://ieee-cisose-congress.org/2027/jcc/",
+   "rang": "CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-31"
   },
   {
    "id": "gcgc-2027",
@@ -17490,6 +17573,39 @@
    "ajoute_le": "2026-12-16"
   },
   {
+   "id": "icpp-2027",
+   "acronyme": "ICPP",
+   "titre": "International Conference on Parallel Processing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-09-13",
+   "fin": "2027-09-17",
+   "ville": "Sapporo",
+   "pays": "JP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://icpp2027.github.io/",
+   "rang": "CORE B · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-31"
+  },
+  {
    "id": "ijcb-2027",
    "acronyme": "IJCB",
    "titre": "International Joint Conference on Biometrics",
@@ -18608,6 +18724,54 @@
    "ajoute_le": "2026-12-29"
   },
   {
+   "id": "itc-2027",
+   "acronyme": "ITC",
+   "titre": "International Test Conference",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-10",
+   "fin": "2027-10-15",
+   "ville": "Grand Hyatt San Antonio Riverwalk",
+   "pays": "US",
+   "mode": "presentiel",
+   "continent": "amerique-nord",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "2027-03-05",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-05",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-09",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://www.itctestweek.org/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-31"
+  },
+  {
    "id": "pg-2027",
    "acronyme": "PG",
    "titre": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
@@ -19273,6 +19437,41 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-05"
+  },
+  {
+   "id": "ecea-2027",
+   "acronyme": "ECEA 2027",
+   "titre": "ECEA 2027 - 6th International Electronic Conference on Entropy and Its Applications",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-25",
+   "fin": "2027-10-27",
+   "ville": "",
+   "pays": "CH",
+   "mode": "en-ligne",
+   "continent": "en-ligne",
+   "domaines": [
+    "physique"
+   ],
+   "specialites": [
+    "physique-generale",
+    "quantique",
+    "physique-theorique"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://sciforum.net/event/ECEA2027",
+   "rang": "",
+   "sources": [
+    "inspire"
+   ],
+   "identifiant_source": "inspire-3248594",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2026-12-31"
   },
   {
    "id": "imc-2027",

@@ -4,9 +4,30 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-30T06:00:00Z</updated>
+<updated>2026-12-31T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/itc-2027/</id>
+<title>ITC 2027 — International Test Conference</title>
+<link href="https://conferences.clicvia.com/conference/itc-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>10–15 Oct 2027 · Grand Hyatt San Antonio Riverwalk, United States · Deadline: 5 Mar 2027, 9 Apr 2027 · Official: https://www.itctestweek.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icpp-2027/</id>
+<title>ICPP 2027 — International Conference on Parallel Processing</title>
+<link href="https://conferences.clicvia.com/conference/icpp-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>13–17 Sep 2027 · Sapporo, Japan · Deadline: see official website · Official: https://icpp2027.github.io/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/jcc-2027/</id>
+<title>JCC 2027 — International Conference on JointCloud Computing</title>
+<link href="https://conferences.clicvia.com/conference/jcc-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>8–11 Jun 2027 · Oxford Brookes University, United Kingdom · Deadline: 25 Jan 2027, 1 Feb 2027 · Official: https://ieee-cisose-congress.org/2027/jcc/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/euro-par-2027/</id>
 <title>Euro-Par 2027 — European Conference on Parallel and Distributed Computing</title>
@@ -405,26 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/nsdi-2028/"/>
 <updated>2026-11-08T06:00:00Z</updated>
 <summary>9–11 May 2028 · Santa Clara, United States · Deadline: see official website · Official: https://www.usenix.org/conferences/byname/178</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/casa-2027/</id>
-<title>CASA 2027 — International Conference on Computer Animation and Social Agents</title>
-<link href="https://conferences.clicvia.com/conference/casa-2027/"/>
-<updated>2026-11-08T06:00:00Z</updated>
-<summary>4–6 Jun 2027 · Xi'an, China · Deadline: 4 Feb 2027 · Official: https://www.cgs-network.org/casaxr27/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/concur-2027/</id>
-<title>CONCUR 2027 — International Conference on Concurrency Theory</title>
-<link href="https://conferences.clicvia.com/conference/concur-2027/"/>
-<updated>2026-11-06T06:00:00Z</updated>
-<summary>7–10 Sep 2027 · Lucca, Italy · Deadline: see official website · Official: https://www.cs.vu.nl/~wanf/profactivities.html</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/fast-2028/</id>
-<title>FAST 2028 — USENIX Conference on File and Storage Technologies</title>
-<link href="https://conferences.clicvia.com/conference/fast-2028/"/>
-<updated>2026-11-05T06:00:00Z</updated>
-<summary>28 Feb – 1 Mar 2028 · Seattle, United States · Deadline: 16 Mar 2027, 7 Sep 2027 · Official: https://www.usenix.org/conference/fast28</summary>
 </entry>
 </feed>

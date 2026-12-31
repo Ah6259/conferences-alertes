@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/physique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/physique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-30T06:00:00Z</updated>
+<updated>2026-12-31T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/ecea-2027/</id>
+<title>ECEA 2027 — ECEA 2027 - 6th International Electronic Conference on Entropy and Its Applications</title>
+<link href="https://conferences.clicvia.com/conference/ecea-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>25–27 Oct 2027 · Switzerland · Deadline: see official website · Official: https://sciforum.net/event/ECEA2027</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/the-3rd-ai-hep-in-east-asia-2027/</id>
+<title>The 3rd "AI+HEP in East Asia" workshop</title>
+<link href="https://conferences.clicvia.com/conference/the-3rd-ai-hep-in-east-asia-2027/"/>
+<updated>2026-12-31T06:00:00Z</updated>
+<summary>15–19 Mar 2027 · Shanghai, China · Deadline: see official website · Official: https://indico.global/e/ai-hep-2027</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/bhcos27-2027/</id>
 <title>BHCos27 2027 — Black Holes &amp; Cosmology 2027 — PBHs in the Venetian Lagoon</title>
@@ -412,19 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/winter-workshop-on-geometry-mechanics-information-2027/"/>
 <updated>2026-11-25T06:00:00Z</updated>
 <summary>18–22 Jan 2027 · Madrid, Spain · Deadline: see official website · Official: https://www.icmat.es/congresos/2027/GMIQM/index.php</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/alphas-2027/</id>
-<title>alphas-2027 — alphas-2027: Workshop on Precision Measurements of the Strong Coupling Constant</title>
-<link href="https://conferences.clicvia.com/conference/alphas-2027/"/>
-<updated>2026-11-23T06:00:00Z</updated>
-<summary>10–14 May 2027 · ECT*, Trento, Italy · Deadline: see official website · Official: https://indico.cern.ch/e/alphas2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/string-field-theory-and-related-2027/</id>
-<title>String Field Theory and related aspects</title>
-<link href="https://conferences.clicvia.com/conference/string-field-theory-and-related-2027/"/>
-<updated>2026-11-23T06:00:00Z</updated>
-<summary>5–9 Apr 2027 · Munich, Germany · Deadline: see official website · Official: https://www.theorie.physik.uni-muenchen.de/activities/workshops/sft_2027/index.html</summary>
 </entry>
 </feed>
