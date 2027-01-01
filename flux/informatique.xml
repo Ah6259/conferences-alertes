@@ -4,9 +4,44 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-31T06:00:00Z</updated>
+<updated>2027-01-01T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/qrs-2027/</id>
+<title>QRS 2027 — IEEE International Conference on Software Quality, Reliability and Security</title>
+<link href="https://conferences.clicvia.com/conference/qrs-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>20–22 Jul 2027 · Paris, France · Deadline: 6 Apr 2027, 20 Apr 2027 · Official: https://qrs27.techconf.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cloud-2027/</id>
+<title>Cloud 2027 — IEEE International Conference on Cloud Computing</title>
+<link href="https://conferences.clicvia.com/conference/cloud-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/cloud-2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icws-2027/</id>
+<title>ICWS 2027 — IEEE International Conference on Web Services (Research Track)</title>
+<link href="https://conferences.clicvia.com/conference/icws-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/icws-2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/wisec-2027/</id>
+<title>WiSec 2027 — ACM Conference on Security and Privacy in Wireless and Mobile Networks</title>
+<link href="https://conferences.clicvia.com/conference/wisec-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>29 Jun – 2 Jul 2027 · Singapore · Deadline: 30 Nov 2026, 15 Feb 2027 · Official: https://ntu-dtc.github.io/wisec2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/podc-2027/</id>
+<title>PODC 2027 — ACM Symposium on Principles of Distributed Computing</title>
+<link href="https://conferences.clicvia.com/conference/podc-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Reykjavik University, Iceland · Deadline: 2 Feb 2027, 8 Feb 2027 · Official: https://www.podc.org/podc2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/itc-2027/</id>
 <title>ITC 2027 — International Test Conference</title>
@@ -391,40 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/intellisys-2027/"/>
 <updated>2026-11-12T06:00:00Z</updated>
 <summary>2–3 Sep 2027 · Amsterdam, Netherlands · Deadline: 1 Nov 2026, 15 Jan 2027 · Official: https://saiconference.com/IntelliSys</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ics-2027/</id>
-<title>ICS 2027 — ACM International Conference on Supercomputing</title>
-<link href="https://conferences.clicvia.com/conference/ics-2027/"/>
-<updated>2026-11-12T06:00:00Z</updated>
-<summary>5–8 Jun 2027 · Atlanta, United States · Deadline: 1 Dec 2026, 7 Dec 2026 · Official: https://klab-ai3.github.io/ics2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/icmla-2027/</id>
-<title>ICMLA 2027 — International Conference on Machine Learning and Applications</title>
-<link href="https://conferences.clicvia.com/conference/icmla-2027/"/>
-<updated>2026-11-09T06:00:00Z</updated>
-<summary>14–16 Dec 2027 · University of Miami, United States · Deadline: 15 May 2027 · Official: https://www.icmla-conference.org/icmla27/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/uist-2027/</id>
-<title>UIST 2027 — ACM Symposium on User Interface Software and Technology</title>
-<link href="https://conferences.clicvia.com/conference/uist-2027/"/>
-<updated>2026-11-09T06:00:00Z</updated>
-<summary>27–29 Oct 2027 · VIECON - Vienna Congress &amp; Convention Center, Austria · Deadline: 31 Mar 2027, 7 Apr 2027 · Official: https://uist.acm.org/2027/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/fccm-2027/</id>
-<title>FCCM 2027 — IEEE Symposium on Field-Programmable Custom Computing Machines</title>
-<link href="https://conferences.clicvia.com/conference/fccm-2027/"/>
-<updated>2026-11-09T06:00:00Z</updated>
-<summary>10–11 May 2027 · Provo, United States · Deadline: 10 Jan 2027, 17 Jan 2027 · Official: https://www.fccm.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/nsdi-2028/</id>
-<title>NSDI 2028 — USENIX Symposium on Networked Systems Design and Implementation</title>
-<link href="https://conferences.clicvia.com/conference/nsdi-2028/"/>
-<updated>2026-11-08T06:00:00Z</updated>
-<summary>9–11 May 2028 · Santa Clara, United States · Deadline: see official website · Official: https://www.usenix.org/conferences/byname/178</summary>
 </entry>
 </feed>

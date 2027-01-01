@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-info-interdisciplinaire.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-31T06:00:00Z</updated>
+<updated>2027-01-01T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/cloud-2027/</id>
+<title>Cloud 2027 — IEEE International Conference on Cloud Computing</title>
+<link href="https://conferences.clicvia.com/conference/cloud-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/cloud-2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/emsoft-2027/</id>
 <title>EMSOFT 2027 — International Conference on Embedded Software</title>

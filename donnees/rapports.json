@@ -7214,8 +7214,2594 @@
 }
 ],
 "derniere_date": "2026-12-31",
-"fini": false,
+"fini": true,
 "premier_jour": "2026-12-02"
+},
+"2027-01": {
+"chiffres": {
+"afrique": 0,
+"evenements": 39,
+"limites": 84,
+"limites_conferences": 59,
+"par_continent": {
+"amerique-nord": 13,
+"amerique-sud": 5,
+"asie": 7,
+"europe": 14
+},
+"par_domaine": {
+"comptabilite": 4,
+"finance": 2,
+"finance-islamique": 1,
+"informatique": 12,
+"physique": 20
+},
+"par_mode": {
+"presentiel": 39
+},
+"par_pays": {
+"CA": 1,
+"CH": 4,
+"CL": 2,
+"DE": 1,
+"ES": 1,
+"FR": 2,
+"GB": 1,
+"HU": 1,
+"IN": 2,
+"IT": 1,
+"JP": 1,
+"KH": 1,
+"MX": 3,
+"NL": 1,
+"NO": 1,
+"PK": 1,
+"PL": 1,
+"TH": 1,
+"US": 12,
+"VN": 1
+},
+"par_specialite": {
+"astro": 8,
+"audit": 1,
+"compta-financiere": 1,
+"compta-generale": 1,
+"compta-gestion": 1,
+"donnees": 2,
+"economie-islamique": 1,
+"finance-generale": 1,
+"fintech": 1,
+"genie-logiciel": 3,
+"graphisme": 1,
+"ia-apprentissage": 1,
+"ihm": 2,
+"instrumentation": 3,
+"matiere-condensee": 1,
+"nucleaire": 5,
+"particules": 17,
+"physique-generale": 2,
+"physique-theorique": 3,
+"quantique": 6,
+"securite": 1,
+"systemes": 2,
+"theorie": 1,
+"vision": 1,
+"zakat-waqf": 1
+},
+"par_type": {
+"atelier": 6,
+"conference": 32,
+"ecole": 1
+},
+"pays": 20,
+"themes_site": 7,
+"tunisie": 0
+},
+"conferences": [
+{
+"acronyme": "HARC 2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-02",
+"domaines": [
+"comptabilite"
+],
+"fin": "2027-01-05",
+"id": "harc-2027",
+"lien": "https://manoa.hawaii.edu/harc/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"compta-generale"
+],
+"titre": "Hawaii Accounting Research Conference",
+"type": "conference",
+"ville": "Honolulu"
+},
+{
+"acronyme": "Spaatind2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-02",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-07",
+"id": "spaatind2027",
+"lien": "https://indico.cern.ch/event/1640820/",
+"limites": [],
+"mode": "presentiel",
+"pays": "NO",
+"specialites": [
+"instrumentation",
+"particules",
+"astro"
+],
+"titre": "Spåtind 2027 - Nordic Conference on Particle Physics — Nordic-Baltic conference series on High Energy Particle and Nuclear Physics",
+"type": "conference",
+"ville": "Skeikampen"
+},
+{
+"acronyme": "AFA 2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-03",
+"domaines": [
+"finance"
+],
+"fin": "2027-01-05",
+"id": "afa-2027",
+"lien": "https://afajof.org/annual-meeting/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"finance-generale"
+],
+"titre": "2027 American Finance Association (AFA) Annual Meeting",
+"type": "conference",
+"ville": "Washington"
+},
+{
+"acronyme": "QaT2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-03",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-09",
+"id": "qat2027",
+"lien": "https://indico.cern.ch/e/oniumtools2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"particules",
+"nucleaire"
+],
+"titre": "Quarkonia As Tools 2027",
+"type": "conference",
+"ville": "Aussois"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-04",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-08",
+"id": "14th-bangkok-workshop-on-high-energy-2027",
+"lien": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027HEPTH/",
+"limites": [],
+"mode": "presentiel",
+"pays": "TH",
+"specialites": [
+"particules",
+"physique-theorique",
+"astro"
+],
+"titre": "14th Bangkok Workshop on High Energy Theory",
+"type": "atelier",
+"ville": "Chulalongkorn University, Bangkok"
+},
+{
+"acronyme": "TMEX",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-04",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-10",
+"id": "tmex-2027",
+"lien": "https://vietnam.in2p3.fr/2027/tmex/",
+"limites": [],
+"mode": "presentiel",
+"pays": "VN",
+"specialites": [
+"astro"
+],
+"titre": "Theory meeting experiments: particle astrophysics and cosmology",
+"type": "conference",
+"ville": "Quy Nhon"
+},
+{
+"acronyme": "HICSS",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-05",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-08",
+"id": "hicss-2027",
+"lien": "https://hicss.hawaii.edu/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ihm",
+"donnees"
+],
+"titre": "Hawaii International Conference on System Sciences",
+"type": "conference",
+"ville": "Big Island"
+},
+{
+"acronyme": "MMM",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-05",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-08",
+"id": "mmm-2027",
+"lien": "https://www.mmm2027.net/",
+"limites": [],
+"mode": "presentiel",
+"pays": "KH",
+"specialites": [
+"graphisme"
+],
+"titre": "International Conference on Multimedia Modeling",
+"type": "conference",
+"ville": "Siem Reap"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-06",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-08",
+"id": "mathematical-and-statistical-physics-in-the-age-2027",
+"lien": "https://indico.global/e/math-stat-phys-ai",
+"limites": [],
+"mode": "presentiel",
+"pays": "HU",
+"specialites": [
+"physique-theorique",
+"quantique",
+"particules"
+],
+"titre": "Mathematical and Statistical Physics in the age of Artificial Intelligence",
+"type": "conference",
+"ville": "Budapest"
+},
+{
+"acronyme": "WACV",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-06",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-08",
+"id": "wacv-2027",
+"lien": "https://wacv.thecvf.com/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"vision",
+"ia-apprentissage"
+],
+"titre": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+"type": "conference",
+"ville": "Disney Springs"
+},
+{
+"acronyme": "AAA MAS Midyear 2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-07",
+"domaines": [
+"comptabilite"
+],
+"fin": "2027-01-09",
+"id": "aaa-mas-midyear-2027",
+"lien": "https://aaahq.org/Meetings/2027/MAS-Midyear-Meeting",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"compta-gestion"
+],
+"titre": "AAA Management Accounting Section Midyear Meeting",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "IFIP WG 11.9",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-08",
+"id": "ifip-wg-11-9-2027",
+"lien": "https://www.ifip119.org/Conferences/",
+"limites": [],
+"mode": "presentiel",
+"pays": "IN",
+"specialites": [
+"securite"
+],
+"titre": "IFIP WG 11.9 International Conference on Digital Forensics",
+"type": "conference",
+"ville": "New Delhi"
+},
+{
+"acronyme": "Tools4Onium 2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-09",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-13",
+"id": "tools4onium-2027",
+"lien": "https://indico.cern.ch/e/tools4onium2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"particules",
+"nucleaire"
+],
+"titre": "Workshop on Tools for Quarkonia",
+"type": "atelier",
+"ville": "Aussois"
+},
+{
+"acronyme": "GROUP",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-10",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-13",
+"id": "group-2027",
+"lien": "https://group.acm.org/conferences/group27/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ihm"
+],
+"titre": "ACM International Conference on Supporting Group Work",
+"type": "conference",
+"ville": "St Simons Island"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-11",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-15",
+"id": "33rd-cracow-epiphany-conference-advances-in-2027",
+"lien": "https://epiphany.ifj.edu.pl",
+"limites": [],
+"mode": "presentiel",
+"pays": "PL",
+"specialites": [
+"particules"
+],
+"titre": "33rd Cracow Epiphany Conference — Advances in precission calculations for the LHC",
+"type": "conference",
+"ville": "Kraków"
+},
+{
+"acronyme": "VMCAI",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-01-11",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-12",
+"id": "vmcai-2027",
+"lien": "https://conf.researchr.org/home/VMCAI-2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "MX",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "International Conference on Verification, Model Checking, and Abstract Interpretation",
+"type": "conference",
+"ville": "Mexico City"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-11",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-30",
+"id": "winter-school-on-experimental-high-energy-2027",
+"lien": "https://www.tifr.res.in/ehep2027/",
+"limites": [],
+"mode": "presentiel",
+"pays": "IN",
+"specialites": [
+"particules"
+],
+"titre": "WINTER SCHOOL ON EXPERIMENTAL HIGH ENERGY PHYSICS",
+"type": "ecole",
+"ville": "Mumbai"
+},
+{
+"acronyme": "PEPM",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-01-12",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-12",
+"id": "pepm-2027",
+"lien": "https://popl27.sigplan.org/home/pepm-2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "MX",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
+"type": "atelier",
+"ville": "Mexico City"
+},
+{
+"acronyme": "POPL",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-01-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-15",
+"id": "popl-2027",
+"lien": "https://popl27.sigplan.org/",
+"limites": [],
+"mode": "presentiel",
+"pays": "MX",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
+"type": "conference",
+"ville": "Mexico City"
+},
+{
+"acronyme": "XSCRC2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-13",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-15",
+"id": "xscrc2027",
+"lien": "https://indico.cern.ch/event/1686265/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CH",
+"specialites": [
+"particules",
+"nucleaire",
+"astro"
+],
+"titre": "Cross Sections for Cosmic Rays at CERN",
+"type": "conference",
+"ville": "Prevessin (CERN)"
+},
+{
+"acronyme": "AAA Auditing Midyear 2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-14",
+"domaines": [
+"comptabilite"
+],
+"fin": "2027-01-16",
+"id": "aaa-auditing-midyear-2027",
+"lien": "https://aaahq.org/Meetings/2027/Auditing-Section-Midyear-Meeting",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"audit"
+],
+"titre": "AAA Auditing Section Midyear Meeting",
+"type": "conference",
+"ville": "Phoenix"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-17",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "fundamental-physics-from-the-primordial-era-with-2027",
+"lien": "https://aspen27-primordial-galaxies.netlify.app",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"astro"
+],
+"titre": "Fundamental Physics from the Primordial Era with Galaxy Surveys",
+"type": "conference",
+"ville": "Aspen"
+},
+{
+"acronyme": "HEPNP 2027",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-01-18",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "hepnp-2027",
+"lien": "https://indico.hpc.utfsm.cl/event/2/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CL",
+"specialites": [
+"particules"
+],
+"titre": "10th International Conference on High Energy, Particles and Nuclear Physics in the LHC Era",
+"type": "conference",
+"ville": "Valparaíso"
+},
+{
+"acronyme": "HEPNP2027",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-01-18",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "hepnp2027",
+"lien": "https://indico.hpc.utfsm.cl/e/hepnp2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "CL",
+"specialites": [
+"particules",
+"nucleaire",
+"instrumentation"
+],
+"titre": "High Energy Particle and Nuclear Physics in the LHC Era",
+"type": "conference",
+"ville": "Valparaíso"
+},
+{
+"acronyme": "HiPEAC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-18",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-20",
+"id": "hipeac-2027",
+"lien": "https://www.hipeac.net/2027/glasgow/#/call-for-papers/",
+"limites": [],
+"mode": "presentiel",
+"pays": "GB",
+"specialites": [
+"systemes"
+],
+"titre": "International Conference on High Performance and Embedded Architectures and Compilers",
+"type": "conference",
+"ville": "Glasgow"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-18",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "mechanical-quantum-sensors-for-new-physics-2027",
+"lien": "https://indico.mitp.uni-mainz.de/event/472/",
+"limites": [],
+"mode": "presentiel",
+"pays": "DE",
+"specialites": [
+"particules",
+"quantique",
+"instrumentation"
+],
+"titre": "Mechanical Quantum Sensors for New Physics Searches",
+"type": "conference",
+"ville": "Mainz"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-18",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "winter-workshop-on-geometry-mechanics-information-2027",
+"lien": "https://www.icmat.es/congresos/2027/GMIQM/index.php",
+"limites": [],
+"mode": "presentiel",
+"pays": "ES",
+"specialites": [
+"physique-theorique",
+"quantique",
+"particules"
+],
+"titre": "Winter Workshop on Geometry, Mechanics, Information and Quantum Mechanics",
+"type": "atelier",
+"ville": "Madrid"
+},
+{
+"acronyme": "QIS; HEP",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-20",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-22",
+"id": "qis-hep-2027",
+"lien": "https://www.bnl.gov/qpc27/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"quantique",
+"particules",
+"nucleaire"
+],
+"titre": "\"Quantum Phenomenology at Colliders Workshop (QPC27)\"",
+"type": "atelier",
+"ville": "Upton"
+},
+{
+"acronyme": "AAA FARS Midyear 2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-21",
+"domaines": [
+"comptabilite"
+],
+"fin": "2027-01-23",
+"id": "aaa-fars-midyear-2027",
+"lien": "https://aaahq.org/Meetings/2027/FARS-Midyear-Meeting",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"compta-financiere"
+],
+"titre": "AAA Financial Accounting and Reporting Section (FARS) Midyear Meeting",
+"type": "conference",
+"ville": "San Francisco"
+},
+{
+"acronyme": "WIEFC 2027",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-23",
+"domaines": [
+"finance-islamique"
+],
+"fin": "2027-01-24",
+"id": "wiefc-2027",
+"lien": "https://submit.confbay.com/conf/wiefc2027",
+"limites": [],
+"mode": "presentiel",
+"pays": "PK",
+"specialites": [
+"economie-islamique",
+"zakat-waqf"
+],
+"titre": "10th World Islamic Economics & Finance Conference (Minhaj University Lahore)",
+"type": "conference",
+"ville": "Lahore"
+},
+{
+"acronyme": "CIDR",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-24",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-27",
+"id": "cidr-2027",
+"lien": "https://www.cidrdb.org/cidr2027/",
+"limites": [],
+"mode": "presentiel",
+"pays": "NL",
+"specialites": [
+"donnees"
+],
+"titre": "International Conference on Innovative Data Systems Research",
+"type": "conference",
+"ville": "Amsterdam"
+},
+{
+"acronyme": "Dark Matter",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-24",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-29",
+"id": "dark-matter-2027",
+"lien": "https://saasfee2027.ch/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CH",
+"specialites": [
+"astro",
+"physique-generale",
+"particules"
+],
+"titre": "Saas Fee Advanced Doctoral Workshop 2027 — From Astrophysics to Particle Physics: Cold Dark Matter and Beyond.",
+"type": "atelier",
+"ville": "Saas Fee"
+},
+{
+"acronyme": "SODA",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-24",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-27",
+"id": "soda-2027",
+"lien": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"theorie"
+],
+"titre": "ACM-SIAM Symposium on Discrete Algorithms",
+"type": "conference",
+"ville": "Philadelphia"
+},
+{
+"acronyme": "ASP-DAC",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-01-25",
+"domaines": [
+"informatique"
+],
+"fin": "2027-01-28",
+"id": "asp-dac-2027",
+"lien": "https://www.aspdac.com/aspdac2027/",
+"limites": [],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"systemes"
+],
+"titre": "Asia and South Pacific Design Automation Conference",
+"type": "conference",
+"ville": "Hitotsubashi Hall"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-25",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-29",
+"id": "cosmofondue-2027",
+"lien": "https://indico.cern.ch/event/1638385/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CH",
+"specialites": [
+"astro",
+"particules"
+],
+"titre": "CosmoFONDUE 2027",
+"type": "conference",
+"ville": "Geneva"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-25",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-29",
+"id": "ising-field-theory-cft-integrability-and-2027",
+"lien": "https://indico.epfl.ch/event/36/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CH",
+"specialites": [
+"particules",
+"quantique",
+"matiere-condensee"
+],
+"titre": "Ising Field Theory — CFT, Integrability, and Simulation",
+"type": "conference",
+"ville": "Lausanne"
+},
+{
+"acronyme": "TG2027",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-27",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-30",
+"id": "tg2027",
+"lien": "https://www.sfu.ca/physics/cosmology/TestingGravity2027/",
+"limites": [],
+"mode": "presentiel",
+"pays": "CA",
+"specialites": [
+"astro",
+"physique-generale",
+"quantique"
+],
+"titre": "6th Testing Gravity 2027",
+"type": "conference",
+"ville": "Vancouver"
+},
+{
+"acronyme": "FINTECH2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-01-28",
+"domaines": [
+"finance"
+],
+"fin": "2027-01-29",
+"id": "fintech2027",
+"lien": "https://www.finmore.unimore.it/",
+"limites": [],
+"mode": "presentiel",
+"pays": "IT",
+"specialites": [
+"fintech"
+],
+"titre": "International Fintech Research Conference – Finance, Technology, Methodologies",
+"type": "conference",
+"ville": "Modena"
+},
+{
+"acronyme": "",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-01-28",
+"domaines": [
+"physique"
+],
+"fin": "2027-01-30",
+"id": "hep-in-the-era-of-advanced-ai-show-and-2027",
+"lien": "https://indico.global/event/19559/",
+"limites": [],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"particules"
+],
+"titre": "HEP in the Era of Advanced AI: Show and Tell",
+"type": "conference",
+"ville": "Pittsburgh"
+},
+{
+"acronyme": "NOSSDAV",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-04-02",
+"domaines": [
+"informatique"
+],
+"fin": "2027-04-02",
+"id": "nossdav-2027",
+"lien": "https://nossdav.org/2027/",
+"limites": [
+{
+"date": "2027-01-11",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "BE",
+"specialites": [
+"reseaux"
+],
+"titre": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+"type": "atelier",
+"ville": "Ghent"
+},
+{
+"acronyme": "BlockSys",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-04-09",
+"domaines": [
+"informatique",
+"finance"
+],
+"fin": "2027-04-11",
+"id": "blocksys-2027",
+"lien": "https://blocksys.info/2027/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "CN",
+"specialites": [
+"securite",
+"fintech"
+],
+"titre": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
+"type": "conference",
+"ville": "Foshan"
+},
+{
+"acronyme": "AQU 2027",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-04-14",
+"domaines": [
+"finance-islamique"
+],
+"fin": "2027-04-15",
+"id": "aqu-2027",
+"lien": "https://alqasimia.ac.ae/",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "hybride",
+"pays": "AE",
+"specialites": [
+"economie-islamique",
+"zakat-waqf"
+],
+"titre": "12th International Conference of Al Qasimia University: Halal Industry and Sustainable Development – Fundamentals, Governance and Innovation",
+"type": "conference",
+"ville": "Sharjah"
+},
+{
+"acronyme": "CVC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-04-15",
+"domaines": [
+"informatique"
+],
+"fin": "2027-04-16",
+"id": "cvc-2027",
+"lien": "https://saiconference.com/CVC",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "NL",
+"specialites": [
+"vision",
+"ia-apprentissage"
+],
+"titre": "Computer Vision Conference",
+"type": "conference",
+"ville": "Amsterdam"
+},
+{
+"acronyme": "FCCM",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-05-10",
+"domaines": [
+"informatique"
+],
+"fin": "2027-05-11",
+"id": "fccm-2027",
+"lien": "https://www.fccm.org/",
+"limites": [
+{
+"date": "2027-01-10",
+"type": "resume"
+},
+{
+"date": "2027-01-17",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"systemes"
+],
+"titre": "IEEE Symposium on Field-Programmable Custom Computing Machines",
+"type": "conference",
+"ville": "Provo"
+},
+{
+"acronyme": "CF",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-05-25",
+"domaines": [
+"informatique"
+],
+"fin": "2027-05-27",
+"id": "cf-2027",
+"lien": "https://www.computingfrontiers.org/2027/",
+"limites": [
+{
+"date": "2027-01-18",
+"type": "resume"
+},
+{
+"date": "2027-01-25",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "IT",
+"specialites": [
+"systemes"
+],
+"titre": "ACM International Conference on Computing Frontiers",
+"type": "conference",
+"ville": "Trento"
+},
+{
+"acronyme": "SPAA",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-05",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-11",
+"id": "spaa-2027",
+"lien": "https://spaa.acm.org/",
+"limites": [
+{
+"date": "2027-01-22",
+"type": "resume"
+},
+{
+"date": "2027-01-29",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"systemes"
+],
+"titre": "ACM Symposium on Parallelism in Algorithms and Architectures",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "HPDC",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-09",
+"id": "hpdc-2027",
+"lien": "https://hpdc.sci.utah.edu/2027/",
+"limites": [
+{
+"date": "2027-01-11",
+"type": "resume"
+},
+{
+"date": "2027-01-18",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"systemes"
+],
+"titre": "ACM Symposium on High-Performance Parallel and Distributed Computing",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "ICMR",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-06-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-10",
+"id": "icmr-2027",
+"lien": "https://www.icmr2027.org/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "SG",
+"specialites": [
+"graphisme"
+],
+"titre": "ACM SIGMM International Conference on Multimedia Retrieval",
+"type": "conference",
+"ville": ""
+},
+{
+"acronyme": "IWQoS",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-09",
+"id": "iwqos-2027",
+"lien": "https://iwqos2027.ieee-iwqos.org/",
+"limites": [
+{
+"date": "2027-01-25",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"reseaux"
+],
+"titre": "IEEE/ACM International Symposium on Quality of Service",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "SIGMETRICS",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-10",
+"id": "sigmetrics-2027",
+"lien": "https://www.sigmetrics.org/sigmetrics2027/",
+"limites": [
+{
+"date": "2027-01-04",
+"type": "resume"
+},
+{
+"date": "2027-01-11",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"systemes"
+],
+"titre": "ACM Special Interest Group on Measurement and Evaluation",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "JCC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-08",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-11",
+"id": "jcc-2027",
+"lien": "https://ieee-cisose-congress.org/2027/jcc/",
+"limites": [
+{
+"date": "2027-01-25",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "GB",
+"specialites": [
+"systemes"
+],
+"titre": "International Conference on JointCloud Computing",
+"type": "conference",
+"ville": "Oxford Brookes University"
+},
+{
+"acronyme": "SJFA ESG Workshop 2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-11",
+"domaines": [
+"comptabilite",
+"finance"
+],
+"fin": "2027-06-11",
+"id": "sjfa-esg-workshop-2027",
+"lien": "https://callforpapers.taylorandfrancis.com/special_issues/the-value-of-esg/",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "ES",
+"specialites": [
+"gouvernance",
+"finance-entreprise"
+],
+"titre": "Spanish Journal of Finance and Accounting (SJFA) Special Issue Workshop: The Value of ESG",
+"type": "atelier",
+"ville": "Valladolid"
+},
+{
+"acronyme": "Networking",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-16",
+"id": "networking-2027",
+"lien": "https://networking.ifip.org/2027/",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "resume"
+},
+{
+"date": "2027-01-22",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "IE",
+"specialites": [
+"reseaux"
+],
+"titre": "IFIP International Conference on Networking",
+"type": "conference",
+"ville": "Dublin"
+},
+{
+"acronyme": "IJCNN",
+"annee": 2027,
+"continent": "afrique",
+"debut": "2027-06-14",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-18",
+"id": "ijcnn-2027",
+"lien": "https://ijcnn.org/2027",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "ZA",
+"specialites": [
+"ia-apprentissage"
+],
+"titre": "International Joint Conference on Neural Networks",
+"type": "conference",
+"ville": "Cape Town"
+},
+{
+"acronyme": "EASE",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-06-15",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-18",
+"id": "ease-2027",
+"lien": "https://conf.researchr.org/home/ease-2027",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "resume"
+},
+{
+"date": "2027-01-22",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "VN",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "International Conference on Evaluation and Assessment in Software Engineering",
+"type": "conference",
+"ville": "Hanoi"
+},
+{
+"acronyme": "IDC",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-21",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-24",
+"id": "idc-2027",
+"lien": "https://idc.acm.org/2027/",
+"limites": [
+{
+"date": "2027-01-18",
+"type": "resume"
+},
+{
+"date": "2027-01-25",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ihm"
+],
+"titre": "ACM Interaction Design and Children Conference",
+"type": "conference",
+"ville": "Seattle"
+},
+{
+"acronyme": "LICS",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-21",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-24",
+"id": "lics-2027",
+"lien": "https://lics.siglog.org/lics27/",
+"limites": [
+{
+"date": "2027-01-14",
+"type": "resume"
+},
+{
+"date": "2027-01-21",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "CA",
+"specialites": [
+"theorie"
+],
+"titre": "IEEE Symposium on Logic in Computer Science",
+"type": "conference",
+"ville": "Montréal"
+},
+{
+"acronyme": "NIME",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-21",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-25",
+"id": "nime-2027",
+"lien": "https://www.nime2027.org/call/key-dates",
+"limites": [
+{
+"date": "2027-01-24",
+"type": "resume"
+},
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"ihm"
+],
+"titre": "NIME",
+"type": "conference",
+"ville": "Paris"
+},
+{
+"acronyme": "SPM",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-06-21",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-25",
+"id": "spm-2027",
+"lien": "https://spmconf2027.github.io/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "SG",
+"specialites": [
+"graphisme"
+],
+"titre": "Symposium on Solid and Physical Modeling",
+"type": "conference",
+"ville": ""
+},
+{
+"acronyme": "BIS",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-23",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-25",
+"id": "bis-2027",
+"lien": "https://bisconf.org/2027/",
+"limites": [
+{
+"date": "2027-01-10",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "PL",
+"specialites": [
+"info-interdisciplinaire"
+],
+"titre": "International Conference on Business Information Systems",
+"type": "conference",
+"ville": "Poznań"
+},
+{
+"acronyme": "HAIC",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-27",
+"domaines": [
+"informatique"
+],
+"fin": "2027-06-30",
+"id": "haic-2027",
+"lien": "https://haic.cc",
+"limites": [
+{
+"date": "2027-01-21",
+"type": "resume"
+},
+{
+"date": "2027-01-28",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ihm"
+],
+"titre": "Human-AI Interaction Conference",
+"type": "conference",
+"ville": "Washington"
+},
+{
+"acronyme": "ISIT",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-27",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-02",
+"id": "isit-2027",
+"lien": "https://2027.ieee-isit.org/",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "IT",
+"specialites": [
+"theorie"
+],
+"titre": "IEEE International Symposium on Information Theory",
+"type": "conference",
+"ville": "Sorrento"
+},
+{
+"acronyme": "ACNS",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-28",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-01",
+"id": "acns-2027",
+"lien": "https://acns2027.isg.rhul.ac.uk/",
+"limites": [
+{
+"date": "2027-01-21",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "GB",
+"specialites": [
+"securite"
+],
+"titre": "Applied Cryptography and Network Security",
+"type": "conference",
+"ville": "Royal Holloway"
+},
+{
+"acronyme": "COLT",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-06-28",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-02",
+"id": "colt-2027",
+"lien": "https://learningtheory.org/colt2027/",
+"limites": [
+{
+"date": "2027-01-29",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"ia-apprentissage"
+],
+"titre": "Annual Conference on Learning Theory",
+"type": "conference",
+"ville": "Tokyo"
+},
+{
+"acronyme": "DIS",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-28",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-02",
+"id": "dis-2027",
+"lien": "https://dis.acm.org/2027/",
+"limites": [
+{
+"date": "2027-01-11",
+"type": "resume"
+},
+{
+"date": "2027-01-18",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "SE",
+"specialites": [
+"ihm"
+],
+"titre": "ACM Conference on Designing Interactive Systems",
+"type": "conference",
+"ville": "Stockholm"
+},
+{
+"acronyme": "MDM",
+"annee": 2027,
+"continent": "oceanie",
+"debut": "2027-06-28",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-01",
+"id": "mdm-2027",
+"lien": "https://mdm2027.github.io/index.html",
+"limites": [
+{
+"date": "2027-01-25",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "NZ",
+"specialites": [
+"donnees"
+],
+"titre": "IEEE International Conference on Mobile Data Management",
+"type": "conference",
+"ville": "Hamilton"
+},
+{
+"acronyme": "SIGOPS ATC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-06-28",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-01",
+"id": "sigops-atc-2027",
+"lien": "https://atc.sigops.org/2027/",
+"limites": [
+{
+"date": "2027-01-19",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"systemes"
+],
+"titre": "ACM SIGOPS Annual Technical Conference",
+"type": "conference",
+"ville": "Rennes"
+},
+{
+"acronyme": "AIM",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-06-29",
+"domaines": [
+"ingenierie"
+],
+"fin": "2027-07-02",
+"id": "aim-2027",
+"lien": "https://aim2027.com/",
+"limites": [
+{
+"date": "2027-01-26",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "CA",
+"specialites": [
+"robotique"
+],
+"titre": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics",
+"type": "conference",
+"ville": "Calgary"
+},
+{
+"acronyme": "AMaMeF 2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-05",
+"domaines": [
+"finance"
+],
+"fin": "2027-07-09",
+"id": "amamef-2027",
+"lien": "https://www.iese.edu/faculty-research/13-amamef-conference/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "ES",
+"specialites": [
+"marches"
+],
+"titre": "13th Advanced Mathematical Methods for Finance (AMaMeF) Conference",
+"type": "conference",
+"ville": "Barcelona"
+},
+{
+"acronyme": "ICDCS",
+"annee": 2027,
+"continent": "oceanie",
+"debut": "2027-07-05",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-08",
+"id": "icdcs-2027",
+"lien": "https://icdcs2027.icdcs.org/",
+"limites": [
+{
+"date": "2027-01-06",
+"type": "resume"
+},
+{
+"date": "2027-01-13",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "AU",
+"specialites": [
+"systemes"
+],
+"titre": "IEEE International Conference on Distributed Computing Systems",
+"type": "conference",
+"ville": "Melbourne"
+},
+{
+"acronyme": "SAI",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-08",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-09",
+"id": "sai-2027",
+"lien": "https://saiconference.com/Computing",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "GB",
+"specialites": [
+"info-interdisciplinaire"
+],
+"titre": "Computing Conference (SAI)",
+"type": "conference",
+"ville": "London"
+},
+{
+"acronyme": "GECCO",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-12",
+"domaines": [
+"vie-sante",
+"informatique"
+],
+"fin": "2027-07-16",
+"id": "gecco-2027",
+"lien": "https://gecco-2027.sigevo.org/HomePage",
+"limites": [
+{
+"date": "2027-01-18",
+"type": "resume"
+},
+{
+"date": "2027-01-25",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "PL",
+"specialites": [
+"bioinformatique",
+"ia-apprentissage"
+],
+"titre": "Genetic and Evolutionary Computation Conference",
+"type": "conference",
+"ville": "Kraków"
+},
+{
+"acronyme": "COMPSAC",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-07-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-16",
+"id": "compsac-2027",
+"lien": "https://ieeecompsac.computer.org/2027/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "International Computer Software and Applications Conference",
+"type": "conference",
+"ville": "Tokyo"
+},
+{
+"acronyme": "ICME",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-07-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-17",
+"id": "icme-2027",
+"lien": "https://2027.ieeeicme.org/",
+"limites": [
+{
+"date": "2027-01-10",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "CN",
+"specialites": [
+"graphisme"
+],
+"titre": "The IEEE International Conference on Multimedia & Expo",
+"type": "conference",
+"ville": "Xiamen"
+},
+{
+"acronyme": "WHC",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-07-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-16",
+"id": "whc-2027",
+"lien": "https://2027.worldhaptics.org/",
+"limites": [
+{
+"date": "2027-01-29",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"ihm"
+],
+"titre": "IEEE World Haptics Conference",
+"type": "conference",
+"ville": "Boston"
+},
+{
+"acronyme": "IPA 2027",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-14",
+"domaines": [
+"comptabilite"
+],
+"fin": "2027-07-16",
+"id": "ipa-2027",
+"lien": "https://www2.ubu.es/ipa2027/en",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "ES",
+"specialites": [
+"compta-generale"
+],
+"titre": "15th Interdisciplinary Perspectives on Accounting (IPA) Conference",
+"type": "conference",
+"ville": "Burgos"
+},
+{
+"acronyme": "ISMB",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-18",
+"domaines": [
+"vie-sante",
+"informatique"
+],
+"fin": "2027-07-22",
+"id": "ismb-2027",
+"lien": "https://www.iscb.org/ismbeccb2027/",
+"limites": [
+{
+"date": "2027-01-14",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "DK",
+"specialites": [
+"bioinformatique",
+"info-interdisciplinaire"
+],
+"titre": "International Conference on Intelligent Systems for Molecular Biology",
+"type": "conference",
+"ville": "Copenhagen"
+},
+{
+"acronyme": "SIGIR",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-07-20",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-22",
+"id": "sigir-2027",
+"lien": "https://sigir2027.org/",
+"limites": [
+{
+"date": "2027-01-14",
+"type": "resume"
+},
+{
+"date": "2027-01-21",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"donnees"
+],
+"titre": "International Conference on Research on Development in Information Retrieval",
+"type": "conference",
+"ville": "San Jose"
+},
+{
+"acronyme": "CAV",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-21",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-23",
+"id": "cav-2027",
+"lien": "https://conferences.i-cav.org/2027/",
+"limites": [
+{
+"date": "2027-01-20",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "NL",
+"specialites": [
+"theorie"
+],
+"titre": "International Conference on Computer-Aided Verification",
+"type": "conference",
+"ville": "KIT"
+},
+{
+"acronyme": "CEC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-07-25",
+"domaines": [
+"informatique"
+],
+"fin": "2027-07-28",
+"id": "cec-2027",
+"lien": "https://ieeecec.org",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "GB",
+"specialites": [
+"ia-apprentissage"
+],
+"titre": "IEEE Congress on Evolutionary Computation",
+"type": "conference",
+"ville": "Edinburgh"
+},
+{
+"acronyme": "SIGKDD",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-01",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-05",
+"id": "sigkdd-2027",
+"lien": "https://kdd2027.kdd.org/",
+"limites": [
+{
+"date": "2027-01-18",
+"type": "resume"
+},
+{
+"date": "2027-01-25",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"donnees"
+],
+"titre": "ACM Knowledge Discovery and Data Mining",
+"type": "conference",
+"ville": "San Jose"
+},
+{
+"acronyme": "CHASE",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-02",
+"domaines": [
+"vie-sante",
+"informatique"
+],
+"fin": "2027-08-05",
+"id": "chase-2027",
+"lien": "https://conferences.computer.org/chase2027/",
+"limites": [
+{
+"date": "2027-01-31",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"medecine",
+"info-interdisciplinaire"
+],
+"titre": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+"type": "conference",
+"ville": "Chapel Hill"
+},
+{
+"acronyme": "ICML",
+"annee": 2027,
+"continent": "amerique-sud",
+"debut": "2027-08-02",
+"domaines": [
+"informatique",
+"ingenierie"
+],
+"fin": "2027-08-04",
+"id": "icml-2027",
+"lien": "https://icml.cc/Conferences/2027",
+"limites": [
+{
+"date": "2027-01-14",
+"type": "resume"
+},
+{
+"date": "2027-01-22",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "BR",
+"specialites": [
+"ia-apprentissage",
+"robotique"
+],
+"titre": "International Conference on Machine Learning",
+"type": "conference",
+"ville": "Riocentro"
+},
+{
+"acronyme": "IJCAI",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-08-07",
+"domaines": [
+"informatique",
+"ingenierie"
+],
+"fin": "2027-08-13",
+"id": "ijcai-2027",
+"lien": "https://2027.ijcai.org/",
+"limites": [
+{
+"date": "2027-01-04",
+"type": "resume"
+},
+{
+"date": "2027-01-11",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"ia-apprentissage",
+"robotique"
+],
+"titre": "International Joint Conference on Artificial Intelligence",
+"type": "conference",
+"ville": "Kyoto"
+},
+{
+"acronyme": "IJCAI-AIArts",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-08-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-13",
+"id": "ijcai-aiarts-2027",
+"lien": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity",
+"limites": [
+{
+"date": "2027-01-11",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"ihm"
+],
+"titre": "IJCAI 2027 Special Track on AI, the Arts and Creativity",
+"type": "conference",
+"ville": "Kyoto"
+},
+{
+"acronyme": "ACM SIGGRAPH",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-08",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-12",
+"id": "acm-siggraph-2027",
+"lien": "https://s2027.siggraph.org/",
+"limites": [
+{
+"date": "2027-01-21",
+"type": "resume"
+},
+{
+"date": "2027-01-28",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"graphisme"
+],
+"titre": "ACM SIGGRAPH Annual Conference",
+"type": "conference",
+"ville": "Anaheim"
+},
+{
+"acronyme": "SIGGRAPH",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-08",
+"domaines": [
+"informatique",
+"ingenierie"
+],
+"fin": "2027-08-12",
+"id": "siggraph-2027",
+"lien": "https://www.siggraph.org/",
+"limites": [
+{
+"date": "2027-01-21",
+"type": "resume"
+},
+{
+"date": "2027-01-28",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"graphisme",
+"robotique"
+],
+"titre": "Conference on Computer Graphics and Interactive Techniques",
+"type": "conference",
+"ville": "Anaheim Convention Center"
+},
+{
+"acronyme": "USENIX Security",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-08-11",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-13",
+"id": "usenix-security-2027",
+"lien": "https://www.usenix.org/conference/usenixsecurity27",
+"limites": [
+{
+"date": "2027-01-19",
+"type": "resume"
+},
+{
+"date": "2027-01-26",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"securite"
+],
+"titre": "USENIX Security Symposium",
+"type": "conference",
+"ville": "Denver"
+},
+{
+"acronyme": "ACL",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-08-20",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-22",
+"id": "acl-2027",
+"lien": "https://2027.aclweb.org/",
+"limites": [
+{
+"date": "2027-01-04",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"langage",
+"ia-apprentissage"
+],
+"titre": "Annual Meeting of the Association for Computational Linguistics",
+"type": "conference",
+"ville": "Kyoto"
+},
+{
+"acronyme": "INTERACT",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-08-23",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-27",
+"id": "interact-2027",
+"lien": "https://interact2027.org/",
+"limites": [
+{
+"date": "2027-01-25",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "EE",
+"specialites": [
+"ihm"
+],
+"titre": "IFIP TC13 International Conference on Human-Computer Interaction",
+"type": "conference",
+"ville": "Tallinn"
+},
+{
+"acronyme": "VLDB",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-08-23",
+"domaines": [
+"informatique"
+],
+"fin": "2027-08-27",
+"id": "vldb-2027",
+"lien": "https://www.vldb.org/2027/",
+"limites": [
+{
+"date": "2027-01-01",
+"type": "article"
+},
+{
+"date": "2027-01-25",
+"type": "resume"
+}
+],
+"mode": "presentiel",
+"pays": "GR",
+"specialites": [
+"donnees"
+],
+"titre": "International Conference on Very Large Data Bases",
+"type": "conference",
+"ville": "Athens"
+},
+{
+"acronyme": "IntelliSys",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-09-02",
+"domaines": [
+"informatique"
+],
+"fin": "2027-09-03",
+"id": "intellisys-2027",
+"lien": "https://saiconference.com/IntelliSys",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "NL",
+"specialites": [
+"ia-apprentissage"
+],
+"titre": "Intelligent Systems Conference",
+"type": "conference",
+"ville": "Amsterdam"
+},
+{
+"acronyme": "ISSTA",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-09-07",
+"domaines": [
+"informatique"
+],
+"fin": "2027-09-10",
+"id": "issta-2027",
+"lien": "https://conf.researchr.org/home/issta-2027",
+"limites": [
+{
+"date": "2027-01-08",
+"type": "resume"
+},
+{
+"date": "2027-01-11",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "SG",
+"specialites": [
+"genie-logiciel"
+],
+"titre": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+"type": "conference",
+"ville": ""
+},
+{
+"acronyme": "CSFW",
+"annee": 2027,
+"continent": "asie",
+"debut": "2027-09-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-09-17",
+"id": "csfw-2027",
+"lien": "https://www.ieee-security.org/TC/CSF2027/",
+"limites": [
+{
+"date": "2027-01-28",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "JP",
+"specialites": [
+"securite"
+],
+"titre": "IEEE Computer Security Foundations Symposium",
+"type": "conference",
+"ville": "Tokyo"
+},
+{
+"acronyme": "ESORICS",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-09-13",
+"domaines": [
+"informatique"
+],
+"fin": "2027-09-15",
+"id": "esorics-2027",
+"lien": "https://www.esorics2027.org/",
+"limites": [
+{
+"date": "2027-01-08",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "AT",
+"specialites": [
+"securite"
+],
+"titre": "European Symposium on Research in Computer Security",
+"type": "conference",
+"ville": "Vienna"
+},
+{
+"acronyme": "CCS",
+"annee": 2027,
+"continent": "amerique-nord",
+"debut": "2027-10-11",
+"domaines": [
+"informatique"
+],
+"fin": "2027-10-15",
+"id": "ccs-2027",
+"lien": "https://www.sigsac.org/ccs/CCS2027/",
+"limites": [
+{
+"date": "2027-01-11",
+"type": "resume"
+},
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "US",
+"specialites": [
+"securite"
+],
+"titre": "ACM Conference on Computer and Communications Security",
+"type": "conference",
+"ville": "Atlanta"
+},
+{
+"acronyme": "FTC",
+"annee": 2027,
+"continent": "europe",
+"debut": "2027-10-14",
+"domaines": [
+"informatique"
+],
+"fin": "2027-10-15",
+"id": "ftc-2027",
+"lien": "https://saiconference.com/FTC",
+"limites": [
+{
+"date": "2027-01-15",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "FR",
+"specialites": [
+"info-interdisciplinaire"
+],
+"titre": "Future Technologies Conference",
+"type": "conference",
+"ville": "Nice"
+},
+{
+"acronyme": "SIGMOD",
+"annee": 2028,
+"continent": "asie",
+"debut": "2028-06-17",
+"domaines": [
+"informatique"
+],
+"fin": "2028-06-23",
+"id": "sigmod-2028",
+"lien": "https://2028.sigmod.org/",
+"limites": [
+{
+"date": "2027-01-10",
+"type": "resume"
+},
+{
+"date": "2027-01-17",
+"type": "article"
+}
+],
+"mode": "presentiel",
+"pays": "KR",
+"specialites": [
+"donnees"
+],
+"titre": "ACM Conference on Management of Data",
+"type": "conference",
+"ville": "Seoul"
+}
+],
+"derniere_date": "2027-01-01",
+"fini": false,
+"premier_jour": "2027-01-01"
 }
 }
 }

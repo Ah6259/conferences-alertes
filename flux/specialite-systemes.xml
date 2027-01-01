@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/specialite-systemes.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-systemes.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-31T06:00:00Z</updated>
+<updated>2027-01-01T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/podc-2027/</id>
+<title>PODC 2027 — ACM Symposium on Principles of Distributed Computing</title>
+<link href="https://conferences.clicvia.com/conference/podc-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Reykjavik University, Iceland · Deadline: 2 Feb 2027, 8 Feb 2027 · Official: https://www.podc.org/podc2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/itc-2027/</id>
 <title>ITC 2027 — International Test Conference</title>
@@ -258,12 +265,5 @@
 <link href="https://conferences.clicvia.com/conference/hipeac-2027/"/>
 <updated>2026-10-06T06:00:00Z</updated>
 <summary>18–20 Jan 2027 · Glasgow, United Kingdom · Deadline: 1 Jun 2026 · Official: https://www.hipeac.net/2027/glasgow/#/call-for-papers/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/ispa-2026/</id>
-<title>ISPA 2026 — IEEE International Symposium on Parallel and Distributed Processing with Applications</title>
-<link href="https://conferences.clicvia.com/conference/ispa-2026/"/>
-<updated>2026-10-06T06:00:00Z</updated>
-<summary>27–31 Dec 2026 · Kuala Lumpur, Malaysia · Deadline: 15 Oct 2026 · Official: https://ieee-ai-for-science.org/2026/ispa/</summary>
 </entry>
 </feed>

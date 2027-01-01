@@ -4,9 +4,23 @@
 <id>https://conferences.clicvia.com/flux/specialite-genie-logiciel.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/specialite-genie-logiciel.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-31T06:00:00Z</updated>
+<updated>2027-01-01T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/qrs-2027/</id>
+<title>QRS 2027 — IEEE International Conference on Software Quality, Reliability and Security</title>
+<link href="https://conferences.clicvia.com/conference/qrs-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>20–22 Jul 2027 · Paris, France · Deadline: 6 Apr 2027, 20 Apr 2027 · Official: https://qrs27.techconf.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icws-2027/</id>
+<title>ICWS 2027 — IEEE International Conference on Web Services (Research Track)</title>
+<link href="https://conferences.clicvia.com/conference/icws-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/icws-2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ase-2027/</id>
 <title>ASE 2027 — International Conference on Automated Software Engineering</title>

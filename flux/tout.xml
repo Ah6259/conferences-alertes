@@ -4,9 +4,44 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2026-12-31T06:00:00Z</updated>
+<updated>2027-01-01T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/qrs-2027/</id>
+<title>QRS 2027 — IEEE International Conference on Software Quality, Reliability and Security</title>
+<link href="https://conferences.clicvia.com/conference/qrs-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>20–22 Jul 2027 · Paris, France · Deadline: 6 Apr 2027, 20 Apr 2027 · Official: https://qrs27.techconf.org/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/cloud-2027/</id>
+<title>Cloud 2027 — IEEE International Conference on Cloud Computing</title>
+<link href="https://conferences.clicvia.com/conference/cloud-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/cloud-2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/icws-2027/</id>
+<title>ICWS 2027 — IEEE International Conference on Web Services (Research Track)</title>
+<link href="https://conferences.clicvia.com/conference/icws-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>5–9 Jul 2027 · Abu Dhabi, United Arab Emirates · Deadline: 3 Mar 2027 · Official: https://services.conferences.computer.org/2027/icws-2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/wisec-2027/</id>
+<title>WiSec 2027 — ACM Conference on Security and Privacy in Wireless and Mobile Networks</title>
+<link href="https://conferences.clicvia.com/conference/wisec-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>29 Jun – 2 Jul 2027 · Singapore · Deadline: 30 Nov 2026, 15 Feb 2027 · Official: https://ntu-dtc.github.io/wisec2027/</summary>
+</entry>
+<entry>
+<id>https://conferences.clicvia.com/conference/podc-2027/</id>
+<title>PODC 2027 — ACM Symposium on Principles of Distributed Computing</title>
+<link href="https://conferences.clicvia.com/conference/podc-2027/"/>
+<updated>2027-01-01T06:00:00Z</updated>
+<summary>21–25 Jun 2027 · Reykjavik University, Iceland · Deadline: 2 Feb 2027, 8 Feb 2027 · Official: https://www.podc.org/podc2027/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/ecea-2027/</id>
 <title>ECEA 2027 — ECEA 2027 - 6th International Electronic Conference on Entropy and Its Applications</title>
@@ -391,40 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/diquac-2027/"/>
 <updated>2026-12-09T06:00:00Z</updated>
 <summary>7–9 Sep 2027 · Trento, Italy · Deadline: see official website · Official: https://sites.google.com/unitn.it/diquac2027/home</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/sidm-donostia-2027/</id>
-<title>SIDM Donostia 2027 — SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs</title>
-<link href="https://conferences.clicvia.com/conference/sidm-donostia-2027/"/>
-<updated>2026-12-09T06:00:00Z</updated>
-<summary>7–18 Jun 2027 · San Sebastián, Spain · Deadline: see official website · Official: https://sidm-donostia-2027.dipc.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/spring-school-on-superstring-theory-and-related-2027/</id>
-<title>Spring School on Superstring Theory and Related Topics</title>
-<link href="https://conferences.clicvia.com/conference/spring-school-on-superstring-theory-and-related-2027/"/>
-<updated>2026-12-09T06:00:00Z</updated>
-<summary>5–9 Apr 2027 · Trieste, Italy · Deadline: see official website · Official: https://indico.ictp.it/event/11419</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/iwqos-2027/</id>
-<title>IWQoS 2027 — IEEE/ACM International Symposium on Quality of Service</title>
-<link href="https://conferences.clicvia.com/conference/iwqos-2027/"/>
-<updated>2026-12-08T06:00:00Z</updated>
-<summary>7–9 Jun 2027 · Atlanta, United States · Deadline: 25 Jan 2027, 1 Feb 2027 · Official: https://iwqos2027.ieee-iwqos.org/</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/synergies-for-black-hole-binaries-from-2027/</id>
-<title>Synergies for Black-Hole Binaries: from perturbative techniques to strong-field gravity</title>
-<link href="https://conferences.clicvia.com/conference/synergies-for-black-hole-binaries-from-2027/"/>
-<updated>2026-12-08T06:00:00Z</updated>
-<summary>10 May – 18 Jun 2027 · Florence, Italy · Deadline: see official website · Official: https://www.ggi.infn.it/single-workshop.php?id=573</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/nossdav-2027/</id>
-<title>NOSSDAV 2027 — International Workshop on Network and Operating System Support for Digital Audio and Video</title>
-<link href="https://conferences.clicvia.com/conference/nossdav-2027/"/>
-<updated>2026-12-08T06:00:00Z</updated>
-<summary>2 Apr 2027 · Ghent, Belgium · Deadline: 11 Jan 2027 · Official: https://nossdav.org/2027/</summary>
 </entry>
 </feed>

@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2026-12-31 05:21",
- "derniere_lecture_reussie": "2026-12-31 05:21",
+ "mis_a_jour": "2027-01-01 05:21",
+ "derniere_lecture_reussie": "2027-01-01 05:21",
  "dernier_passage": {
-  "date": "2026-12-31 05:21",
+  "date": "2027-01-01 05:21",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 258,
-   "brutes": 2418,
-   "derniere_reussite": "2026-12-31 05:21",
+   "nombre": 262,
+   "brutes": 2424,
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 162,
    "brutes": 184,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   },
@@ -66,54 +66,13 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2026-12-31 05:21",
+   "derniere_reussite": "2027-01-01 05:21",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 484,
+ "nombre": 488,
  "conferences": [
-  {
-   "id": "ispa-2026",
-   "acronyme": "ISPA",
-   "titre": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
-   "annee": 2026,
-   "type": "conference",
-   "debut": "2026-12-27",
-   "fin": "2026-12-31",
-   "ville": "Kuala Lumpur",
-   "pays": "MY",
-   "mode": "presentiel",
-   "continent": "asie",
-   "domaines": [
-    "informatique"
-   ],
-   "specialites": [
-    "systemes"
-   ],
-   "date_limite": "",
-   "type_limite": "",
-   "heure_limite": "",
-   "fuseau_limite": "",
-   "dates_limites": [
-    {
-     "date": "2026-10-15",
-     "type": "article",
-     "libelle": "Paper",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    }
-   ],
-   "lien": "https://ieee-ai-for-science.org/2026/ispa/",
-   "rang": "CORE C · CCF C",
-   "sources": [
-    "ccfddl"
-   ],
-   "identifiant_source": "",
-   "verifie_le": "",
-   "page_verifiee": "",
-   "ajoute_le": "2026-10-06"
-  },
   {
    "id": "harc-2027",
    "acronyme": "HARC 2027",
@@ -5386,8 +5345,8 @@
     "finance-generale",
     "fintech"
    ],
-   "date_limite": "2026-12-31",
-   "type_limite": "article",
+   "date_limite": "",
+   "type_limite": "",
    "heure_limite": "",
    "fuseau_limite": "",
    "dates_limites": [
@@ -5950,8 +5909,8 @@
    "specialites": [
     "gouvernance"
    ],
-   "date_limite": "2026-12-31",
-   "type_limite": "article",
+   "date_limite": "",
+   "type_limite": "",
    "heure_limite": "",
    "fuseau_limite": "",
    "dates_limites": [
@@ -11844,6 +11803,54 @@
    "ajoute_le": "2026-12-27"
   },
   {
+   "id": "podc-2027",
+   "acronyme": "PODC",
+   "titre": "ACM Symposium on Principles of Distributed Computing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-21",
+   "fin": "2027-06-25",
+   "ville": "Reykjavik University",
+   "pays": "IS",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "systemes"
+   ],
+   "date_limite": "2027-02-02",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-02-02",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-02-08",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://www.podc.org/podc2027/",
+   "rang": "CORE A* · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-01"
+  },
+  {
    "id": "sgp-2027",
    "acronyme": "SGP",
    "titre": "Eurographics Symposium on Geometry Processing",
@@ -12969,6 +12976,54 @@
    "ajoute_le": "2026-10-06"
   },
   {
+   "id": "wisec-2027",
+   "acronyme": "WiSec",
+   "titre": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-06-29",
+   "fin": "2027-07-02",
+   "ville": "",
+   "pays": "SG",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "securite"
+   ],
+   "date_limite": "2027-02-15",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2026-11-30",
+     "type": "article",
+     "libelle": "Round 1",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-02-15",
+     "type": "article",
+     "libelle": "Round 2",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://ntu-dtc.github.io/wisec2027/",
+   "rang": "CORE B · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-01"
+  },
+  {
    "id": "icaps-2027",
    "acronyme": "ICAPS",
    "titre": "International Conference on Automated Planning and Scheduling",
@@ -13130,6 +13185,47 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "cloud-2027",
+   "acronyme": "Cloud",
+   "titre": "IEEE International Conference on Cloud Computing",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-05",
+   "fin": "2027-07-09",
+   "ville": "Abu Dhabi",
+   "pays": "AE",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "info-interdisciplinaire"
+   ],
+   "date_limite": "2027-03-03",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-03",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://services.conferences.computer.org/2027/cloud-2027/",
+   "rang": "CORE B · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-01"
   },
   {
    "id": "crism-v-cosmic-ray-and-the-interstellar-2027",
@@ -13375,6 +13471,47 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-10-06"
+  },
+  {
+   "id": "icws-2027",
+   "acronyme": "ICWS",
+   "titre": "IEEE International Conference on Web Services (Research Track)",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-05",
+   "fin": "2027-07-09",
+   "ville": "Abu Dhabi",
+   "pays": "AE",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "genie-logiciel"
+   ],
+   "date_limite": "2027-03-03",
+   "type_limite": "article",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-03-03",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://services.conferences.computer.org/2027/icws-2027/",
+   "rang": "CORE A · CCF B",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-01"
   },
   {
    "id": "manitou-gw-2027",
@@ -14522,6 +14659,54 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-11-04"
+  },
+  {
+   "id": "qrs-2027",
+   "acronyme": "QRS",
+   "titre": "IEEE International Conference on Software Quality, Reliability and Security",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-07-20",
+   "fin": "2027-07-22",
+   "ville": "Paris",
+   "pays": "FR",
+   "mode": "presentiel",
+   "continent": "europe",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "genie-logiciel"
+   ],
+   "date_limite": "2027-04-06",
+   "type_limite": "resume",
+   "heure_limite": "23:59",
+   "fuseau_limite": "AoE",
+   "dates_limites": [
+    {
+     "date": "2027-04-06",
+     "type": "resume",
+     "libelle": "Abstract",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    },
+    {
+     "date": "2027-04-20",
+     "type": "article",
+     "libelle": "Paper",
+     "heure": "23:59",
+     "fuseau": "AoE"
+    }
+   ],
+   "lien": "https://qrs27.techconf.org/",
+   "rang": "CORE C · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-01"
   },
   {
    "id": "sigir-2027",
@@ -17145,7 +17330,7 @@
    "specialites": [
     "securite"
    ],
-   "date_limite": "2027-01-15",
+   "date_limite": "2027-02-15",
    "type_limite": "article",
    "heure_limite": "23:59",
    "fuseau_limite": "AoE",
@@ -17165,16 +17350,9 @@
      "fuseau": "AoE"
     },
     {
-     "date": "2027-01-15",
+     "date": "2027-02-15",
      "type": "article",
-     "libelle": "Schedule for TCHES Volume 2027/3",
-     "heure": "23:59",
-     "fuseau": "AoE"
-    },
-    {
-     "date": "2027-04-15",
-     "type": "article",
-     "libelle": "Schedule for TCHES Volume 2027/4",
+     "libelle": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancel",
      "heure": "23:59",
      "fuseau": "AoE"
     }
@@ -17766,8 +17944,8 @@
     "economie-islamique",
     "aaoifi-charia"
    ],
-   "date_limite": "2026-12-31",
-   "type_limite": "resume",
+   "date_limite": "2027-04-30",
+   "type_limite": "article",
    "heure_limite": "",
    "fuseau_limite": "",
    "dates_limites": [
