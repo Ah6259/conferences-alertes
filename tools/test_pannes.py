@@ -308,6 +308,28 @@ try:
     n_pages = sum(1 for _r, _d, fs in os.walk(copie) for f in fs if f == "index.html")   # pages écrites (le plan du site est réduit, VIS.3)
     check(f"construction normale : {n_pages} pages, pas d'avertissement, sauvegarde faite", code == 0 and not e["bandeau_visible"]
           and os.path.exists(donnees.replace(".json", ".sauvegarde.json")) and n_pages > 100)
+    # adresses retirées (01/01/2027) : une conférence qui disparaît garde une petite page vers une liste en ligne, 180 jours, jamais « 404 »
+    d0 = json.load(open(donnees, encoding="utf-8"))
+    lire_r = lambda a: open(os.path.join(copie, *a.split("/"), "index.html"), encoding="utf-8").read()
+    mem_r = lambda: json.load(open(os.path.join(copie, "donnees", "pages-retirees.json"), encoding="utf-8"))
+    partie = next(c for c in d0["conferences"] if os.path.exists(os.path.join(copie, "conference", c["id"], "index.html")))
+    adr_r = f"conference/{partie['id']}/"
+    json.dump(dict(d0, conferences=[c for c in d0["conferences"] if c["id"] != partie["id"]]), open(donnees, "w", encoding="utf-8", newline="\n"))
+    silence(C.construire, donnees, copie, plus(JOUR, 3))
+    m1, p1 = mem_r(), lire_r(adr_r)
+    check("adresse retirée : petite page noindex vers une page qui existe, hors du plan du site", adr_r in m1 and 'data-retiree="1"' in p1
+          and 'content="noindex, follow' in p1 and m1[adr_r]["vers"] and 'data-retiree="1"' not in lire_r(m1[adr_r]["vers"])
+          and adr_r not in open(os.path.join(copie, "sitemap.xml"), encoding="utf-8").read())
+    silence(C.construire, donnees, copie, plus(JOUR, 4))
+    check("adresse retirée : toujours là au passage suivant, date de retrait inchangée", mem_r()[adr_r]["retiree_le"] == plus(JOUR, 3) and 'data-retiree="1"' in lire_r(adr_r))
+    import retirees as RET
+    check("adresse retirée : oubliée après 180 jours ; mois passé -> mois suivant en ligne ; rien de proche -> accueil",
+          not RET.mettre_a_jour({adr_r: dict(m1[adr_r])}, {}, set(), plus(JOUR, 3 + RET.DUREE_JOURS + 1))
+          and RET.destination("mois/2026-12/", {}, {"mois/2026-11/", "mois/2027-02/", "mois/2027-01/"}) == "mois/2027-01/"
+          and RET.destination("pays/cl/", {"candidats": ["continent/x/"]}, {"mois/2027-01/"}) == "")
+    json.dump(d0, open(donnees, "w", encoding="utf-8", newline="\n"))
+    silence(C.construire, donnees, copie, plus(JOUR, 3))
+    check("adresse revenue : sa vraie page remplace la petite page et sort de la mémoire", adr_r not in mem_r() and 'data-retiree="1"' not in lire_r(adr_r))
     html = open(os.path.join(copie, "index.html"), encoding="utf-8").read()
     check("construction : les textes sont échappés (aucune balise <script> venue des données)", "<script>alert" not in html)
     # JSON corrompu -> sauvegarde

@@ -1,0 +1,4039 @@
+{
+ "conference/12th-iimefc-2026/": {
+  "nom": {
+   "fr": "12th IIMEFC 2026",
+   "en": "12th IIMEFC 2026",
+   "ar": "12th IIMEFC 2026"
+  },
+  "fin": "2026-10-13",
+  "lien": "https://submit.confbay.com/conf/iimefc2026",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-14",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/2026-asia-communications-and-photonics/": {
+  "nom": {
+   "fr": "2026 Asia Communications and Photonics Conference",
+   "en": "2026 Asia Communications and Photonics Conference",
+   "ar": "2026 Asia Communications and Photonics Conference"
+  },
+  "fin": "2026-11-04",
+  "lien": "https://acpconf.com/",
+  "candidats": [
+   "specialite/physique-generale/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-02",
+  "vers": "specialite/physique-generale/"
+ },
+ "conference/21st-patras-workshop-on-axions-wimps-and-2026/": {
+  "nom": {
+   "fr": "21st Patras Workshop on Axions, WIMPs and WISPs",
+   "en": "21st Patras Workshop on Axions, WIMPs and WISPs",
+   "ar": "21st Patras Workshop on Axions, WIMPs and WISPs"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://indico.global/event/16402/",
+  "candidats": [
+   "specialite/instrumentation/",
+   "specialite/astro/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/26th-australian-institute-of-physics-aip-2026/": {
+  "nom": {
+   "fr": "26th Australian Institute of Physics (AIP) Congress",
+   "en": "26th Australian Institute of Physics (AIP) Congress",
+   "ar": "26th Australian Institute of Physics (AIP) Congress"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://www.aip.org.au/CONGRESS",
+  "candidats": [
+   "specialite/instrumentation/",
+   "specialite/astro/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-08",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/3rd-ijmcg-2026/": {
+  "nom": {
+   "fr": "3rd IJMCG 2026",
+   "en": "3rd IJMCG 2026",
+   "ar": "3rd IJMCG 2026"
+  },
+  "fin": "2026-10-23",
+  "lien": "https://indico.global/event/17840/",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-21",
+  "vers": "specialite/astro/"
+ },
+ "conference/4th-hot-qcd-matter-2026/": {
+  "nom": {
+   "fr": "4th Hot QCD Matter Conference",
+   "en": "4th Hot QCD Matter Conference",
+   "ar": "4th Hot QCD Matter Conference"
+  },
+  "fin": "2026-12-15",
+  "lien": "https://indico.global/event/18540/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-14",
+  "vers": "specialite/particules/"
+ },
+ "conference/aaoifi-sbc-2026/": {
+  "nom": {
+   "fr": "AAOIFI SBC 2026",
+   "en": "AAOIFI SBC 2026",
+   "ar": "AAOIFI SBC 2026"
+  },
+  "fin": "2026-10-12",
+  "lien": "https://aaoifi.com/aaoifi-24th-annual-shariah-boards-conference/?lang=en",
+  "candidats": [
+   "specialite/aaoifi-charia/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/aaoifi-charia/"
+ },
+ "conference/accv-2026/": {
+  "nom": {
+   "fr": "ACCV 2026",
+   "en": "ACCV 2026",
+   "ar": "ACCV 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://accv2026.org/",
+  "candidats": [
+   "specialite/vision/",
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-19",
+  "vers": "specialite/vision/"
+ },
+ "conference/acm-mm-2026/": {
+  "nom": {
+   "fr": "ACM MM 2026",
+   "en": "ACM MM 2026",
+   "ar": "ACM MM 2026"
+  },
+  "fin": "2026-11-14",
+  "lien": "https://2026.acmmm.org/",
+  "candidats": [
+   "specialite/graphisme/",
+   "specialite/vision/",
+   "specialite/ia-apprentissage/",
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-15",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/acm-multimedia-2026/": {
+  "nom": {
+   "fr": "ACM Multimedia 2026",
+   "en": "ACM Multimedia 2026",
+   "ar": "ACM Multimedia 2026"
+  },
+  "fin": "2026-11-14",
+  "lien": "https://2026.acmmm.org/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-15",
+  "vers": "specialite/ihm/"
+ },
+ "conference/acm-siggraph-asia-2026/": {
+  "nom": {
+   "fr": "ACM SIGGRAPH ASIA 2026",
+   "en": "ACM SIGGRAPH ASIA 2026",
+   "ar": "ACM SIGGRAPH ASIA 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://asia.siggraph.org/2026/",
+  "candidats": [
+   "specialite/graphisme/",
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/acml-2026/": {
+  "nom": {
+   "fr": "ACML 2026",
+   "en": "ACML 2026",
+   "ar": "ACML 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://www.acml-conf.org/2026/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/acsac-2026/": {
+  "nom": {
+   "fr": "ACSAC 2026",
+   "en": "ACSAC 2026",
+   "ar": "ACSAC 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://www.acsac.org/2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/securite/"
+ },
+ "conference/adma-2026/": {
+  "nom": {
+   "fr": "ADMA 2026",
+   "en": "ADMA 2026",
+   "ar": "ADMA 2026"
+  },
+  "fin": "2026-11-15",
+  "lien": "https://adma2026.github.io/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-16",
+  "vers": "specialite/donnees/"
+ },
+ "conference/aepshep-2026/": {
+  "nom": {
+   "fr": "AEPSHEP 2026",
+   "en": "AEPSHEP 2026",
+   "ar": "AEPSHEP 2026"
+  },
+  "fin": "2026-10-27",
+  "lien": "https://indico.cern.ch/event/1663642/",
+  "candidats": [
+   "specialite/instrumentation/",
+   "specialite/particules/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-15",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/afbc-2026/": {
+  "nom": {
+   "fr": "AFBC 2026",
+   "en": "AFBC 2026",
+   "ar": "AFBC 2026"
+  },
+  "fin": "2026-12-12",
+  "lien": "https://www.unsw.edu.au/business/our-research/research-centres-institutes/institute-of-global-finance/annual-australasian-finance-and-banking-conference/39th-australasian-finance-and-banking-conference",
+  "candidats": [
+   "specialite/banque/",
+   "domaine/finance/"
+  ],
+  "retiree_le": "2026-12-13",
+  "vers": "specialite/banque/"
+ },
+ "conference/aft-2026/": {
+  "nom": {
+   "fr": "AFT 2026",
+   "en": "AFT 2026",
+   "ar": "AFT 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://aft.ifca.ai/aft26/index.html",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/ai4eic-2026/": {
+  "nom": {
+   "fr": "AI4EIC 2026",
+   "en": "AI4EIC 2026",
+   "ar": "AI4EIC 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://indico.bnl.gov/event/33532/overview",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/aicif-2026/": {
+  "nom": {
+   "fr": "AICIF 2026",
+   "en": "AICIF 2026",
+   "ar": "AICIF 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://submit.confbay.com/conf/aicif2026",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "specialite/zakat-waqf/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/apbc-2026/": {
+  "nom": {
+   "fr": "APBC 2026",
+   "en": "APBC 2026",
+   "ar": "APBC 2026"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://www.apbc2026.com/home",
+  "candidats": [
+   "specialite/bioinformatique/",
+   "specialite/info-interdisciplinaire/",
+   "domaine/vie-sante/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-25",
+  "vers": "specialite/bioinformatique/"
+ },
+ "conference/aplas-2026/": {
+  "nom": {
+   "fr": "APLAS 2026",
+   "en": "APLAS 2026",
+   "ar": "APLAS 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://conf.researchr.org/track/aplas-atva-2026/aplas-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/apsec-2026/": {
+  "nom": {
+   "fr": "APSEC 2026",
+   "en": "APSEC 2026",
+   "ar": "APSEC 2026"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://conf.researchr.org/home/apsec-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-11",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/ase-2026/": {
+  "nom": {
+   "fr": "ASE 2026",
+   "en": "ASE 2026",
+   "ar": "ASE 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://conf.researchr.org/home/ase-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/ashg-2026/": {
+  "nom": {
+   "fr": "ASHG 2026",
+   "en": "ASHG 2026",
+   "ar": "ASHG 2026"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://www.ashg.org/annual-meeting-2026/",
+  "candidats": [
+   "specialite/bioinformatique/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-10-25",
+  "vers": "specialite/bioinformatique/"
+ },
+ "conference/asiacrypt-2026/": {
+  "nom": {
+   "fr": "ASIACRYPT 2026",
+   "en": "ASIACRYPT 2026",
+   "ar": "ASIACRYPT 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://asiacrypt.iacr.org/2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/securite/"
+ },
+ "conference/assets-2026/": {
+  "nom": {
+   "fr": "ASSETS 2026",
+   "en": "ASSETS 2026",
+   "ar": "ASSETS 2026"
+  },
+  "fin": "2026-10-28",
+  "lien": "https://assets26.sigaccess.org/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-29",
+  "vers": "specialite/ihm/"
+ },
+ "conference/astro-colibri-2026/": {
+  "nom": {
+   "fr": "Astro-COLIBRI 2026",
+   "en": "Astro-COLIBRI 2026",
+   "ar": "Astro-COLIBRI 2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://www.multimessenger-astrophysics.com",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/calcul-physique/",
+   "specialite/physique-generale/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/astro/"
+ },
+ "conference/ats-2026/": {
+  "nom": {
+   "fr": "ATS 2026",
+   "en": "ATS 2026",
+   "ar": "ATS 2026"
+  },
+  "fin": "2026-12-03",
+  "lien": "https://www.ats2026.tw/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-04",
+  "vers": "specialite/systemes/"
+ },
+ "conference/atva-2026/": {
+  "nom": {
+   "fr": "ATVA 2026",
+   "en": "ATVA 2026",
+   "ar": "ATVA 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/bangkok-school-on-2026/": {
+  "nom": {
+   "fr": "Bangkok School on Cosmology",
+   "en": "Bangkok School on Cosmology",
+   "ar": "Bangkok School on Cosmology"
+  },
+  "fin": "2026-12-12",
+  "lien": "https://indico.ictp.it/event/11129/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-07",
+  "vers": "specialite/astro/"
+ },
+ "conference/bbq2026/": {
+  "nom": {
+   "fr": "BBQ2026",
+   "en": "BBQ2026",
+   "ar": "BBQ2026"
+  },
+  "fin": "2026-11-27",
+  "lien": "https://sites.google.com/view/byron-bay-quantum-workshop/",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-24",
+  "vers": "specialite/quantique/"
+ },
+ "conference/bci-meeting-2027/": {
+  "nom": {
+   "fr": "BCI Meeting 2027",
+   "en": "BCI Meeting 2027",
+   "ar": "BCI Meeting 2027"
+  },
+  "fin": "2027-06-10",
+  "lien": "https://bcisociety.org/bci-meeting/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/bibm-2026/": {
+  "nom": {
+   "fr": "BIBM 2026",
+   "en": "BIBM 2026",
+   "ar": "BIBM 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://ieeebibm.org/BIBM2026/",
+  "candidats": [
+   "specialite/bioinformatique/",
+   "specialite/info-interdisciplinaire/",
+   "domaine/vie-sante/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/bioinformatique/"
+ },
+ "conference/bigdata-2026/": {
+  "nom": {
+   "fr": "BigData 2026",
+   "en": "BigData 2026",
+   "ar": "BigData 2026"
+  },
+  "fin": "2026-12-17",
+  "lien": "https://bigdataieee.org/BigData2026/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-18",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/bmvc-2026/": {
+  "nom": {
+   "fr": "BMVC 2026",
+   "en": "BMVC 2026",
+   "ar": "BMVC 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://bmvc2026.bmva.org/",
+  "candidats": [
+   "specialite/vision/",
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-27",
+  "vers": "specialite/vision/"
+ },
+ "conference/brics-agac-symposium-2026/": {
+  "nom": {
+   "fr": "BRICS-AGAC Symposium 2026",
+   "en": "BRICS-AGAC Symposium 2026",
+   "ar": "BRICS-AGAC Symposium 2026"
+  },
+  "fin": "2026-11-10",
+  "lien": "https://indico.itp.ac.cn/event/417/",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-07",
+  "vers": "specialite/astro/"
+ },
+ "conference/bttb-2027/": {
+  "nom": {
+   "fr": "BTTB 2027",
+   "en": "BTTB 2027",
+   "ar": "BTTB 2027"
+  },
+  "fin": "2027-04-16",
+  "lien": "https://indico.cern.ch/e/bttb15",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "conference/bttb15-2027/"
+ },
+ "conference/burton-2026/": {
+  "nom": {
+   "fr": "Burton 2026",
+   "en": "Burton 2026",
+   "ar": "Burton 2026"
+  },
+  "fin": "2026-11-07",
+  "lien": "https://business.columbia.edu/faculty/divisions/accounting/seminars/burton-accounting-conference",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-11-08",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/car-conference-2026/": {
+  "nom": {
+   "fr": "CAR Conference 2026",
+   "en": "CAR Conference 2026",
+   "ar": "CAR Conference 2026"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://www.caaa.ca/journals-and-research/contemporary-accounting-research-car",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-10-25",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/cardio-genomics-conference-2026/": {
+  "nom": {
+   "fr": "Cardio Genomics Conference 2026",
+   "en": "Cardio Genomics Conference 2026",
+   "ar": "Cardio Genomics Conference 2026"
+  },
+  "fin": "2026-12-05",
+  "lien": "https://esc365.escardio.org/event/2256",
+  "candidats": [
+   "specialite/medecine/",
+   "specialite/bioinformatique/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-06",
+  "vers": "specialite/medecine/"
+ },
+ "conference/ccn-2027/": {
+  "nom": {
+   "fr": "CCN 2027",
+   "en": "CCN 2027",
+   "ar": "CCN 2027"
+  },
+  "fin": "2027-07-29",
+  "lien": "https://2027.ccneuro.org/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/ccs-2026/": {
+  "nom": {
+   "fr": "CCS 2026",
+   "en": "CCS 2026",
+   "ar": "CCS 2026"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://www.sigsac.org/ccs/CCS2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-19",
+  "vers": "specialite/securite/"
+ },
+ "conference/cepc2026/": {
+  "nom": {
+   "fr": "CEPC2026",
+   "en": "CEPC2026",
+   "ar": "CEPC2026"
+  },
+  "fin": "2026-10-26",
+  "lien": "https://indico.ihep.ac.cn/event/28911/",
+  "candidats": [
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/ches-2026/": {
+  "nom": {
+   "fr": "CHES 2026",
+   "en": "CHES 2026",
+   "ar": "CHES 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://ches.iacr.org/2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/securite/"
+ },
+ "conference/cicai-2026/": {
+  "nom": {
+   "fr": "CICAI 2026",
+   "en": "CICAI 2026",
+   "ar": "CICAI 2026"
+  },
+  "fin": "2026-10-19",
+  "lien": "https://cicai.caai.cn/index.html",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-20",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/cigd-2026/": {
+  "nom": {
+   "fr": "CIGD 2026",
+   "en": "CIGD 2026",
+   "ar": "CIGD 2026"
+  },
+  "fin": "2026-11-01",
+  "lien": "https://www.afc-cca.com/assets/images/bibli/fichiers/CIGD_2026_Appel_Communications_VF-1-1.pdf",
+  "candidats": [
+   "specialite/gouvernance/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-11-02",
+  "vers": "specialite/gouvernance/"
+ },
+ "conference/cikm-2026/": {
+  "nom": {
+   "fr": "CIKM 2026",
+   "en": "CIKM 2026",
+   "ar": "CIKM 2026"
+  },
+  "fin": "2026-11-11",
+  "lien": "https://cikm2026.diag.uniroma1.it/",
+  "candidats": [
+   "specialite/donnees/",
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-12",
+  "vers": "specialite/donnees/"
+ },
+ "conference/cns-2027-2/": {
+  "nom": {
+   "fr": "CNS* 2027",
+   "en": "CNS* 2027",
+   "ar": "CNS* 2027"
+  },
+  "fin": "2027-07-14",
+  "lien": "https://www.cnsorg.org/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/cns-2027/": {
+  "nom": {
+   "fr": "CNS 2027",
+   "en": "CNS 2027",
+   "ar": "CNS 2027"
+  },
+  "fin": "2027-03-23",
+  "lien": "https://www.cogneurosociety.org/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/codes-isss-2026/": {
+  "nom": {
+   "fr": "CODES+ISSS 2026",
+   "en": "CODES+ISSS 2026",
+   "ar": "CODES+ISSS 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://esweek.org/codes_isss_cfp/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/systemes/"
+ },
+ "conference/collaboratecom-2026/": {
+  "nom": {
+   "fr": "CollaborateCom 2026",
+   "en": "CollaborateCom 2026",
+   "ar": "CollaborateCom 2026"
+  },
+  "fin": "2026-11-15",
+  "lien": "https://collaboratecom.eai-conferences.org/2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-16",
+  "vers": "specialite/ihm/"
+ },
+ "conference/colm-2026/": {
+  "nom": {
+   "fr": "COLM 2026",
+   "en": "COLM 2026",
+   "ar": "COLM 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://colmweb.org/",
+  "candidats": [
+   "specialite/langage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/langage/"
+ },
+ "conference/conext-2026/": {
+  "nom": {
+   "fr": "CoNEXT 2026",
+   "en": "CoNEXT 2026",
+   "ar": "CoNEXT 2026"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://conferences.sigcomm.org/co-next/2026/#!/home",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-11",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/coordinating-panel-for-advanced-detectors-2026/": {
+  "nom": {
+   "fr": "Coordinating Panel for Advanced Detectors Workshop: CPAD 2026",
+   "en": "Coordinating Panel for Advanced Detectors Workshop: CPAD 2026",
+   "ar": "Coordinating Panel for Advanced Detectors Workshop: CPAD 2026"
+  },
+  "fin": "2026-10-23",
+  "lien": "https://indico.global/event/17230",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-21",
+  "vers": "specialite/particules/"
+ },
+ "conference/corl-2026/": {
+  "nom": {
+   "fr": "CoRL 2026",
+   "en": "CoRL 2026",
+   "ar": "CoRL 2026"
+  },
+  "fin": "2026-11-12",
+  "lien": "https://www.corl.org/",
+  "candidats": [
+   "specialite/robotique/",
+   "specialite/ia-apprentissage/",
+   "domaine/ingenierie/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-13",
+  "vers": "specialite/robotique/"
+ },
+ "conference/cosmogravitas-2nd-international-conference-on-2026/": {
+  "nom": {
+   "fr": "CosmoGravitas; 2nd International Conference on Cosmology and Gravitation",
+   "en": "CosmoGravitas; 2nd International Conference on Cosmology and Gravitation",
+   "ar": "CosmoGravitas; 2nd International Conference on Cosmology and Gravitation"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://indico.narit.or.th/event/234/",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-17",
+  "vers": "specialite/astro/"
+ },
+ "conference/cosyne-2027/": {
+  "nom": {
+   "fr": "COSYNE 2027",
+   "en": "COSYNE 2027",
+   "ar": "COSYNE 2027"
+  },
+  "fin": "2027-03-16",
+  "lien": "https://www.cosyne.org/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/cscloud-2026/": {
+  "nom": {
+   "fr": "CSCloud 2026",
+   "en": "CSCloud 2026",
+   "ar": "CSCloud 2026"
+  },
+  "fin": "2026-12-21",
+  "lien": "https://www.cloud-conf.net/cscloud/2026/cscloud/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-22",
+  "vers": "specialite/securite/"
+ },
+ "conference/cscw-2026/": {
+  "nom": {
+   "fr": "CSCW 2026",
+   "en": "CSCW 2026",
+   "ar": "CSCW 2026"
+  },
+  "fin": "2026-10-14",
+  "lien": "https://cscw.acm.org/2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-15",
+  "vers": "specialite/ihm/"
+ },
+ "conference/dai-2026/": {
+  "nom": {
+   "fr": "DAI 2026",
+   "en": "DAI 2026",
+   "ar": "DAI 2026"
+  },
+  "fin": "2026-12-01",
+  "lien": "https://www.adai.ai/dai/2026/index.html",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/dfrws-apac-2026/": {
+  "nom": {
+   "fr": "DFRWS APAC 2026",
+   "en": "DFRWS APAC 2026",
+   "ar": "DFRWS APAC 2026"
+  },
+  "fin": "2026-10-22",
+  "lien": "https://dfrws.org/conferences/dfrws-apac-2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/securite/"
+ },
+ "conference/discrete-2026-10th-symposium-on-prospects-in-the/": {
+  "nom": {
+   "fr": "DISCRETE 2026 — 10th Symposium on Prospects in the Physics of Discrete Symmetries",
+   "en": "DISCRETE 2026 — 10th Symposium on Prospects in the Physics of Discrete Symmetries",
+   "ar": "DISCRETE 2026 — 10th Symposium on Prospects in the Physics of Discrete Symmetries"
+  },
+  "fin": "2026-11-17",
+  "lien": "https://conference.uniba.sk/e/discrete2026",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-14",
+  "vers": "specialite/particules/"
+ },
+ "conference/dsu-2026/": {
+  "nom": {
+   "fr": "DSU 2026",
+   "en": "DSU 2026",
+   "ar": "DSU 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://indico.global/event/16194/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/astro/"
+ },
+ "conference/ecas-2026/": {
+  "nom": {
+   "fr": "ECAS 2026",
+   "en": "ECAS 2026",
+   "ar": "ECAS 2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://www.bayes.citystgeorges.ac.uk/faculties-and-research/centres/cefarr/2026-early-career-accounting-scholars-conference",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-10-17",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/embc-2027/": {
+  "nom": {
+   "fr": "EMBC 2027",
+   "en": "EMBC 2027",
+   "ar": "EMBC 2027"
+  },
+  "fin": "2027-07-15",
+  "lien": "https://embc.embs.org/2027/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/emnlp-2026/": {
+  "nom": {
+   "fr": "EMNLP 2026",
+   "en": "EMNLP 2026",
+   "ar": "EMNLP 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://2026.emnlp.org/",
+  "candidats": [
+   "specialite/langage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/langage/"
+ },
+ "conference/emnlp-industry-track-2026/": {
+  "nom": {
+   "fr": "EMNLP (Industry Track) 2026",
+   "en": "EMNLP (Industry Track) 2026",
+   "ar": "EMNLP (Industry Track) 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://2026.emnlp.org/",
+  "candidats": [
+   "specialite/langage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/langage/"
+ },
+ "conference/emnlp-system-demonstrations-track-2026/": {
+  "nom": {
+   "fr": "EMNLP (System Demonstrations Track) 2026",
+   "en": "EMNLP (System Demonstrations Track) 2026",
+   "ar": "EMNLP (System Demonstrations Track) 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://2026.emnlp.org/",
+  "candidats": [
+   "specialite/langage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/langage/"
+ },
+ "conference/emsoft-2026/": {
+  "nom": {
+   "fr": "EMSOFT 2026",
+   "en": "EMSOFT 2026",
+   "ar": "EMSOFT 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://esweek.org/emsoft/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/esc-2026/": {
+  "nom": {
+   "fr": "ESC 2026",
+   "en": "ESC 2026",
+   "ar": "ESC 2026"
+  },
+  "fin": "2026-10-22",
+  "lien": "https://esc.infn.it/",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-12",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/esc-digital-ai-summit-2026/": {
+  "nom": {
+   "fr": "ESC Digital & AI Summit 2026",
+   "en": "ESC Digital & AI Summit 2026",
+   "ar": "ESC Digital & AI Summit 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://www.escardio.org/Congresses-Events/ESC-Digital-AI-Summit",
+  "candidats": [
+   "specialite/medecine/",
+   "specialite/bioinformatique/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-11-14",
+  "vers": "specialite/medecine/"
+ },
+ "conference/esem-2026/": {
+  "nom": {
+   "fr": "ESEM 2026",
+   "en": "ESEM 2026",
+   "ar": "ESEM 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://conf.researchr.org/home/eseiw-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/fifc-2026/": {
+  "nom": {
+   "fr": "FIFC 2026",
+   "en": "FIFC 2026",
+   "ar": "FIFC 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://fifcsa.co.za/",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "specialite/aaoifi-charia/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/flavor-lhc-in-2026/": {
+  "nom": {
+   "fr": "Flavor@LHC in Orsay",
+   "en": "Flavor@LHC in Orsay",
+   "ar": "Flavor@LHC in Orsay"
+  },
+  "fin": "2026-12-03",
+  "lien": "https://indico.ijclab.in2p3.fr/event/14191",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-04",
+  "vers": "specialite/particules/"
+ },
+ "conference/fma-2026/": {
+  "nom": {
+   "fr": "FMA 2026",
+   "en": "FMA 2026",
+   "ar": "FMA 2026"
+  },
+  "fin": "2026-10-17",
+  "lien": "https://www.fma.org/",
+  "candidats": [
+   "specialite/finance-generale/",
+   "domaine/finance/"
+  ],
+  "retiree_le": "2026-10-18",
+  "vers": "specialite/finance-generale/"
+ },
+ "conference/focs-2026/": {
+  "nom": {
+   "fr": "FOCS 2026",
+   "en": "FOCS 2026",
+   "ar": "FOCS 2026"
+  },
+  "fin": "2026-11-11",
+  "lien": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
+  "candidats": [
+   "specialite/theorie/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-12",
+  "vers": "specialite/theorie/"
+ },
+ "conference/foura-2026/": {
+  "nom": {
+   "fr": "FourA 2026",
+   "en": "FourA 2026",
+   "ar": "FourA 2026"
+  },
+  "fin": "2026-11-28",
+  "lien": "https://www.foura.org",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-11-29",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/fpt-2026/": {
+  "nom": {
+   "fr": "FPT 2026",
+   "en": "FPT 2026",
+   "ar": "FPT 2026"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://fpt2026.uark.edu",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-11",
+  "vers": "specialite/systemes/"
+ },
+ "conference/frontiers-in-scaling-superconducting-quantum-2026/": {
+  "nom": {
+   "fr": "Frontiers in Scaling Superconducting Quantum Computing 2026",
+   "en": "Frontiers in Scaling Superconducting Quantum Computing 2026",
+   "ar": "Frontiers in Scaling Superconducting Quantum Computing 2026"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://www.sissa.it/quantumaimeeting",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-19",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/german-fcc-ee-workshop-2026/": {
+  "nom": {
+   "fr": "German FCC-ee Workshop 2026",
+   "en": "German FCC-ee Workshop 2026",
+   "ar": "German FCC-ee Workshop 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://indico.desy.de/event/54602/",
+  "candidats": [
+   "specialite/instrumentation/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-03",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/globecom-2026/": {
+  "nom": {
+   "fr": "GLOBECOM 2026",
+   "en": "GLOBECOM 2026",
+   "ar": "GLOBECOM 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://globecom2026.ieee-globecom.org/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/hepftxxxviii-2026/": {
+  "nom": {
+   "fr": "HEPFTXXXVIII 2026",
+   "en": "HEPFTXXXVIII 2026",
+   "ar": "HEPFTXXXVIII 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://indico.ihep.su/e/hepftXXXVIII",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-25",
+  "vers": "specialite/astro/"
+ },
+ "conference/hepmad26-16th-high-energy-physics-conference-2026/": {
+  "nom": {
+   "fr": "HEPMAD26 — 16th High-Energy Physics Conference Antananarivo - Madagascar",
+   "en": "HEPMAD26 — 16th High-Energy Physics Conference Antananarivo - Madagascar",
+   "ar": "HEPMAD26 — 16th High-Energy Physics Conference Antananarivo - Madagascar"
+  },
+  "fin": "2026-10-31",
+  "lien": "https://www.lupm.in2p3.fr/users/qcd/hepmad26/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "specialite/astro/"
+ },
+ "conference/hf-hnc-2026/": {
+  "nom": {
+   "fr": "HF-HNC 2026",
+   "en": "HF-HNC 2026",
+   "ar": "HF-HNC 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://indico.cern.ch/event/1620073/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "specialite/particules/"
+ },
+ "conference/hkust-ars-2026/": {
+  "nom": {
+   "fr": "HKUST ARS 2026",
+   "en": "HKUST ARS 2026",
+   "ar": "HKUST ARS 2026"
+  },
+  "fin": "2026-12-15",
+  "lien": "https://acct.hkust.edu.hk/research/research-symposium/2026symposium",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/horizons-in-quantum-2027/": {
+  "nom": {
+   "fr": "Horizons in Quantum Gravity",
+   "en": "Horizons in Quantum Gravity",
+   "ar": "Horizons in Quantum Gravity"
+  },
+  "fin": "2027-10-28",
+  "lien": "https://www.kitp.ucsb.edu/activities/pathintegrals-c27",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "conference/kitp-program-horizons-in-quantum-2027/"
+ },
+ "conference/hotnets-2026/": {
+  "nom": {
+   "fr": "HotNets 2026",
+   "en": "HotNets 2026",
+   "ar": "HotNets 2026"
+  },
+  "fin": "2026-11-17",
+  "lien": "https://conferences.sigcomm.org/hotnets/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-18",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/hpcc-2026/": {
+  "nom": {
+   "fr": "HPCC 2026",
+   "en": "HPCC 2026",
+   "ar": "HPCC 2026"
+  },
+  "fin": "2026-11-02",
+  "lien": "https://ieee-hyper-intelligence.org/2026/hpcc/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-03",
+  "vers": "specialite/systemes/"
+ },
+ "conference/humanoids-2026/": {
+  "nom": {
+   "fr": "Humanoids 2026",
+   "en": "Humanoids 2026",
+   "ar": "Humanoids 2026"
+  },
+  "fin": "2026-12-09",
+  "lien": "https://2026.ieee-humanoids.org/",
+  "candidats": [
+   "specialite/robotique/",
+   "domaine/ingenierie/"
+  ],
+  "retiree_le": "2026-12-10",
+  "vers": "specialite/robotique/"
+ },
+ "conference/ica3pp-2026/": {
+  "nom": {
+   "fr": "ICA3PP 2026",
+   "en": "ICA3PP 2026",
+   "ar": "ICA3PP 2026"
+  },
+  "fin": "2026-10-28",
+  "lien": "https://hpcn.exeter.ac.uk/ica3pp2026/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-29",
+  "vers": "specialite/systemes/"
+ },
+ "conference/icact-2026/": {
+  "nom": {
+   "fr": "ICACT 2026",
+   "en": "ICACT 2026",
+   "ar": "ICACT 2026"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://icact.nsbm.ac.lk/",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-19",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/icaif-2026/": {
+  "nom": {
+   "fr": "ICAIF 2026",
+   "en": "ICAIF 2026",
+   "ar": "ICAIF 2026"
+  },
+  "fin": "2026-11-17",
+  "lien": "https://icaif2026.org/index.html",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-18",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/icc-2026/": {
+  "nom": {
+   "fr": "ICC 2026",
+   "en": "ICC 2026",
+   "ar": "ICC 2026"
+  },
+  "fin": "2026-12-15",
+  "lien": "https://www.iccindia.in/",
+  "candidats": [
+   "specialite/matiere-condensee/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-13",
+  "vers": "specialite/matiere-condensee/"
+ },
+ "conference/iccad-2026/": {
+  "nom": {
+   "fr": "ICCAD 2026",
+   "en": "ICCAD 2026",
+   "ar": "ICCAD 2026"
+  },
+  "fin": "2026-11-12",
+  "lien": "https://iccad.com/2026",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-13",
+  "vers": "specialite/systemes/"
+ },
+ "conference/iccd-2026/": {
+  "nom": {
+   "fr": "ICCD 2026",
+   "en": "ICCD 2026",
+   "ar": "ICCD 2026"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://www.iccd-conf.com/2026/home.html",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-19",
+  "vers": "specialite/systemes/"
+ },
+ "conference/icdm-2026/": {
+  "nom": {
+   "fr": "ICDM 2026",
+   "en": "ICDM 2026",
+   "ar": "ICDM 2026"
+  },
+  "fin": "2026-11-15",
+  "lien": "https://icdm2026.neu.edu.cn/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-16",
+  "vers": "specialite/donnees/"
+ },
+ "conference/iceccs-2026/": {
+  "nom": {
+   "fr": "ICECCS 2026",
+   "en": "ICECCS 2026",
+   "ar": "ICECCS 2026"
+  },
+  "fin": "2026-11-24",
+  "lien": "https://formal-analysis.com/iceccs/2026/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-25",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/icfem-2026/": {
+  "nom": {
+   "fr": "ICFEM 2026",
+   "en": "ICFEM 2026",
+   "ar": "ICFEM 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://icfem2026.github.io/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-21",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/icics-2026/": {
+  "nom": {
+   "fr": "ICICS 2026",
+   "en": "ICICS 2026",
+   "ar": "ICICS 2026"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://sulab-sever.u-aizu.ac.jp/icics2026/cfp.html",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-31",
+  "vers": "specialite/securite/"
+ },
+ "conference/icife-2026/": {
+  "nom": {
+   "fr": "ICIFE 2026",
+   "en": "ICIFE 2026",
+   "ar": "ICIFE 2026"
+  },
+  "fin": "2026-11-30",
+  "lien": "https://www.hbku.edu.qa/en/CIS-ICIFE2026",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/icmi-2026/": {
+  "nom": {
+   "fr": "ICMI 2026",
+   "en": "ICMI 2026",
+   "ar": "ICMI 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://icmi.acm.org/2026/call-for-papers/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/ihm/"
+ },
+ "conference/icmla-2026/": {
+  "nom": {
+   "fr": "ICMLA 2026",
+   "en": "ICMLA 2026",
+   "ar": "ICMLA 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://www.icmla-conference.org/icmla26/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/icnp-2026/": {
+  "nom": {
+   "fr": "ICNP 2026",
+   "en": "ICNP 2026",
+   "ar": "ICNP 2026"
+  },
+  "fin": "2026-10-08",
+  "lien": "https://icnp26.cs.ucr.edu/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-09",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/iconip-2026/": {
+  "nom": {
+   "fr": "ICONIP 2026",
+   "en": "ICONIP 2026",
+   "ar": "ICONIP 2026"
+  },
+  "fin": "2026-11-27",
+  "lien": "https://www.iconip2026.org/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-28",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/icpads-2026/": {
+  "nom": {
+   "fr": "ICPADS 2026",
+   "en": "ICPADS 2026",
+   "ar": "ICPADS 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://www.cloud-conf.net/icpads2026",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-27",
+  "vers": "specialite/systemes/"
+ },
+ "conference/icppa-2026/": {
+  "nom": {
+   "fr": "ICPPA-2026",
+   "en": "ICPPA-2026",
+   "ar": "ICPPA-2026"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://indico.particle.mephi.ru/e/ICPPA2026",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/instrumentation/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-28",
+  "vers": "specialite/astro/"
+ },
+ "conference/icsibf-2026/": {
+  "nom": {
+   "fr": "ICSIBF 2026",
+   "en": "ICSIBF 2026",
+   "ar": "ICSIBF 2026"
+  },
+  "fin": "2026-12-09",
+  "lien": "https://icsibf.uob.edu.bh/",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "specialite/aaoifi-charia/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-12-10",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/icsoc-2026/": {
+  "nom": {
+   "fr": "ICSOC 2026",
+   "en": "ICSOC 2026",
+   "ar": "ICSOC 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://icsoc2026.it.p.lodz.pl/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/ictai-2026/": {
+  "nom": {
+   "fr": "ICTAI 2026",
+   "en": "ICTAI 2026",
+   "ar": "ICTAI 2026"
+  },
+  "fin": "2026-11-04",
+  "lien": "https://ictai.computer.org/2026/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-05",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/icts-meeting-on-magnetic-fields-in-the-primordial-2026/": {
+  "nom": {
+   "fr": "ICTS meeting on Magnetic fields in the primordial universe",
+   "en": "ICTS meeting on Magnetic fields in the primordial universe",
+   "ar": "ICTS meeting on Magnetic fields in the primordial universe"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://www.icts.res.in/discussion-meeting/MFPU2026",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/astro/"
+ },
+ "conference/icvrv-2026/": {
+  "nom": {
+   "fr": "ICVRV 2026",
+   "en": "ICVRV 2026",
+   "ar": "ICVRV 2026"
+  },
+  "fin": "2026-12-20",
+  "lien": "https://icvrv2026.aconf.org/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-21",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/ieee-ner-2027/": {
+  "nom": {
+   "fr": "IEEE NER 2027",
+   "en": "IEEE NER 2027",
+   "ar": "IEEE NER 2027"
+  },
+  "fin": "2027-09-10",
+  "lien": "https://www.embs.org/event/13th-international-conference-on-neural-engineering-ner/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/ieee-photonics-conference-2026/": {
+  "nom": {
+   "fr": "IEEE Photonics Conference 2026 (IPC)",
+   "en": "IEEE Photonics Conference 2026 (IPC)",
+   "ar": "IEEE Photonics Conference 2026 (IPC)"
+  },
+  "fin": "2026-11-12",
+  "lien": "https://ieee-ipc.org/",
+  "candidats": [
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-09",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/ieee-vis-2026/": {
+  "nom": {
+   "fr": "IEEE VIS 2026",
+   "en": "IEEE VIS 2026",
+   "ar": "IEEE VIS 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://ieeevis.org/year/2026/welcome",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-14",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/ifn-ksa-2026/": {
+  "nom": {
+   "fr": "IFN KSA 2026",
+   "en": "IFN KSA 2026",
+   "ar": "IFN KSA 2026"
+  },
+  "fin": "2026-11-22",
+  "lien": "https://redmoneyevents.com/event/ifnksa2026/",
+  "candidats": [
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-11-23",
+  "vers": "specialite/banque-islamique/"
+ },
+ "conference/ifn-kuwait-2026/": {
+  "nom": {
+   "fr": "IFN Kuwait 2026",
+   "en": "IFN Kuwait 2026",
+   "ar": "IFN Kuwait 2026"
+  },
+  "fin": "2026-11-24",
+  "lien": "https://redmoneyevents.com/event/ifnkuwait2026/",
+  "candidats": [
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-11-25",
+  "vers": "specialite/banque-islamique/"
+ },
+ "conference/ifn-pakistan-2026/": {
+  "nom": {
+   "fr": "IFN Pakistan 2026",
+   "en": "IFN Pakistan 2026",
+   "ar": "IFN Pakistan 2026"
+  },
+  "fin": "2026-10-28",
+  "lien": "https://redmoneyevents.com/event/ifnpakistan2026/",
+  "candidats": [
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-29",
+  "vers": "specialite/banque-islamique/"
+ },
+ "conference/ifn-turkiye-2026/": {
+  "nom": {
+   "fr": "IFN Türkiye 2026",
+   "en": "IFN Türkiye 2026",
+   "ar": "IFN Türkiye 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://redmoneyevents.com/event/ifnturkiye2026/",
+  "candidats": [
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-11-27",
+  "vers": "specialite/banque-islamique/"
+ },
+ "conference/iisfc-2026/": {
+  "nom": {
+   "fr": "IISFC 2026",
+   "en": "IISFC 2026",
+   "ar": "IISFC 2026"
+  },
+  "fin": "2026-11-03",
+  "lien": "https://www.iisfc2026.com/",
+  "candidats": [
+   "specialite/economie-islamique/",
+   "specialite/sukuk/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-11-04",
+  "vers": "specialite/economie-islamique/"
+ },
+ "conference/ijcnlp-2026/": {
+  "nom": {
+   "fr": "IJCNLP 2026",
+   "en": "IJCNLP 2026",
+   "ar": "IJCNLP 2026"
+  },
+  "fin": "2026-11-08",
+  "lien": "https://2026.aaclnet.org/",
+  "candidats": [
+   "specialite/langage/",
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-09",
+  "vers": "specialite/langage/"
+ },
+ "conference/imc-2026/": {
+  "nom": {
+   "fr": "IMC 2026",
+   "en": "IMC 2026",
+   "ar": "IMC 2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://conferences.sigcomm.org/imc/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-17",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/imwut-ubicomp-iswc-2026/": {
+  "nom": {
+   "fr": "IMWUT (Ubicomp/ISWC) 2026",
+   "en": "IMWUT (Ubicomp/ISWC) 2026",
+   "ar": "IMWUT (Ubicomp/ISWC) 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://www.ubicomp.org/ubicomp-iswc-2026/imwut-papers/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/ihm/"
+ },
+ "conference/indocrypt-2026/": {
+  "nom": {
+   "fr": "INDOCRYPT 2026",
+   "en": "INDOCRYPT 2026",
+   "ar": "INDOCRYPT 2026"
+  },
+  "fin": "2026-12-16",
+  "lien": "https://indocrypt2026.cdacb.in/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-17",
+  "vers": "specialite/securite/"
+ },
+ "conference/inlg-2026/": {
+  "nom": {
+   "fr": "INLG 2026",
+   "en": "INLG 2026",
+   "ar": "INLG 2026"
+  },
+  "fin": "2026-10-21",
+  "lien": "https://2026.inlgmeeting.org/",
+  "candidats": [
+   "specialite/langage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-22",
+  "vers": "specialite/langage/"
+ },
+ "conference/inscrypt-2026/": {
+  "nom": {
+   "fr": "INSCRYPT 2026",
+   "en": "INSCRYPT 2026",
+   "ar": "INSCRYPT 2026"
+  },
+  "fin": "2026-11-09",
+  "lien": "https://inscrypt2026.comp.polyu.edu.hk",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "specialite/securite/"
+ },
+ "conference/international-workshop-on-baryon-and-lepton-2026/": {
+  "nom": {
+   "fr": "International Workshop on Baryon and Lepton Number Violation (BLV2026)",
+   "en": "International Workshop on Baryon and Lepton Number Violation (BLV2026)",
+   "ar": "International Workshop on Baryon and Lepton Number Violation (BLV2026)"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://indico.wlab.yale.edu/event/906/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/particules/"
+ },
+ "conference/iocsym2026/": {
+  "nom": {
+   "fr": "IOCSYM2026",
+   "en": "IOCSYM2026",
+   "ar": "IOCSYM2026"
+  },
+  "fin": "2026-10-22",
+  "lien": "https://sciforum.net/event/IOCSYM2026",
+  "candidats": [
+   "specialite/physique-theorique/",
+   "specialite/particules/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-21",
+  "vers": "specialite/physique-theorique/"
+ },
+ "conference/iqt-2026/": {
+  "nom": {
+   "fr": "IQT Korea",
+   "en": "IQT Korea",
+   "ar": "IQT Korea"
+  },
+  "fin": "2026-11-27",
+  "lien": "https://iqtevent.com",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-26",
+  "vers": "specialite/quantique/"
+ },
+ "conference/isaac-2026/": {
+  "nom": {
+   "fr": "ISAAC 2026",
+   "en": "ISAAC 2026",
+   "ar": "ISAAC 2026"
+  },
+  "fin": "2026-12-09",
+  "lien": "https://www.algo-door.com/isaac2026/index.html",
+  "candidats": [
+   "specialite/theorie/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-10",
+  "vers": "specialite/theorie/"
+ },
+ "conference/isc-2026/": {
+  "nom": {
+   "fr": "ISC 2026",
+   "en": "ISC 2026",
+   "ar": "ISC 2026"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://isc2026.github.io/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-31",
+  "vers": "specialite/securite/"
+ },
+ "conference/ismar-2026/": {
+  "nom": {
+   "fr": "ISMAR 2026",
+   "en": "ISMAR 2026",
+   "ar": "ISMAR 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://www.ieeeismar.net/2026/",
+  "candidats": [
+   "specialite/graphisme/",
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/ismrm-2027/": {
+  "nom": {
+   "fr": "ISMRM 2027",
+   "en": "ISMRM 2027",
+   "ar": "ISMRM 2027"
+  },
+  "fin": "2027-05-13",
+  "lien": "https://www.ismrm.org/27m/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/ispa-2026/": {
+  "nom": {
+   "fr": "ISPA 2026",
+   "en": "ISPA 2026",
+   "ar": "ISPA 2026"
+  },
+  "fin": "2026-12-31",
+  "lien": "https://ieee-ai-for-science.org/2026/ispa/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2027-01-01",
+  "vers": "specialite/systemes/"
+ },
+ "conference/iss-2026/": {
+  "nom": {
+   "fr": "ISS 2026",
+   "en": "ISS 2026",
+   "ar": "ISS 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://iss.acm.org/2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-27",
+  "vers": "specialite/ihm/"
+ },
+ "conference/iss-summer-round-2026/": {
+  "nom": {
+   "fr": "ISS (Summer round) 2026",
+   "en": "ISS (Summer round) 2026",
+   "ar": "ISS (Summer round) 2026"
+  },
+  "fin": "2026-11-26",
+  "lien": "https://iss.acm.org/2026/authors/papers/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-27",
+  "vers": "specialite/ihm/"
+ },
+ "conference/issre-2026/": {
+  "nom": {
+   "fr": "ISSRE 2026",
+   "en": "ISSRE 2026",
+   "ar": "ISSRE 2026"
+  },
+  "fin": "2026-10-23",
+  "lien": "https://cyprusconferences.org/issre2026/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-24",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/issta-2026/": {
+  "nom": {
+   "fr": "ISSTA 2026",
+   "en": "ISSTA 2026",
+   "ar": "ISSTA 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://conf.researchr.org/home/issta-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/iswc-2026/": {
+  "nom": {
+   "fr": "ISWC 2026",
+   "en": "ISWC 2026",
+   "ar": "ISWC 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://iswc2026.semanticweb.org/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/donnees/"
+ },
+ "conference/iswc-notes-brief-2026/": {
+  "nom": {
+   "fr": "ISWC Notes & Brief 2026",
+   "en": "ISWC Notes & Brief 2026",
+   "ar": "ISWC Notes & Brief 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://www.ubicomp.org/ubicomp-iswc-2026/authors/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/ihm/"
+ },
+ "conference/itc-2026/": {
+  "nom": {
+   "fr": "ITC 2026",
+   "en": "ITC 2026",
+   "ar": "ITC 2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://www.itctestweek.org/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-17",
+  "vers": "specialite/systemes/"
+ },
+ "conference/j-peaks-partnership-workshop-probing-gravity-2026/": {
+  "nom": {
+   "fr": "J-Peaks Partnership Workshop \"Probing gravity through table-top experiments\"",
+   "en": "J-Peaks Partnership Workshop \"Probing gravity through table-top experiments\"",
+   "ar": "J-Peaks Partnership Workshop \"Probing gravity through table-top experiments\""
+  },
+  "fin": "2026-12-15",
+  "lien": "https://www.oist.jp/conference/gravity-quantum-oist-2026",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/astro/"
+ },
+ "conference/juliacon-local-tokyo-2026/": {
+  "nom": {
+   "fr": "JuliaCon Local Tokyo 2026",
+   "en": "JuliaCon Local Tokyo 2026",
+   "ar": "JuliaCon Local Tokyo 2026"
+  },
+  "fin": "2026-12-05",
+  "lien": "https://juliacon.org/local/tokyo2026/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/calcul-physique/",
+   "specialite/matiere-condensee/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/particules/"
+ },
+ "conference/kias-cosmology-wokshop-2026/": {
+  "nom": {
+   "fr": "KIAS Cosmology Wokshop 2026",
+   "en": "KIAS Cosmology Wokshop 2026",
+   "ar": "KIAS Cosmology Wokshop 2026"
+  },
+  "fin": "2026-11-07",
+  "lien": "https://symposia.kias.re.kr/cosmology2026",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-02",
+  "vers": "specialite/astro/"
+ },
+ "conference/laces-2026-lezioni-avanzate-di-campi-e-stringhe/": {
+  "nom": {
+   "fr": "LACES 2026 — Lezioni Avanzate di Campi e Stringhe - Advanced lectures on Fields and Strings",
+   "en": "LACES 2026 — Lezioni Avanzate di Campi e Stringhe - Advanced lectures on Fields and Strings",
+   "ar": "LACES 2026 — Lezioni Avanzate di Campi e Stringhe - Advanced lectures on Fields and Strings"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://www.ggi.infn.it/single-school.php?id=566",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/physique-theorique/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-24",
+  "vers": "specialite/particules/"
+ },
+ "conference/lcn-2026/": {
+  "nom": {
+   "fr": "LCN 2026",
+   "en": "LCN 2026",
+   "ar": "LCN 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://www.ieeelcn.org/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/lcws2026/": {
+  "nom": {
+   "fr": "LCWS2026",
+   "en": "LCWS2026",
+   "ar": "LCWS2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://agenda.linearcollider.org/e/lcws2026",
+  "candidats": [
+   "specialite/instrumentation/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "specialite/instrumentation/"
+ },
+ "conference/lidine-2026/": {
+  "nom": {
+   "fr": "LIDINE 2026",
+   "en": "LIDINE 2026",
+   "ar": "LIDINE 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://indico.nikhef.nl/event/7584/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/instrumentation/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-07",
+  "vers": "specialite/astro/"
+ },
+ "conference/log-2026/": {
+  "nom": {
+   "fr": "LOG 2026",
+   "en": "LOG 2026",
+   "ar": "LOG 2026"
+  },
+  "fin": "2026-11-22",
+  "lien": "https://logconference.org/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-23",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/loop-the-loop-2026-feynman-calculus-and-its/": {
+  "nom": {
+   "fr": "Loop-the-Loop 2026 — Feynman Calculus and its Applications to Gravity and Particle Physics",
+   "en": "Loop-the-Loop 2026 — Feynman Calculus and its Applications to Gravity and Particle Physics",
+   "ar": "Loop-the-Loop 2026 — Feynman Calculus and its Applications to Gravity and Particle Physics"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://indico.sns.it/e/loop-the-loop-2026",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-17",
+  "vers": "specialite/astro/"
+ },
+ "conference/machine-learning-physics-across-scales-from-2026/": {
+  "nom": {
+   "fr": "Machine Learning Physics across Scales: From Elementary Particles to the Universe",
+   "en": "Machine Learning Physics across Scales: From Elementary Particles to the Universe",
+   "ar": "Machine Learning Physics across Scales: From Elementary Particles to the Universe"
+  },
+  "fin": "2026-12-03",
+  "lien": "https://indico2.riken.jp/event/5793/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/calcul-physique/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/particules/"
+ },
+ "conference/marg-2026/": {
+  "nom": {
+   "fr": "MARG 2026",
+   "en": "MARG 2026",
+   "ar": "MARG 2026"
+  },
+  "fin": "2026-11-06",
+  "lien": "https://www.conftool.com/marg2026",
+  "candidats": [
+   "specialite/compta-gestion/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-11-07",
+  "vers": "specialite/compta-gestion/"
+ },
+ "conference/masters-cca-2026/": {
+  "nom": {
+   "fr": "Masters CCA 2026",
+   "en": "Masters CCA 2026",
+   "ar": "Masters CCA 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://www.afc-cca.com/assets/images/bibli/fichiers/Workshop-X-France-Master-CCA-Perpignan-3-et-4-decembre-20261.pdf",
+  "candidats": [
+   "specialite/compta-generale/",
+   "specialite/audit/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/miccai-2026/": {
+  "nom": {
+   "fr": "MICCAI 2026",
+   "en": "MICCAI 2026",
+   "ar": "MICCAI 2026"
+  },
+  "fin": "2026-10-08",
+  "lien": "https://conferences.miccai.org/2026/en/default.asp",
+  "candidats": [
+   "specialite/medecine/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-10-09",
+  "vers": "specialite/medecine/"
+ },
+ "conference/micro-2026/": {
+  "nom": {
+   "fr": "MICRO 2026",
+   "en": "MICRO 2026",
+   "ar": "MICRO 2026"
+  },
+  "fin": "2026-11-04",
+  "lien": "https://microarch.org/micro59/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-05",
+  "vers": "specialite/systemes/"
+ },
+ "conference/middleware-2026/": {
+  "nom": {
+   "fr": "Middleware 2026",
+   "en": "Middleware 2026",
+   "ar": "Middleware 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://middleware-conf.github.io/2026/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-19",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/mitp-topical-workshop-critical-stability-of-few-2026/": {
+  "nom": {
+   "fr": "MITP Topical Workshop: Critical Stability of Few-Body Quantum Systems",
+   "en": "MITP Topical Workshop: Critical Stability of Few-Body Quantum Systems",
+   "ar": "MITP Topical Workshop: Critical Stability of Few-Body Quantum Systems"
+  },
+  "fin": "2026-10-23",
+  "lien": "https://indico.mitp.uni-mainz.de/event/458/",
+  "candidats": [
+   "specialite/matiere-condensee/",
+   "specialite/nucleaire/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-20",
+  "vers": "specialite/matiere-condensee/"
+ },
+ "conference/ml4ps-2026/": {
+  "nom": {
+   "fr": "ML4PS 2026",
+   "en": "ML4PS 2026",
+   "ar": "ML4PS 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://ml4physicalsciences.github.io/2026/",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/mmasia-2026/": {
+  "nom": {
+   "fr": "MMAsia 2026",
+   "en": "MMAsia 2026",
+   "ar": "MMAsia 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://www.mmasia2026.org/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-19",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/mobicom-2026/": {
+  "nom": {
+   "fr": "MobiCom 2026",
+   "en": "MobiCom 2026",
+   "ar": "MobiCom 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://sigmobile.org/mobicom/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/mobihoc-2026/": {
+  "nom": {
+   "fr": "MobiHoc 2026",
+   "en": "MobiHoc 2026",
+   "ar": "MobiHoc 2026"
+  },
+  "fin": "2026-11-25",
+  "lien": "https://www.sigmobile.org/mobihoc/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-26",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/modav-ica-2026/": {
+  "nom": {
+   "fr": "MODAV-ICA 2026",
+   "en": "MODAV-ICA 2026",
+   "ar": "MODAV-ICA 2026"
+  },
+  "fin": "2026-10-17",
+  "lien": "https://www.modav.org.tr/",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-10-18",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/models-2026/": {
+  "nom": {
+   "fr": "MoDELS 2026",
+   "en": "MoDELS 2026",
+   "ar": "MoDELS 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://conf.researchr.org/home/models-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/msn-2026/": {
+  "nom": {
+   "fr": "MSN 2026",
+   "en": "MSN 2026",
+   "ar": "MSN 2026"
+  },
+  "fin": "2026-12-20",
+  "lien": "https://ieee-msn.org/2026",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-21",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/mswim-2026/": {
+  "nom": {
+   "fr": "MSWiM 2026",
+   "en": "MSWiM 2026",
+   "ar": "MSWiM 2026"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://mswimconf.com/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-30",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/nbs-ai-for-finance-2026/": {
+  "nom": {
+   "fr": "NBS AI for Finance 2026",
+   "en": "NBS AI for Finance 2026",
+   "ar": "NBS AI for Finance 2026"
+  },
+  "fin": "2026-11-21",
+  "lien": "https://event.ntu.edu.sg/call-for-papers-ai-for-finance-2026",
+  "candidats": [
+   "specialite/fintech/",
+   "domaine/finance/"
+  ],
+  "retiree_le": "2026-11-22",
+  "vers": "specialite/fintech/"
+ },
+ "conference/ncmmsc-2026/": {
+  "nom": {
+   "fr": "NCMMSC 2026",
+   "en": "NCMMSC 2026",
+   "ar": "NCMMSC 2026"
+  },
+  "fin": "2026-11-08",
+  "lien": "https://www.ncmmsc.org.cn/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-09",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/neurips-2026-2/": {
+  "nom": {
+   "fr": "NeurIPS 2026",
+   "en": "NeurIPS 2026",
+   "ar": "NeurIPS 2026"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://neurips.cc/Conferences/2026",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "specialite/robotique/",
+   "domaine/informatique/",
+   "domaine/ingenierie/"
+  ],
+  "retiree_le": "2026-12-07",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/neurips-2026/": {
+  "nom": {
+   "fr": "NeurIPS 2026",
+   "en": "NeurIPS 2026",
+   "ar": "NeurIPS 2026"
+  },
+  "fin": "2026-12-12",
+  "lien": "https://neurips.cc/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "specialite/robotique/",
+   "domaine/informatique/",
+   "domaine/ingenierie/"
+  ],
+  "retiree_le": "2026-12-13",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/neuroscience-2027/": {
+  "nom": {
+   "fr": "Neuroscience 2027",
+   "en": "Neuroscience 2027",
+   "ar": "Neuroscience 2027"
+  },
+  "fin": "2027-10-27",
+  "lien": "https://www.sfn.org/meetings/past-and-future-sfn-meetings",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/neutrino-geoscience-2026-and-2026-fall-school-on/": {
+  "nom": {
+   "fr": "Neutrino Geoscience 2026 and 2026 Fall School on Interdisciplinary Neutrino Science",
+   "en": "Neutrino Geoscience 2026 and 2026 Fall School on Interdisciplinary Neutrino Science",
+   "ar": "Neutrino Geoscience 2026 and 2026 Fall School on Interdisciplinary Neutrino Science"
+  },
+  "fin": "2026-11-19",
+  "lien": "https://ifcen.sysu.edu.cn/nu-geoscience2026/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/instrumentation/",
+   "specialite/physique-generale/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-12",
+  "vers": "specialite/particules/"
+ },
+ "conference/nice-2027/": {
+  "nom": {
+   "fr": "NICE 2027",
+   "en": "NICE 2027",
+   "ar": "NICE 2027"
+  },
+  "fin": "2027-04-09",
+  "lien": "https://niceworkshop.org/nice-2027/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/nlpcc-2026/": {
+  "nom": {
+   "fr": "NLPCC 2026",
+   "en": "NLPCC 2026",
+   "ar": "NLPCC 2026"
+  },
+  "fin": "2026-11-05",
+  "lien": "https://tcci.ccf.org.cn/conference/2026/",
+  "candidats": [
+   "specialite/langage/",
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-06",
+  "vers": "specialite/langage/"
+ },
+ "conference/nnn26-2026/": {
+  "nom": {
+   "fr": "NNN26 2026",
+   "en": "NNN26 2026",
+   "ar": "NNN26 2026"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://indico.neutrino.or.kr/event/514/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-29",
+  "vers": "specialite/particules/"
+ },
+ "conference/nordichi-2026/": {
+  "nom": {
+   "fr": "NordiCHI 2026",
+   "en": "NordiCHI 2026",
+   "ar": "NordiCHI 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://sites.uwasa.fi/nordichi2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/ihm/"
+ },
+ "conference/novel-developments-in-correlated-quantum-2026/": {
+  "nom": {
+   "fr": "Novel Developments in Correlated Quantum Materials",
+   "en": "Novel Developments in Correlated Quantum Materials",
+   "ar": "Novel Developments in Correlated Quantum Materials"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://www.ictp-saifr.org/ndcqm2026/",
+  "candidats": [
+   "specialite/quantique/",
+   "specialite/matiere-condensee/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/quantique/"
+ },
+ "conference/nqcomp-2026/": {
+  "nom": {
+   "fr": "NQComp-2026",
+   "en": "NQComp-2026",
+   "ar": "NQComp-2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://conference.manipal.edu/nqcomp2026/index.html",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-10",
+  "vers": "specialite/quantique/"
+ },
+ "conference/nuclear-physics-2026/": {
+  "nom": {
+   "fr": "Nuclear Physics 2026",
+   "en": "Nuclear Physics 2026",
+   "ar": "Nuclear Physics 2026"
+  },
+  "fin": "2026-10-27",
+  "lien": "https://icnpa2026du.in/",
+  "candidats": [
+   "specialite/nucleaire/",
+   "specialite/instrumentation/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/nucleaire/"
+ },
+ "conference/nudm-2026/": {
+  "nom": {
+   "fr": "NuDM- 2026",
+   "en": "NuDM- 2026",
+   "ar": "NuDM- 2026"
+  },
+  "fin": "2026-12-17",
+  "lien": "https://indico.cern.ch/event/1609263/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/particules/"
+ },
+ "conference/ohbm-2027/": {
+  "nom": {
+   "fr": "OHBM 2027",
+   "en": "OHBM 2027",
+   "ar": "OHBM 2027"
+  },
+  "fin": "2027-06-30",
+  "lien": "https://humanbrainmapping.org/ohbm-2027/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/oopsla-2026/": {
+  "nom": {
+   "fr": "OOPSLA 2026",
+   "en": "OOPSLA 2026",
+   "ar": "OOPSLA 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://conf.researchr.org/track/splash-2026/oopsla-2026",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/open-quantum-universe-workshop-at-the-2026/": {
+  "nom": {
+   "fr": "Open Quantum Universe Workshop at The Pennsylvania State University",
+   "en": "Open Quantum Universe Workshop at The Pennsylvania State University",
+   "ar": "Open Quantum Universe Workshop at The Pennsylvania State University"
+  },
+  "fin": "2026-11-19",
+  "lien": "https://sites.psu.edu/openquantumuniverse/",
+  "candidats": [
+   "specialite/quantique/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-18",
+  "vers": "specialite/quantique/"
+ },
+ "conference/pacificspin-2026/": {
+  "nom": {
+   "fr": "PacificSPIN 2026",
+   "en": "PacificSPIN 2026",
+   "ar": "PacificSPIN 2026"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://indico.phys.sinica.edu.tw/event/371/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-28",
+  "vers": "specialite/particules/"
+ },
+ "conference/pact-2026/": {
+  "nom": {
+   "fr": "PACT 2026",
+   "en": "PACT 2026",
+   "ar": "PACT 2026"
+  },
+  "fin": "2026-10-22",
+  "lien": "https://pact2026.github.io/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/systemes/"
+ },
+ "conference/pdcat-2026/": {
+  "nom": {
+   "fr": "PDCAT 2026",
+   "en": "PDCAT 2026",
+   "ar": "PDCAT 2026"
+  },
+  "fin": "2026-12-06",
+  "lien": "https://www.pd-cat.org/2026/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-07",
+  "vers": "specialite/systemes/"
+ },
+ "conference/performance-2026/": {
+  "nom": {
+   "fr": "Performance 2026",
+   "en": "Performance 2026",
+   "ar": "Performance 2026"
+  },
+  "fin": "2026-11-05",
+  "lien": "https://performance2026.github.io/call/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-06",
+  "vers": "specialite/systemes/"
+ },
+ "conference/petra-colloquium-celebrating-petra-the-positron-2026/": {
+  "nom": {
+   "fr": "PETRA Colloquium — Celebrating PETRA - The “Positron-Elektron-Tandem-Ring-Anlage”",
+   "en": "PETRA Colloquium — Celebrating PETRA - The “Positron-Elektron-Tandem-Ring-Anlage”",
+   "ar": "PETRA Colloquium — Celebrating PETRA - The “Positron-Elektron-Tandem-Ring-Anlage”"
+  },
+  "fin": "2026-12-08",
+  "lien": "https://indico.desy.de/event/54481/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-09",
+  "vers": "specialite/particules/"
+ },
+ "conference/pg-2026/": {
+  "nom": {
+   "fr": "PG 2026",
+   "en": "PG 2026",
+   "ar": "PG 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://pacificgraphics2026.github.io/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/pricai-2026/": {
+  "nom": {
+   "fr": "PRICAI 2026",
+   "en": "PRICAI 2026",
+   "ar": "PRICAI 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://2026.pricai.org/",
+  "candidats": [
+   "specialite/ia-apprentissage/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-21",
+  "vers": "specialite/ia-apprentissage/"
+ },
+ "conference/psaps-2026/": {
+  "nom": {
+   "fr": "PSAPS 2026",
+   "en": "PSAPS 2026",
+   "ar": "PSAPS 2026"
+  },
+  "fin": "2026-10-24",
+  "lien": "https://psaps2026meeting.conference.uiowa.edu/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/quantique/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-23",
+  "vers": "specialite/particules/"
+ },
+ "conference/q-ai-3-0-includes-pqc-2026/": {
+  "nom": {
+   "fr": "Q+AI 3.0 (includes PQC+IQT)",
+   "en": "Q+AI 3.0 (includes PQC+IQT)",
+   "ar": "Q+AI 3.0 (includes PQC+IQT)"
+  },
+  "fin": "2026-10-27",
+  "lien": "https://iqtevent.com/quantumai/",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-26",
+  "vers": "specialite/quantique/"
+ },
+ "conference/q2b-2026/": {
+  "nom": {
+   "fr": "Q2B Chicago",
+   "en": "Q2B Chicago",
+   "ar": "Q2B Chicago"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://q2b.qcware.com",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-09",
+  "vers": "specialite/quantique/"
+ },
+ "conference/qai-2026/": {
+  "nom": {
+   "fr": "QAI 2026",
+   "en": "QAI 2026",
+   "ar": "QAI 2026"
+  },
+  "fin": "2026-12-16",
+  "lien": "https://attend.ieee.org/qai-2026/",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "specialite/quantique/"
+ },
+ "conference/qai2026/": {
+  "nom": {
+   "fr": "QAI2026",
+   "en": "QAI2026",
+   "ar": "QAI2026"
+  },
+  "fin": "2026-12-16",
+  "lien": "https://attend.ieee.org/qai-2026/",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-14",
+  "vers": "specialite/quantique/"
+ },
+ "conference/qcd-meets-ew-2026/": {
+  "nom": {
+   "fr": "QCD meets EW 2026",
+   "en": "QCD meets EW 2026",
+   "ar": "QCD meets EW 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://indico.cern.ch/event/1738942/",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-11",
+  "vers": "specialite/particules/"
+ },
+ "conference/qcdex2026/": {
+  "nom": {
+   "fr": "QCDEX2026",
+   "en": "QCDEX2026",
+   "ar": "QCDEX2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://indico.cern.ch/event/1683852/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/particules/"
+ },
+ "conference/qconnect-2026/": {
+  "nom": {
+   "fr": "qConnect 2026",
+   "en": "qConnect 2026",
+   "ar": "qConnect 2026"
+  },
+  "fin": "2026-10-22",
+  "lien": "https://io.ucalgary.ca/quantum-city/engagement/qconnect-2026",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-22",
+  "vers": "specialite/quantique/"
+ },
+ "conference/qtml-2026/": {
+  "nom": {
+   "fr": "QTML 2026",
+   "en": "QTML 2026",
+   "ar": "QTML 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://qtml2026.nithecs.ac.za/",
+  "candidats": [
+   "specialite/quantique/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-07",
+  "vers": "specialite/quantique/"
+ },
+ "conference/quantum-2026/": {
+  "nom": {
+   "fr": "Quantum Effects",
+   "en": "Quantum Effects",
+   "ar": "Quantum Effects"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://www.messe-stuttgart.de/quantum-effects/en/",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-07",
+  "vers": "specialite/quantique/"
+ },
+ "conference/quantum-cannes-2026/": {
+  "nom": {
+   "fr": "Quantum Cannes Festival",
+   "en": "Quantum Cannes Festival",
+   "ar": "Quantum Cannes Festival"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://www.quantumcannesfestival.com",
+  "candidats": [
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-18",
+  "vers": "specialite/quantique/"
+ },
+ "conference/quark-gluon-dynamics-in-the-nuclear-medium-an-ect-2026/": {
+  "nom": {
+   "fr": "Quark–Gluon Dynamics in the Nuclear Medium — (An ECT Workshop)",
+   "en": "Quark–Gluon Dynamics in the Nuclear Medium — (An ECT Workshop)",
+   "ar": "Quark–Gluon Dynamics in the Nuclear Medium — (An ECT Workshop)"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://www.ectstar.eu/workshops/quark-gluon-dynamics-in-the-nuclear-medium/",
+  "candidats": [
+   "specialite/nucleaire/",
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "specialite/nucleaire/"
+ },
+ "conference/quposium2026/": {
+  "nom": {
+   "fr": "QUPosium2026",
+   "en": "QUPosium2026",
+   "ar": "QUPosium2026"
+  },
+  "fin": "2026-12-10",
+  "lien": "https://conference-indico.kek.jp/event/380/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-09",
+  "vers": "specialite/particules/"
+ },
+ "conference/raid-2026/": {
+  "nom": {
+   "fr": "RAID 2026",
+   "en": "RAID 2026",
+   "ar": "RAID 2026"
+  },
+  "fin": "2026-10-14",
+  "lien": "https://raid2026.org",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-15",
+  "vers": "specialite/securite/"
+ },
+ "conference/rast-iasb-2026/": {
+  "nom": {
+   "fr": "RAST-IASB 2026",
+   "en": "RAST-IASB 2026",
+   "ar": "RAST-IASB 2026"
+  },
+  "fin": "2026-12-05",
+  "lien": "https://www.london.edu/faculty-and-research/accounting/review-of-accounting-studies",
+  "candidats": [
+   "specialite/compta-financiere/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-12-06",
+  "vers": "specialite/compta-financiere/"
+ },
+ "conference/relativity-reframed-quantum-reference-frames-and-2026/": {
+  "nom": {
+   "fr": "Relativity Reframed: Quantum Reference Frames and Gravity",
+   "en": "Relativity Reframed: Quantum Reference Frames and Gravity",
+   "ar": "Relativity Reframed: Quantum Reference Frames and Gravity"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://events.perimeterinstitute.ca/e/relativityreframed",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "specialite/astro/"
+ },
+ "conference/riarf-2026/": {
+  "nom": {
+   "fr": "RIARF 2026",
+   "en": "RIARF 2026",
+   "ar": "RIARF 2026"
+  },
+  "fin": "2026-10-19",
+  "lien": "https://riarf.uib.es/",
+  "candidats": [
+   "specialite/compta-financiere/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-10-20",
+  "vers": "specialite/compta-financiere/"
+ },
+ "conference/robio-2026/": {
+  "nom": {
+   "fr": "ROBIO 2026",
+   "en": "ROBIO 2026",
+   "ar": "ROBIO 2026"
+  },
+  "fin": "2026-12-20",
+  "lien": "https://www.robio2026.org/",
+  "candidats": [
+   "specialite/robotique/",
+   "domaine/ingenierie/"
+  ],
+  "retiree_le": "2026-12-21",
+  "vers": "specialite/robotique/"
+ },
+ "conference/rtss-2026/": {
+  "nom": {
+   "fr": "RTSS 2026",
+   "en": "RTSS 2026",
+   "ar": "RTSS 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://2026.rtss.org/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/rv-2026/": {
+  "nom": {
+   "fr": "RV 2026",
+   "en": "RV 2026",
+   "ar": "RV 2026"
+  },
+  "fin": "2026-10-09",
+  "lien": "https://rv2026.smithengineering.queensu.ca/",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-10",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/s-p-difc-ifc-2026/": {
+  "nom": {
+   "fr": "S&P-DIFC IFC 2026",
+   "en": "S&P-DIFC IFC 2026",
+   "ar": "S&P-DIFC IFC 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://www.spglobal.com/ratings/en/events/in-person/islamic-finance-conference",
+  "candidats": [
+   "specialite/sukuk/",
+   "specialite/banque-islamique/",
+   "domaine/finance-islamique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/sukuk/"
+ },
+ "conference/sags-2026/": {
+  "nom": {
+   "fr": "SAGS 2026",
+   "en": "SAGS 2026",
+   "ar": "SAGS 2026"
+  },
+  "fin": "2026-11-27",
+  "lien": "https://indico.global/event/18151/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/physique-theorique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-24",
+  "vers": "specialite/astro/"
+ },
+ "conference/sas-2026-2/": {
+  "nom": {
+   "fr": "SAS 2026",
+   "en": "SAS 2026",
+   "ar": "SAS 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://accountancy.smu.edu.sg/research/academic-research/seminars-and-conferences/accounting-symposium",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-10-09",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/sas-2026/": {
+  "nom": {
+   "fr": "SAS 2026",
+   "en": "SAS 2026",
+   "ar": "SAS 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://accountancy.smu.edu.sg/research/academic-research/seminars-and-conferences/accounting-symposium",
+  "candidats": [
+   "specialite/compta-generale/",
+   "domaine/comptabilite/"
+  ],
+  "retiree_le": "2026-12-12",
+  "vers": "specialite/compta-generale/"
+ },
+ "conference/sc-2026/": {
+  "nom": {
+   "fr": "SC 2026",
+   "en": "SC 2026",
+   "ar": "SC 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://sc26.supercomputing.org/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-21",
+  "vers": "specialite/systemes/"
+ },
+ "conference/sdm-2026/": {
+  "nom": {
+   "fr": "SDM 2026",
+   "en": "SDM 2026",
+   "ar": "SDM 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-21",
+  "vers": "specialite/donnees/"
+ },
+ "conference/sec-2026/": {
+  "nom": {
+   "fr": "SEC 2026",
+   "en": "SEC 2026",
+   "ar": "SEC 2026"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://acm-ieee-sec.org/2026/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-17",
+  "vers": "specialite/systemes/"
+ },
+ "conference/seke-2026/": {
+  "nom": {
+   "fr": "SEKE 2026",
+   "en": "SEKE 2026",
+   "ar": "SEKE 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://ksiresearch.org/seke/seke26.html",
+  "candidats": [
+   "specialite/genie-logiciel/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/genie-logiciel/"
+ },
+ "conference/setta-2026/": {
+  "nom": {
+   "fr": "SETTA 2026",
+   "en": "SETTA 2026",
+   "ar": "SETTA 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://www.setta2026.sg/",
+  "candidats": [
+   "specialite/theorie/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/theorie/"
+ },
+ "conference/sigir-ap-2026/": {
+  "nom": {
+   "fr": "SIGIR-AP 2026",
+   "en": "SIGIR-AP 2026",
+   "ar": "SIGIR-AP 2026"
+  },
+  "fin": "2026-12-15",
+  "lien": "https://www.sigir-ap.org/sigir-ap-2026/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "specialite/donnees/"
+ },
+ "conference/sigops-atc-2026/": {
+  "nom": {
+   "fr": "SIGOPS ATC 2026",
+   "en": "SIGOPS ATC 2026",
+   "ar": "SIGOPS ATC 2026"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://sigops.org/s/conferences/atc/2026/index.html",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-19",
+  "vers": "specialite/systemes/"
+ },
+ "conference/sigspatial-2026/": {
+  "nom": {
+   "fr": "SIGSPATIAL 2026",
+   "en": "SIGSPATIAL 2026",
+   "ar": "SIGSPATIAL 2026"
+  },
+  "fin": "2026-11-06",
+  "lien": "https://sigspatial2026.sigspatial.org/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-07",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/silafae-2026/": {
+  "nom": {
+   "fr": "SILAFAE 2026",
+   "en": "SILAFAE 2026",
+   "ar": "SILAFAE 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://fisindico.uniandes.edu.co/event/18/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/particules/"
+ },
+ "conference/sim2science-ml-with-imperfect-scientific-models-2026/": {
+  "nom": {
+   "fr": "Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators",
+   "en": "Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators",
+   "ar": "Sim2Science: ML with Imperfect Scientific Models — Cross-domain machine learning for imperfect, misspecified scientific simulators"
+  },
+  "fin": "2026-12-12",
+  "lien": "https://www.sim2science.com/",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-13",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/slt-2026/": {
+  "nom": {
+   "fr": "SLT 2026",
+   "en": "SLT 2026",
+   "ar": "SLT 2026"
+  },
+  "fin": "2026-12-16",
+  "lien": "https://attend.ieee.org/slt-2026/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-17",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/sm-ft-2026/": {
+  "nom": {
+   "fr": "SM&FT 2026",
+   "en": "SM&FT 2026",
+   "ar": "SM&FT 2026"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://agenda.infn.it/event/49926",
+  "candidats": [
+   "specialite/calcul-physique/",
+   "specialite/matiere-condensee/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-17",
+  "vers": "specialite/calcul-physique/"
+ },
+ "conference/smc-2026/": {
+  "nom": {
+   "fr": "SMC 2026",
+   "en": "SMC 2026",
+   "ar": "SMC 2026"
+  },
+  "fin": "2026-10-07",
+  "lien": "https://www.ieeesmc2026.org/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/socc-2026/": {
+  "nom": {
+   "fr": "SoCC 2026",
+   "en": "SoCC 2026",
+   "ar": "SoCC 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://acmsocc.org/2026/",
+  "candidats": [
+   "specialite/systemes/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-21",
+  "vers": "specialite/systemes/"
+ },
+ "conference/soup2026-the-4th-infn-school-on-underground/": {
+  "nom": {
+   "fr": "SoUP2026 — The 4th INFN school on Underground Physics",
+   "en": "SoUP2026 — The 4th INFN school on Underground Physics",
+   "ar": "SoUP2026 — The 4th INFN school on Underground Physics"
+  },
+  "fin": "2026-10-30",
+  "lien": "https://soup2026.ca.infn.it/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "specialite/astro/"
+ },
+ "conference/spr-2027/": {
+  "nom": {
+   "fr": "SPR 2027",
+   "en": "SPR 2027",
+   "ar": "SPR 2027"
+  },
+  "fin": "2027-10-16",
+  "lien": "https://sprweb.org/futurepastmeetings/",
+  "candidats": [
+   "specialite/neurosciences/",
+   "domaine/vie-sante/"
+  ],
+  "retiree_le": "2026-12-20",
+  "vers": "specialite/neurosciences/"
+ },
+ "conference/sql26-2026/": {
+  "nom": {
+   "fr": "SQL26 2026",
+   "en": "SQL26 2026",
+   "ar": "SQL26 2026"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://indico.ictp.it/event/11130/",
+  "candidats": [
+   "specialite/matiere-condensee/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-17",
+  "vers": "specialite/matiere-condensee/"
+ },
+ "conference/string-data-2026/": {
+  "nom": {
+   "fr": "String Data 2026",
+   "en": "String Data 2026",
+   "ar": "String Data 2026"
+  },
+  "fin": "2026-12-11",
+  "lien": "https://rakkyeongseong.github.io/stringdata2026/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/physique-theorique/",
+   "specialite/calcul-physique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-10",
+  "vers": "specialite/particules/"
+ },
+ "conference/sui-2026/": {
+  "nom": {
+   "fr": "SUI 2026",
+   "en": "SUI 2026",
+   "ar": "SUI 2026"
+  },
+  "fin": "2026-10-11",
+  "lien": "https://sui.acm.org/2026/call-for-papers/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-12",
+  "vers": "specialite/ihm/"
+ },
+ "conference/tcc-2026/": {
+  "nom": {
+   "fr": "TCC 2026",
+   "en": "TCC 2026",
+   "ar": "TCC 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://tcc.iacr.org/2026/",
+  "candidats": [
+   "specialite/securite/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-14",
+  "vers": "specialite/securite/"
+ },
+ "conference/testing-aspects-of-general-relativity-2026/": {
+  "nom": {
+   "fr": "Testing Aspects of General Relativity-V",
+   "en": "Testing Aspects of General Relativity-V",
+   "ar": "Testing Aspects of General Relativity-V"
+  },
+  "fin": "2026-10-29",
+  "lien": "https://sites.google.com/iitgn.ac.in/testing-gr-5/home",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-29",
+  "vers": "specialite/particules/"
+ },
+ "conference/the-2026-international-conference-on/": {
+  "nom": {
+   "fr": "The 2026 International Conference on Instrumentation for Colliding Beam Physics (INSTR 2026)",
+   "en": "The 2026 International Conference on Instrumentation for Colliding Beam Physics (INSTR 2026)",
+   "ar": "The 2026 International Conference on Instrumentation for Colliding Beam Physics (INSTR 2026)"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://indico.pnp.ustc.edu.cn/event/6142/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/instrumentation/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/particules/"
+ },
+ "conference/the-acme-hands-on-observational-school-in-optical-2026/": {
+  "nom": {
+   "fr": "The ACME Hands-On Observational School in Optical Follow-Up of Transients — PhD School",
+   "en": "The ACME Hands-On Observational School in Optical Follow-Up of Transients — PhD School",
+   "ar": "The ACME Hands-On Observational School in Optical Follow-Up of Transients — PhD School"
+  },
+  "fin": "2026-10-16",
+  "lien": "https://acme-asiago-sch.sciencesconf.org/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/physique-generale/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-13",
+  "vers": "specialite/astro/"
+ },
+ "conference/third-lsst-latam-2026/": {
+  "nom": {
+   "fr": "Third LSST@LATAM Meeting",
+   "en": "Third LSST@LATAM Meeting",
+   "ar": "Third LSST@LATAM Meeting"
+  },
+  "fin": "2026-11-06",
+  "lien": "https://www.ictp-saifr.org/3lsstlatamm2026/",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-03",
+  "vers": "specialite/astro/"
+ },
+ "conference/ubicomp-iswc-2026/": {
+  "nom": {
+   "fr": "UbiComp/ISWC 2026",
+   "en": "UbiComp/ISWC 2026",
+   "ar": "UbiComp/ISWC 2026"
+  },
+  "fin": "2026-10-15",
+  "lien": "https://www.ubicomp.org/ubicomp-iswc-2026",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "specialite/ihm/"
+ },
+ "conference/uist-2026/": {
+  "nom": {
+   "fr": "UIST 2026",
+   "en": "UIST 2026",
+   "ar": "UIST 2026"
+  },
+  "fin": "2026-11-05",
+  "lien": "https://uist.acm.org/2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-06",
+  "vers": "specialite/ihm/"
+ },
+ "conference/upc-2026/": {
+  "nom": {
+   "fr": "UPC 2026",
+   "en": "UPC 2026",
+   "ar": "UPC 2026"
+  },
+  "fin": "2026-12-12",
+  "lien": "https://indico.cern.ch/event/1648300/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-08",
+  "vers": "specialite/particules/"
+ },
+ "conference/vast-2026-from-vacuum-stability-to-gravitational/": {
+  "nom": {
+   "fr": "VAST 2026: From Vacuum Stability to Gravitational Waves",
+   "en": "VAST 2026: From Vacuum Stability to Gravitational Waves",
+   "ar": "VAST 2026: From Vacuum Stability to Gravitational Waves"
+  },
+  "fin": "2026-10-23",
+  "lien": "https://indico.fis.ucm.es/event/42/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/astro/",
+   "specialite/quantique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-22",
+  "vers": "specialite/particules/"
+ },
+ "conference/vinci-2026/": {
+  "nom": {
+   "fr": "VINCI 2026",
+   "en": "VINCI 2026",
+   "ar": "VINCI 2026"
+  },
+  "fin": "2026-11-04",
+  "lien": "https://vinci-symp.org/",
+  "candidats": [
+   "specialite/graphisme/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-05",
+  "vers": "specialite/graphisme/"
+ },
+ "conference/vis-2026/": {
+  "nom": {
+   "fr": "VIS 2026",
+   "en": "VIS 2026",
+   "ar": "VIS 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://ieeevis.org/year/2026/welcome/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-14",
+  "vers": "specialite/ihm/"
+ },
+ "conference/vrst-2026/": {
+  "nom": {
+   "fr": "VRST 2026",
+   "en": "VRST 2026",
+   "ar": "VRST 2026"
+  },
+  "fin": "2026-11-18",
+  "lien": "https://vrst.acm.org/vrst2026/",
+  "candidats": [
+   "specialite/ihm/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-19",
+  "vers": "specialite/ihm/"
+ },
+ "conference/wicon-2026/": {
+  "nom": {
+   "fr": "WiCON 2026",
+   "en": "WiCON 2026",
+   "ar": "WiCON 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://wicon.eai-conferences.org/2026/",
+  "candidats": [
+   "specialite/reseaux/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/reseaux/"
+ },
+ "conference/wifai-2026/": {
+  "nom": {
+   "fr": "WIFAI 2026",
+   "en": "WIFAI 2026",
+   "ar": "WIFAI 2026"
+  },
+  "fin": "2026-11-13",
+  "lien": "https://agenda.infn.it/event/49033/overview",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-11",
+  "vers": "specialite/particules/"
+ },
+ "conference/wine-2026/": {
+  "nom": {
+   "fr": "WINE 2026",
+   "en": "WINE 2026",
+   "ar": "WINE 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://wine2026conf.github.io/",
+  "candidats": [
+   "specialite/info-interdisciplinaire/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-12-05",
+  "vers": "specialite/info-interdisciplinaire/"
+ },
+ "conference/wise-2026/": {
+  "nom": {
+   "fr": "WISE 2026",
+   "en": "WISE 2026",
+   "ar": "WISE 2026"
+  },
+  "fin": "2026-11-05",
+  "lien": "https://conferences.sigappfr.org/wise2026/",
+  "candidats": [
+   "specialite/donnees/",
+   "domaine/informatique/"
+  ],
+  "retiree_le": "2026-11-06",
+  "vers": "specialite/donnees/"
+ },
+ "conference/worldsheet-string-theory-and-string-field-2026/": {
+  "nom": {
+   "fr": "Worldsheet String Theory and String Field Theory",
+   "en": "Worldsheet String Theory and String Field Theory",
+   "ar": "Worldsheet String Theory and String Field Theory"
+  },
+  "fin": "2026-11-20",
+  "lien": "https://www.icts.res.in/program/wstsft",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-10",
+  "vers": "specialite/particules/"
+ },
+ "conference/xix-black-holes-2026/": {
+  "nom": {
+   "fr": "XIX Black Holes Workshop",
+   "en": "XIX Black Holes Workshop",
+   "ar": "XIX Black Holes Workshop"
+  },
+  "fin": "2026-12-18",
+  "lien": "https://indico.lip.pt/event/2241/",
+  "candidats": [
+   "specialite/astro/",
+   "specialite/particules/",
+   "specialite/physique-theorique/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-18",
+  "vers": "specialite/astro/"
+ },
+ "conference/xix-tonale-winter-school-on-2026/": {
+  "nom": {
+   "fr": "XIX Tonale Winter School on Cosmology",
+   "en": "XIX Tonale Winter School on Cosmology",
+   "ar": "XIX Tonale Winter School on Cosmology"
+  },
+  "fin": "2026-12-05",
+  "lien": "https://indico.physi.uni-heidelberg.de/e/tonale26",
+  "candidats": [
+   "specialite/astro/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-11-30",
+  "vers": "specialite/astro/"
+ },
+ "conference/xxxiii-cracow-epiphany-conference-advances-in-2027/": {
+  "nom": {
+   "fr": "XXXIII Cracow Epiphany Conference — Advances in precission calculations for the LHC",
+   "en": "XXXIII Cracow Epiphany Conference — Advances in precission calculations for the LHC",
+   "ar": "XXXIII Cracow Epiphany Conference — Advances in precission calculations for the LHC"
+  },
+  "fin": "2027-01-15",
+  "lien": "https://epiphany.ifj.edu.pl",
+  "candidats": [
+   "specialite/particules/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-10-27",
+  "vers": "conference/33rd-cracow-epiphany-conference-advances-in-2027/"
+ },
+ "conference/zimanyi-26-2026/": {
+  "nom": {
+   "fr": "Zimanyi 26 2026",
+   "en": "Zimanyi 26 2026",
+   "ar": "Zimanyi 26 2026"
+  },
+  "fin": "2026-12-04",
+  "lien": "https://zimanyischool.kfki.hu/26/",
+  "candidats": [
+   "specialite/particules/",
+   "specialite/nucleaire/",
+   "domaine/physique/"
+  ],
+  "retiree_le": "2026-12-02",
+  "vers": "specialite/particules/"
+ },
+ "mois/2026-10/": {
+  "nom": {
+   "fr": "Conférences de octobre 2026",
+   "en": "Conferences in October 2026",
+   "ar": "مؤتمرات أكتوبر ⁦2026⁩"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [],
+  "retiree_le": "2026-11-03",
+  "vers": "mois/2027-01/"
+ },
+ "mois/2026-11/": {
+  "nom": {
+   "fr": "Conférences de novembre 2026",
+   "en": "Conferences in November 2026",
+   "ar": "مؤتمرات نوفمبر ⁦2026⁩"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [],
+  "retiree_le": "2026-12-02",
+  "vers": "mois/2027-01/"
+ },
+ "mois/2026-12/": {
+  "nom": {
+   "fr": "Conférences de décembre 2026",
+   "en": "Conferences in December 2026",
+   "ar": "مؤتمرات ديسمبر ⁦2026⁩"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [],
+  "retiree_le": "2027-01-01",
+  "vers": "mois/2027-01/"
+ },
+ "pays/cl/": {
+  "nom": {
+   "fr": "Conférences : Chili",
+   "en": "Conferences in Chile",
+   "ar": "مؤتمرات في تشيلي"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/amerique-sud/"
+  ],
+  "retiree_le": "2026-12-21",
+  "vers": "continent/amerique-sud/"
+ },
+ "pays/fi/": {
+  "nom": {
+   "fr": "Conférences : Finlande",
+   "en": "Conferences in Finland",
+   "ar": "مؤتمرات في فنلندا"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/europe/"
+  ],
+  "retiree_le": "2026-10-08",
+  "vers": "continent/europe/"
+ },
+ "pays/id/": {
+  "nom": {
+   "fr": "Conférences : Indonésie",
+   "en": "Conferences in Indonesia",
+   "ar": "مؤتمرات في إندونيسيا"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/asie/"
+  ],
+  "retiree_le": "2026-10-14",
+  "vers": "continent/asie/"
+ },
+ "pays/my/": {
+  "nom": {
+   "fr": "Conférences : Malaisie",
+   "en": "Conferences in Malaysia",
+   "ar": "مؤتمرات في ماليزيا"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/asie/"
+  ],
+  "retiree_le": "2027-01-01",
+  "vers": "continent/asie/"
+ },
+ "pays/th/": {
+  "nom": {
+   "fr": "Conférences : Thaïlande",
+   "en": "Conferences in Thailand",
+   "ar": "مؤتمرات في تايلاند"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/asie/"
+  ],
+  "retiree_le": "2026-12-16",
+  "vers": "continent/asie/"
+ },
+ "pays/tr/": {
+  "nom": {
+   "fr": "Conférences : Turquie",
+   "en": "Conferences in Turkey",
+   "ar": "مؤتمرات في تركيا"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/asie/"
+  ],
+  "retiree_le": "2026-10-16",
+  "vers": "continent/asie/"
+ },
+ "pays/tw/": {
+  "nom": {
+   "fr": "Conférences : Taïwan",
+   "en": "Conferences in Taiwan",
+   "ar": "مؤتمرات في تايوان"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/asie/"
+  ],
+  "retiree_le": "2026-12-04",
+  "vers": "continent/asie/"
+ },
+ "pays/za/": {
+  "nom": {
+   "fr": "Conférences : Afrique du Sud",
+   "en": "Conferences in South Africa",
+   "ar": "مؤتمرات في جنوب إفريقيا"
+  },
+  "fin": "",
+  "lien": "",
+  "candidats": [
+   "continent/afrique/"
+  ],
+  "retiree_le": "2026-11-24",
+  "vers": "continent/afrique/"
+ }
+}

@@ -408,6 +408,7 @@ check("page domaine : pas de filtre domaine, spécialités du domaine seulement,
     : [/^Alertes Pro sur Telegram : \d+ DT \/ mois ou \d+ DT \/ an\.$/, /^Pro Alerts on Telegram: \d+ TND \/ month or \d+ TND \/ year\.$/, /^تنبيهات Pro على تيليغرام: \d+ دينار \/ شهر أو \d+ دينار \/ سنة\.$/];
   const sorte = { domaine: 0, specialite: 0, continent: 0, pays: 0, mois: 0 }, fautes = [];
   for (const type of Object.keys(sorte)) for (const slug of readdirSync(join(root, type))) {
+    if (existsSync(join(root, type, slug, "index.html")) && lire(`${type}/${slug}/index.html`).includes('data-retiree="1"')) continue;   // adresse retirée (01/01/2027), vérifiée plus bas
     const chemin = `${type}/${slug}/index.html`;
     if (!existsSync(join(root, chemin))) continue;
     const doc = new JSDOM(lire(chemin)).window.document, enc = doc.getElementById("encadre-pro"), faute = m => fautes.push(`${chemin} : ${m}`);
@@ -892,6 +893,7 @@ else check("conditions : vendeur = l'éditeur du site, prix, paiement (période 
     ["recherche (aussi « au son »)", /id="f-q"/.test(acc2) && existsSync(join(root, "assets/son.js")), /Rechercher<\/b>[^<]*écritures proches/],
     ["filtres domaine, spécialité, continent, format, date limite, mois", ["f-dom", "f-spec", "f-cont", "f-mode", "f-limite", "f-mois"].every(f => acc2.includes(`id="${f}"`)),
       /Filtres<\/b> : domaine, spécialité, continent, format[^<]*date limite[^<]*mois/],
+    ["adresse d'une conférence terminée ou retirée", existsSync(join(root, "donnees/pages-retirees.json")), /Conférence terminée ou retirée<\/b>[\s\S]*Ended or removed conference<\/b>[\s\S]*مؤتمر انتهى أو سُحب<\/b>/],
     ["tri", /id="f-tri"/.test(acc2), /Tri<\/b> par date limite/],
     ["prochaine date limite sur chaque carte", true, /prochaine date limite de soumission/],
     ["une fiche par conférence", existsSync(join(root, "conference")), /Une fiche par conférence/],
@@ -987,11 +989,11 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
   const avecNoindex = urlsD.filter(m => existsSync(join(root, fichierDe(m[1]))) && noidx(fichierDe(m[1]))).map(m => m[1]);
   check("plan du site : aucune page en noindex" + (avecNoindex.length ? " — " + avecNoindex.slice(0, 3).join(", ") : ""), !avecNoindex.length);
   const jamais = ["index.html", "a-propos/index.html", "abonnement/index.html", "rapports/index.html", ...readdirSync(join(root, "domaine")).map(d => `domaine/${d}/index.html`)]
-    .filter(f => !existsSync(join(root, f)) || noidx(f));
+    .filter(f => !existsSync(join(root, f)) || (noidx(f) && !lire(f).includes('data-retiree="1"')));
   check("accueil, domaines, alertes, a-propos, rapports : jamais en noindex" + (jamais.length ? " — " + jamais.slice(0, 3).join(", ") : ""), !jamais.length);
   const mal = avenir.filter(c => existsSync(join(root, `conference/${c.id}/index.html`)) && noidx(`conference/${c.id}/index.html`) !== maigre(c)).map(c => c.id);
   check(`fiches : noindex seulement sans date limite, sans rang et sans vérification officielle (${avenir.filter(maigre).length} sur ${avenir.length})` + (mal.length ? " — " + mal.slice(0, 3).join(", ") : ""), !mal.length);
-  const cats = ["specialite", "pays", "mois", "continent", "domaine"].flatMap(d => readdirSync(join(root, d)).map(x => `${d}/${x}/index.html`)).filter(f => existsSync(join(root, f)));
+  const cats = ["specialite", "pays", "mois", "continent", "domaine"].flatMap(d => readdirSync(join(root, d)).map(x => `${d}/${x}/index.html`)).filter(f => existsSync(join(root, f)) && !lire(f).includes('data-retiree="1"'));
   const malC = cats.filter(f => noidx(f) !== ((lire(f).match(/<article class="cf/g) || []).length < 2));
   check(`catégories : noindex seulement avec moins de 2 conférences (${cats.filter(noidx).length} sur ${cats.length})` + (malC.length ? " — " + malC.slice(0, 3).join(", ") : ""), !malC.length);
   // données inventées : une page inchangée garde sa date (même si sa date / heure de relevé, son ?v= et son compte à rebours changent)
@@ -1067,6 +1069,7 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
     const f = join("conference", id, "index.html");
     if (!existsSync(join(root, f))) continue;
     const h = lire(f), c = PAR_ID[id];
+    if (h.includes('data-retiree="1"')) continue;      // adresse retirée (01/01/2027) : vérifiée à part
     const t = deco((h.match(/<title>([^<]*)<\/title>/) || [])[1] || ""), d = deco(meta(h, "description"));
     if (t.length > 60) pb.long.push(`${id} (${t.length})`);
     if (d.length > 155) pb.dlong.push(`${id} (${d.length})`);
@@ -1088,6 +1091,30 @@ check("page 404 du site : 404.html + 404.js (« Recherche de la page »)", exist
     .filter(f => existsSync(join(root, f))).filter(f => { const h = lire(f); const td = deco(((h.match(/<title>([^<]*)<\/title>/) || [])[1] || "") + " " + meta(h, "description")); return FR.test(td) || /[\u0600-\u06FF]/.test(td); });
   check("BING.TITRES : pages de listes (accueil, domaines, spécialités, pays, mois) : titre et description en anglais seulement (§ 73)" + ex(listes), !listes.length);
 }
+
+// ---- ADRESSES RETIRÉES (01/01/2027) : des visiteurs tombaient sur « Page introuvable » à /conference/spr-2027/, /mois/2026-12/… Une adresse
+// disparue garde 180 jours une petite page noindex, hors du plan du site, vers une page qui EXISTE (robot/retirees.py).
+{ const mem = JSON.parse(lire("donnees/pages-retirees.json")), adr = Object.keys(mem), pb = [], sm = lire("sitemap.xml");
+  const limite = new Date(Date.parse(JOUR) - 180 * 864e5).toISOString().slice(0, 10);
+  for (const a of adr) {
+    const f = a + "index.html", x = mem[a], dest = x.vers + "index.html";
+    if (!existsSync(join(root, f))) { pb.push(a + " sans page"); continue; }
+    const h = lire(f);
+    if (!h.includes('data-retiree="1"') || !/<meta name="robots" content="noindex, follow,/.test(h)) pb.push(a + " pas en noindex");
+    if (sm.includes(`/${a}<`)) pb.push(a + " dans le plan du site");
+    if (!existsSync(join(root, dest)) || lire(dest).includes('data-retiree="1"')) pb.push(`${a} -> ${x.vers} (absente)`);
+    if (!h.includes(`<a class="gros-lien" href="../../${x.vers}">`)) pb.push(a + " sans bouton");
+    if (x.retiree_le < limite) pb.push(a + " trop ancienne");
+    if (h.length > 20000) pb.push(a + " trop lourde");
+  }
+  const marquees = ["conference", "mois", "specialite", "pays", "continent", "domaine"].flatMap(d => readdirSync(join(root, d)).map(x => `${d}/${x}/`))
+    .filter(a => existsSync(join(root, a + "index.html")) && lire(a + "index.html").includes('data-retiree="1"') && !mem[a]);
+  check(`adresses retirées : ${adr.length} petites pages noindex, hors du plan, vers une page en ligne` + (pb.length + marquees.length ? " — " + [...pb, ...marquees].slice(0, 4).join(", ") : ""), !pb.length && !marquees.length);
+  const acc = lire("index.html"), ordre = ['class="carte filtres"', 'id="liste"', 'id="domaines"', 'id="specialites"', 'id="lieux"', 'id="mois"'].map(x => acc.indexOf(x));
+  check("accueil : la liste des conférences juste après la recherche, domaines et le reste dessous (1re conférence à moins de 2 écrans de téléphone)",
+    ordre.every((p, i) => p > 0 && (!i || p > ordre[i - 1])) && !/<(section|nav|div class="(domaines|alertes-btn))/.test(acc.slice(acc.indexOf("</section>", ordre[0]) + 10, ordre[1])));
+  check("accueil : raccourcis vers domaines, spécialités, pays et mois (les rubriques existent)", ["domaines", "specialites", "lieux", "mois"].every(i =>
+    new RegExp(`<nav class="raccourcis"[\\s\\S]*?href="#${i}"[\\s\\S]*?</nav>`).test(acc) && acc.includes(`id="${i}"`))); }
 
 // ---- clicvia-ds (§ 91, lot 2 du 17/12/2026) : design system COMMUN de tous les sites Clicvia, chargé AVANT style.css (même ?v=),
 // <html class="ds">, police hébergée dans le site (aucun Google Fonts sur AUCUNE page du disque, CSP font-src 'self'), page arabe qui

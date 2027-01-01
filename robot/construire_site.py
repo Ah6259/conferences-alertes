@@ -1483,6 +1483,8 @@ def construire(donnees, sortie, jour):
     v = "__V__"               # remplacé à l'écriture par l'empreinte des fichiers (textes.js est fabriqué pendant la construction)
     adr = adresses()
     pages = []
+    import retirees as RET           # adresses retirées (01/01/2027) : plus de « Page introuvable » pour une conférence terminée, un mois passé…
+    avant_passage = RET.sur_le_disque(sortie)
     for d in DOSSIERS_GENERES:       # les pages générées sont refaites à chaque passage (fini les pages périmées)
         shutil.rmtree(os.path.join(sortie, d), ignore_errors=True)
 
@@ -1531,11 +1533,15 @@ def construire(donnees, sortie, jour):
   <h2 id="bientot-titre">{L("⏰ Dates limites cette semaine", "⏰ Deadlines this week", "⏰ آجال هذا الأسبوع")}</h2>
   <ol class="bientot-liste" id="bientot-liste"></ol>
 </section>
-<h2 class="titre-section" id="domaines">{L("Par grand domaine", "By field", "حسب المجال")}</h2>
+<nav class="raccourcis" aria-label="Browse">{"".join(f'<a href="#{i}">{L(*t)}</a>' for i, t in (
+        ("domaines", ("Domaines", "Fields", "المجالات")), ("specialites", ("Spécialités", "Specialties", "التخصصات")),
+        ("lieux", ("Pays", "Countries", "البلدان")), ("mois", ("Mois", "Months", "الأشهر"))))}</nav>
+"""
+    # 01/01/2027 (§ 109) : au téléphone la 1re conférence était à 2,5 écrans ; recherche puis LISTE d'abord, domaines et alertes RSS juste après
+    apres = f"""<h2 class="titre-section" id="domaines">{L("Par grand domaine", "By field", "حسب المجال")}</h2>
 {tuiles_domaines(vis, "")}
 {boutons_alertes(adr, domaines_presents, "")}
-"""
-    apres = f"""<h2 class="titre-section" id="specialites">{L("Par spécialité", "By specialty", "حسب التخصص")}</h2>
+<h2 class="titre-section" id="specialites">{L("Par spécialité", "By specialty", "حسب التخصص")}</h2>
 {grille(paires_specs(vis), "", "specialite", "grille-specs")}
 <h2 class="titre-section" id="lieux">{L("Par continent et par pays", "By continent and country", "حسب القارة والبلد")}</h2>
 {grille(paires_conts(vis), "", "continent", "grille-continents")}
@@ -1701,6 +1707,9 @@ def construire(donnees, sortie, jour):
         ("<b>Filtres</b> : domaine, spécialité, continent, format (en présentiel, en ligne, hybride), date limite (encore ouverte, dans 7" + NB + "jours, 30" + NB + "jours, 3" + NB + "mois) et mois.",
          "<b>Filters</b>: field, specialty, continent, format (in person, online, hybrid), deadline (still open, within 7" + NB + "days, 30" + NB + "days, 3" + NB + "months) and month.",
          "<b>التصفية</b>: المجال، التخصص، القارة، الصيغة (حضوري، عن بعد، هجين)، آخر أجل (ما زال مفتوحًا، خلال " + ISO(7) + " أيام، " + ISO(30) + " يومًا، " + ISO(3) + " أشهر) والشهر."),
+        ("<b>Conférence terminée ou retirée</b> : son ancienne adresse le dit et mène à la liste la plus proche encore en ligne (pendant 6" + NB + "mois).",
+         "<b>Ended or removed conference</b>: its old address says so and leads to the closest list still online (for 6 months).",
+         "<b>مؤتمر انتهى أو سُحب</b>: عنوانه القديم يخبرك بذلك ويقودك إلى أقرب قائمة ما زالت متاحة (لمدة ⁦6⁩ أشهر)."),
         ("<b>Tri</b> par date limite la plus proche, par date de l'événement ou par ajout récent.",
          "<b>Sort</b> by nearest deadline, by event date or by recently added.",
          "<b>الترتيب</b> حسب أقرب أجل، أو تاريخ المؤتمر، أو الأحدث إضافة."),
@@ -1898,6 +1907,11 @@ def construire(donnees, sortie, jour):
     # ---- écriture + plan du site
     ecrire_textes(sortie)
     v = version_assets(sortie)
+    # une adresse disparue garde 180 jours une petite page noindex vers la liste la plus proche ; écrite à part : jamais dans le plan du site
+    retirees = RET.mettre_a_jour(RET.charger(sortie), avant_passage, {c for c, _ in pages}, jour, vis)
+    RET.sauver(sortie, retirees)
+    for chemin, contenu in RET.pages(sys.modules[__name__], retirees, jour, v, etat):
+        ecrire(sortie, chemin + "index.html", contenu)
     for chemin, contenu in pages:
         if chemin.startswith(CATEGORIES) and contenu.count('<article class="cf') < 2:      # B.1 : catégorie d'une seule conférence
             contenu = contenu.replace('<meta name="robots" content="noai, noimageai">', '<meta name="robots" content="noindex, follow, noai, noimageai">', 1)
