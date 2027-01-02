@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/informatique.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/informatique.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2027-01-01T06:00:00Z</updated>
+<updated>2027-01-02T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/assets-2027/</id>
+<title>ASSETS 2027 — ACM SIGACCESS Conference on Computers and Accessibility</title>
+<link href="https://conferences.clicvia.com/conference/assets-2027/"/>
+<updated>2027-01-02T06:00:00Z</updated>
+<summary>24–27 Oct 2027 · Tokyo, Japan · Deadline: see official website · Official: https://assets27.sigaccess.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/qrs-2027/</id>
 <title>QRS 2027 — IEEE International Conference on Software Quality, Reliability and Security</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/cc-2027/"/>
 <updated>2026-11-14T06:00:00Z</updated>
 <summary>20–21 Mar 2027 · Salt Lake City, United States · Deadline: 3 Dec 2026 · Official: https://conf.researchr.org/home/CC-2027</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/intellisys-2027/</id>
-<title>IntelliSys 2027 — Intelligent Systems Conference</title>
-<link href="https://conferences.clicvia.com/conference/intellisys-2027/"/>
-<updated>2026-11-12T06:00:00Z</updated>
-<summary>2–3 Sep 2027 · Amsterdam, Netherlands · Deadline: 1 Nov 2026, 15 Jan 2027 · Official: https://saiconference.com/IntelliSys</summary>
 </entry>
 </feed>

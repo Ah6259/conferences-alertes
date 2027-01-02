@@ -4,9 +4,16 @@
 <id>https://conferences.clicvia.com/flux/tout.xml</id>
 <link rel="self" href="https://conferences.clicvia.com/flux/tout.xml"/>
 <link href="https://conferences.clicvia.com/"/>
-<updated>2027-01-01T06:00:00Z</updated>
+<updated>2027-01-02T06:00:00Z</updated>
 <author><name>Conference Radar / Radar des conférences</name></author>
 <rights>© 2026 Conference Radar. Sources: open lists (MIT) and INSPIRE-HEP (CC0).</rights>
+<entry>
+<id>https://conferences.clicvia.com/conference/assets-2027/</id>
+<title>ASSETS 2027 — ACM SIGACCESS Conference on Computers and Accessibility</title>
+<link href="https://conferences.clicvia.com/conference/assets-2027/"/>
+<updated>2027-01-02T06:00:00Z</updated>
+<summary>24–27 Oct 2027 · Tokyo, Japan · Deadline: see official website · Official: https://assets27.sigaccess.org/</summary>
+</entry>
 <entry>
 <id>https://conferences.clicvia.com/conference/qrs-2027/</id>
 <title>QRS 2027 — IEEE International Conference on Software Quality, Reliability and Security</title>
@@ -419,12 +426,5 @@
 <link href="https://conferences.clicvia.com/conference/lepton-photon-2027/"/>
 <updated>2026-12-10T06:00:00Z</updated>
 <summary>29 Aug – 3 Sep 2027 · Shanghai, China · Deadline: see official website · Official: https://indico.cern.ch/event/1756235</summary>
-</entry>
-<entry>
-<id>https://conferences.clicvia.com/conference/diquac-2027/</id>
-<title>DiQuaC 2027 — Dissipative Quantum Chaos 2027</title>
-<link href="https://conferences.clicvia.com/conference/diquac-2027/"/>
-<updated>2026-12-09T06:00:00Z</updated>
-<summary>7–9 Sep 2027 · Trento, Italy · Deadline: see official website · Official: https://sites.google.com/unitn.it/diquac2027/home</summary>
 </entry>
 </feed>

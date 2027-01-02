@@ -1,10 +1,10 @@
 {
  "site": "Conference Radar",
  "premiere_collecte": "2026-10-06",
- "mis_a_jour": "2027-01-01 05:21",
- "derniere_lecture_reussie": "2027-01-01 05:21",
+ "mis_a_jour": "2027-01-02 05:20",
+ "derniere_lecture_reussie": "2027-01-02 05:20",
  "dernier_passage": {
-  "date": "2027-01-01 05:21",
+  "date": "2027-01-02 05:20",
   "reussi": true
  },
  "statut_source": {
@@ -15,9 +15,9 @@
  "sources": {
   "ccfddl": {
    "etat": "ok",
-   "nombre": 262,
-   "brutes": 2424,
-   "derniere_reussite": "2027-01-01 05:21",
+   "nombre": 263,
+   "brutes": 2425,
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -25,7 +25,7 @@
    "etat": "ok",
    "nombre": 17,
    "brutes": 127,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -33,7 +33,7 @@
    "etat": "ok",
    "nombre": 25,
    "brutes": 169,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -41,7 +41,7 @@
    "etat": "ok",
    "nombre": 0,
    "brutes": 24,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": "",
    "remarque": "aucune conférence à venir : ses 24 fiches se lisent bien mais sont toutes terminées (liste pas encore mise à jour par ses auteurs) ; ce n'est pas une panne"
@@ -50,7 +50,7 @@
    "etat": "ok",
    "nombre": 16,
    "brutes": 38,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -58,7 +58,7 @@
    "etat": "ok",
    "nombre": 162,
    "brutes": 184,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   },
@@ -66,12 +66,12 @@
    "etat": "ok",
    "nombre": 44,
    "brutes": 71,
-   "derniere_reussite": "2027-01-01 05:21",
+   "derniere_reussite": "2027-01-02 05:20",
    "raison": "",
    "depuis": ""
   }
  },
- "nombre": 488,
+ "nombre": 489,
  "conferences": [
   {
    "id": "harc-2027",
@@ -16782,8 +16782,8 @@
    "specialites": [
     "donnees"
    ],
-   "date_limite": "2027-01-01",
-   "type_limite": "article",
+   "date_limite": "2027-01-25",
+   "type_limite": "resume",
    "heure_limite": "17:00",
    "fuseau_limite": "PT",
    "dates_limites": [
@@ -19582,6 +19582,39 @@
    "verifie_le": "",
    "page_verifiee": "",
    "ajoute_le": "2026-12-20"
+  },
+  {
+   "id": "assets-2027",
+   "acronyme": "ASSETS",
+   "titre": "ACM SIGACCESS Conference on Computers and Accessibility",
+   "annee": 2027,
+   "type": "conference",
+   "debut": "2027-10-24",
+   "fin": "2027-10-27",
+   "ville": "Tokyo",
+   "pays": "JP",
+   "mode": "presentiel",
+   "continent": "asie",
+   "domaines": [
+    "informatique"
+   ],
+   "specialites": [
+    "ihm"
+   ],
+   "date_limite": "",
+   "type_limite": "",
+   "heure_limite": "",
+   "fuseau_limite": "",
+   "dates_limites": [],
+   "lien": "https://assets27.sigaccess.org/",
+   "rang": "CORE A · CCF C",
+   "sources": [
+    "ccfddl"
+   ],
+   "identifiant_source": "",
+   "verifie_le": "",
+   "page_verifiee": "",
+   "ajoute_le": "2027-01-02"
   },
   {
    "id": "iswc-2027",
